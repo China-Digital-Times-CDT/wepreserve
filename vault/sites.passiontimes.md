@@ -14,6 +14,10 @@ created: 1653992912888
 Passion Times was created after the 2012 LegCo election by Wong Yeung-tat and Chan Sau Wai. It is released in the form of newspaper and online media.
 
 
+A screenshot of the website as of 28 November 2026:
+
+![image](/assets/sites/passiontimes.png)
+
 ## Archives
 
 - [.WACZ as of 2022-05-23](https://bafybeiheijm254aewd5hmcucyzqwidvsh52dtufwr3d7exkdfaikygrbqi.ipfs.dweb.link/fixtures/passiontime-05_23_2022.wacz)

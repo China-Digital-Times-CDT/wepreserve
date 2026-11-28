@@ -11,6 +11,10 @@ created: 1652205295199
 Neo Democrats is a pro-democracy political party in Hong Kong, founded on 2 October 2010 and dissolved on 26 June 2021 in wake of the National Security Law. It is a political party formed mainly by former members of the Democratic Party. The party emphasises a pragmatic, local autonomy line, with practical policy initiatives to defend Hong Kong's local interests and a focus on district work.  
 
 
+A screenshot of the site as archived on 30 December 2019:
+
+![image](/assets/sites/neodem.png)
+
 ## Archives
 (state: Incomplete)
 
