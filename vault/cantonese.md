@@ -10,6 +10,10 @@ Related: [[Home|root]] | [[Glory to Hong Kong|glory-to-hong-kong]] | [[Book Cens
 
 **Cantonese** (粵語 / 廣東話) is the everyday tongue of the overwhelming majority of Hongkongers — the language of its streets and wet markets, its cinema and Canto-pop, its courtrooms, its classrooms and its protests. By the **2021 census, over 88%** of residents speak Cantonese as their usual language and **close to 94%** can speak it ([HKFP](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)). And yet, again and again, the institutions that govern the city have treated it as negotiable — a "dialect," a thing to be set aside as Mandarin rises. This collection tracks that slow squeeze, and the people who refuse to let the mother tongue go quiet.
 
+![Neon shop and nightclub signs in Chinese crowd the air over Nathan Road, Kowloon — the written face of the city’s spoken tongue.](/assets/cantonese/nathan-road-neon-commons-danielcase.jpg)
+
+_Nathan Road, Kowloon. Photo: Daniel Case, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons._
+
 ## A language, not a "dialect"
 
 Whether Cantonese is a "language" or a mere "dialect" of Chinese is, for Hongkongers, a question of identity as much as linguistics — and the answer carries political weight. If Cantonese is "just" a dialect, its exclusion from education and officialdom might be waved through; if it is a language in its own right, favouring Putonghua at its expense "smacks of politics."

@@ -14,6 +14,8 @@ This page tracks that wider criminalisation of the printed word — from the lan
 
 > 📚 **Looking for the titles themselves?** The [[Banned & Targeted Books registry|book-censorship.banned-books]] gathers the specific books that have been declared seditious, pulled, seized or prosecuted — with covers and lookup links — since the government refuses to publish a list of its own.
 
+![The cover of "The 12 Braves of Sheep Village" (羊村十二勇士) — one of the children’s picture books Hong Kong prosecuted as "seditious publications" in 2022.](/assets/book-covers/sheep-heroes.png)
+
 ## The Landmark Case: Sheep Village
 
 The template for criminalising a book was set by the **Sheep Village** trilogy (羊村繪本) — three allegorical children's picture books, published by a speech-therapists' union, in which sheep stand for Hongkongers and wolves for the mainland authorities. In September 2022 five union members were jailed for 19 months for "conspiracy to publish seditious publications," and since 2023 people have been prosecuted merely for importing or possessing the books. It was the first time a Hong Kong court declared a book itself seditious under the post-2020 order.

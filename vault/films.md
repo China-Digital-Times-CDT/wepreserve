@@ -10,6 +10,10 @@ Related: [[✊ Faces of the Crackdown|faces-of-the-crackdown]] | [[📕 Book Cen
 
 Some of the fullest records of Hong Kong's decade of dissent are not documents but **films** — shot on the front lines of 2019, dramatised from its memories, or imagined a decade ahead. Many of them can no longer be shown in the city they portray. A **2021 amendment to the Film Censorship Ordinance** empowered censors to **ban any film "contrary to the interests of national security,"** and to revoke the approval of films already passed — the moving-image counterpart to the [[criminalisation of books|book-censorship]]. The result is a body of work preserved and screened everywhere except home. This page gathers it, with each film's trailer and, where possible, where it can still be seen.
 
+![The State Theatre (皇都戲院) in North Point, its rooftop parabolic trusses rising above the street — one of Hong Kong’s surviving historic cinemas.](/assets/films/state-theatre-2017-commons-wpcpey.jpg)
+
+_The State Theatre (皇都戲院), North Point. Photo: Wpcpey, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons._
+
 > A note on the clips below: these are the films' **official trailers** (and, for *Do Not Split*, the full film) as published by their makers and distributors. Where a film was released free by its creators, we point to that; otherwise we link where it can be bought or streamed.
 
 ## Ten Years (十年, 2015) — the warning
