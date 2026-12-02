@@ -67,6 +67,10 @@ Sources: [The Witness, 2 Nov 2026](https://thewitnesshk.com/%e5%89%8d%e8%98%8b%e
 
 ---
 
+### Government moves to confiscate his assets (Apr–Nov 2026)
+
+After Lai’s February 2026 conviction on three national-security charges, the **Secretary for Justice applied to the Court of First Instance on 2 April 2026** — under the **National Security Law (Article 43 implementation rules)** — for a **confiscation order** over his “offence-related” property, put at **at least HK$127 million**: shares in **17 companies**, balances across some **63 bank accounts** (including about **HK$32.3m** in 15 HSBC, Hang Seng and Shanghai Commercial Bank accounts), plus bail money and returned fines. A government spokesperson said a confiscation order would stop those who commit, conspire in, or act as agents for national-security offences from using such property — to “cut the funding chain.” Critics noted the filing **did not spell out how the assets were linked to his crimes**. A hearing first set for **8 July** was cancelled and rescheduled; the **two-day hearing opened on 30 November 2026**, with Lai’s lawyers contesting the application ([Sing Tao](https://www.stheadline.com/society/3599723/) · [SCMP](https://www.scmp.com/news/hong-kong/law-and-crime/article/3348846/hong-kong-authorities-seek-forfeiture-order-properties-tied-jimmy-lais-crimes) · [The Standard](https://www.thestandard.com.hk/news/article/329925/DoJ-eyes-seizure-of-Jimmy-Lai-assets-worth-127m)).
+
 ## Impact on Press Freedom
 
 ### Hong Kong journalists face 'precarious' future after Jimmy Lai jailed
