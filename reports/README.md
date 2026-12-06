@@ -119,6 +119,33 @@ promotes matured proposals (step 5b — see [Live issues](#live-issues)).
 7. **Notify** — send one concise push notification with the severity counts
    and a one-line headline per 🔴/🟡 item (no doc link — there is no doc).
 
+## Page status stickers
+
+Every `sites.*` page carries a **status sticker** — a coloured pill at the top
+showing the *subject's* real-world state (**not** our archiving progress, which
+stays as the terse `(State: …)` line inside `## Archives`). It is driven by a
+`status:` frontmatter field — so it stays machine-readable (the watchlist #51
+can read it) — and styled centrally by `header.html` (injected site-wide via
+`publishing.customHeaderPath`), so the design can't drift into the way the old
+`(State:)` strings did.
+
+Controlled vocabulary (`status:` value → pill):
+
+- `live` 🟢 **Live** — operating, not under acute threat (e.g. overseas NGOs).
+- `atrisk` 🔴 **At risk** — operating under visible pressure (raids, audits, arrests, funding cut-off).
+- `gone` ⚪ **Gone** — disbanded, shut, or defunct.
+- `blocked` 🟠 **Blocked** — site blocked/offline but the org still exists.
+
+Snippet (first line of the body, after the frontmatter) — change the modifier
+class, the label, and the `status:` field together:
+
+```
+<span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">disbanded 29 Jun 2025</span>
+```
+
+The note is a short plain-text detail (when/why). Colour never carries meaning
+alone — the word does — so it degrades gracefully if the CSS ever fails to load.
+
 ## Live issues
 
 A **live issue** is a GitHub issue that tracks a topic the archive is

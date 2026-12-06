@@ -4,7 +4,10 @@ title: Stand News|立場新聞
 desc: ''
 updated: 1790640000000
 created: 1650505108657
+status: gone
 ---
+
+<span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">forced to close, 29 Dec 2021</span>
 
 Related: [[📰 Press Freedom under Siege|press-freedom]] | [[⚖️ Jimmy Lai|faces-of-the-crackdown.jimmy-lai]] | [[Apple Daily|sites.appledaily]]
 

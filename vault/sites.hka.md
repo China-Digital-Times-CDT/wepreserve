@@ -4,7 +4,10 @@ title: HKA|支聯會
 desc: ''
 updated: 1792886400000
 created: 1650856633198
+status: gone
 ---
+
+<span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">disbanded, 25 Sep 2021</span>
 
 香港市民支援愛國民主運動聯合會，簡稱支聯會或港支聯， 是香港曾經一個泛民主派政治組織，於1989年5月21日在香港支持八九民運的全球華人大遊行中成立，設有包括「釋放民運人士、平反八九民運」等在內的五大綱領，首屆主席由司徒華擔任。1990年至2019年，支聯會曾連續30年無間斷舉辦六四遊行、維園燭光集會。高峰期時，泛民主派有約一半的立法會議員同時身兼支聯會成員身份。2021年9月25日，特別會員大會通過解散決議。(URL: http://www.alliance.org.hk/, redictect to https://hka8964.wordpress.com/) (FB Page: https://www.facebook.com/hkalliance)
 

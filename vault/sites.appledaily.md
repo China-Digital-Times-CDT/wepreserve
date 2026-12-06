@@ -4,7 +4,10 @@ title: Apple Daily|蘋果日報
 desc: ''
 updated: 1793596424000
 created: 1648613477814
+status: gone
 ---
+
+<span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">forced to close, 24 Jun 2021</span>
 
 >
 Apple Daily was a newspaper published in Hong Kong from 1995 to 2021. Founded by Jimmy Lai, it was one of the best-selling Chinese language newspapers in Hong Kong. Along with entertainment magazine Next Magazine, Apple Daily was part of Next Digital. The paper published print and digital editions in Traditional Chinese, as well as a digital-only English edition. A sister publication of the same name remains operational online in Taiwan under a joint venture between Next Digital and other Taiwanese companies.

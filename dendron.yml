@@ -76,6 +76,7 @@ preview:
     automaticallyShowPreview: false
 publishing:
     siteUrl: https://savehkonline.org
+    customHeaderPath: header.html
     enableFMTitle: true
     enableNoteTitleForLink: true
     enableMermaid: true

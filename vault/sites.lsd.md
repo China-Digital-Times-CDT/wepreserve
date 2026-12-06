@@ -4,7 +4,12 @@ title: LSD|社民連
 desc: ''
 updated: 1792886400000
 created: 1652203938749
+status: gone
 ---
+
+<span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">disbanded 29 Jun 2025</span>
+
+> **Disbanded 29 June 2025.** After nearly 19 years, the League of Social Democrats announced its dissolution, citing “immense political pressure” and concern for its members’ safety — the last Hong Kong pro-democracy party that still staged street protests. Chair Chan Po-ying said almost all its leadership faced imprisonment over acts of civil disobedience ([Al Jazeera](https://www.aljazeera.com/news/2025/6/29/hong-kong-league-of-social-democrats-announces-disbandment) · [RFA](https://www.rfa.org/english/china/2025/06/27/social-democrats-hong-kong-disband)).
 
 社會民主連線（英語：League of Social Democrats），簡稱社民連（LSD），是香港一個以左翼為意識形態的民主派政黨。社民連成立於2006年10月1日，機關刊物是《抗命》。(URL: https://www.lsd.org.hk/)
 

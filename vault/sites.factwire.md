@@ -4,7 +4,10 @@ title: Factwire|傳真社
 desc: ''
 updated: 1792886400000
 created: 1650474501518
+status: gone
 ---
+
+<span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">dissolved, 2022</span>
 
 https://www.factwire.org
 status: Closed

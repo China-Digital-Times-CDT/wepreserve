@@ -1,0 +1,32 @@
+<!-- SaveHKOnline — site-wide status stickers.
+     Injected into every published page's <head> via publishing.customHeaderPath.
+     Solid fills + white text read correctly on both light and dark page
+     backgrounds; if the CSS ever fails to load, the plain word still conveys
+     the status, so meaning never rides on colour alone. -->
+<style>
+.shko-status{
+  display:inline-block;
+  font-size:.70rem;
+  font-weight:700;
+  line-height:1;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  padding:.36em .66em;
+  border-radius:999px;
+  color:#fff;
+  vertical-align:middle;
+  white-space:nowrap;
+  box-shadow:0 1px 2px rgba(0,0,0,.2);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+.shko-status--live{background:#15803d;}    /* green  — operating, not under acute threat */
+.shko-status--atrisk{background:#dc2626;}   /* red    — operating under visible pressure   */
+.shko-status--gone{background:#4b5563;}     /* grey   — disbanded / shut / defunct          */
+.shko-status--blocked{background:#b45309;}  /* amber  — site blocked / offline, org extant  */
+.shko-status__note{
+  font-size:.82rem;
+  opacity:.78;
+  margin-left:.55em;
+  font-style:italic;
+}
+</style>

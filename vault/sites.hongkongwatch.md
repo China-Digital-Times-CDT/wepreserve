@@ -4,7 +4,10 @@ title: Hong Kong Watch
 desc: ''
 updated: 1754163109053
 created: 1650423908013
+status: live
 ---
+
+<span class="shko-status shko-status--live">Live</span> <span class="shko-status__note">UK-based, operating</span>
 
 Founded by [Benedict Rogers](https://en.wikipedia.org/wiki/Benedict_Rogers), Hong Kong Watch is a non-governmental organisation based in the United Kingdom that was established to monitor the conditions of human rights, freedoms and rule of law in Hong Kong. 
 

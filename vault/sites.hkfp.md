@@ -4,7 +4,10 @@ title: Hong Kong Free Press
 desc: ''
 updated: 1653380387775
 created: 1648712132647
+status: atrisk
 ---
+
+<span class="shko-status shko-status--atrisk">At risk</span> <span class="shko-status__note">operating under pressure</span>
 
 >
 Founded in 2015, Hong Kong Free Press is an impartial, non-profit, award-winning English-language newspaper.
