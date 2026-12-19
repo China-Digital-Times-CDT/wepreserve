@@ -181,6 +181,36 @@ built → **`active-watch`** while a routine or the news cycle feeds it →
 the page is mature. The registry at any moment is
 `gh issue list --label live`.
 
+**`annual`** (a label used alongside `live` or on its own) marks a
+**calendar ticket**: a recurrence on a long cycle, such as the HKJA
+press-freedom index each December (#54). The issue stays open between cycles,
+names the window, and says what to capture when it opens. The weekly review
+raises it only when the window is near.
+
+## Preserved records (document fingerprints)
+
+A **primary document** (a government annex, court filing, expulsion order,
+sanctions designation, or a social post that could vanish) is preserved as a
+file plus a fingerprint, **not re-hosted**:
+
+1. **Store the file privately** in the R2 master bucket:
+   `shko/legal/<topic>/YYYY-MM-DD_<issuer>_<short-desc>.pdf` (social posts:
+   `shko/social-media/<person>/…`). Keep it private by default. A public
+   mirror is a deliberate, separate decision.
+2. **Fingerprint it.** Run `sha256sum` locally, upload, then check the
+   remote copy with `rclone cat r2:shko/<key> | sha256sum`. Append the
+   line to that folder's `SHA256SUMS.txt` (one per folder).
+3. **Publish only the source URL and the full SHA-256** on the page, in a
+   "Preserved records, and how to verify them" block. Describe the
+   fingerprint as a **tamper-evidence seal** and tell readers how to check it
+   (`sha256sum` / `shasum -a 256` / `Get-FileHash`).
+4. **No mugshots or wanted notices.** Preserve text annexes and filings.
+   Never republish police notice imagery. Where an official item has no PDF
+   (an inline press release), capture the page as a WACZ or screenshot and
+   fingerprint that instead.
+5. Record the R2 key and the hash in the topic's live issue as well, so the
+   evidence trail survives outside the vault.
+
 ## Core topics
 
 background · book-censorship · faces-of-the-crackdown (+ person pages) ·

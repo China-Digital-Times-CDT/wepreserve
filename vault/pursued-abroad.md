@@ -2,7 +2,7 @@
 id: 1okuqbht1w0wek2u6wu3a4k
 title: "🌏 Pursued Abroad|跨境追緝"
 desc: The lawyers, legislators, unionists, scholars, journalists and young organisers Hong Kong pursues beyond its borders under national-security law — who they are, what they do, and what has been done to their families since 2023.
-updated: 1792454400000
+updated: 1797722753959
 created: 1792454400000
 ---
 
@@ -121,6 +121,22 @@ Each round paired court warrants with police reward notices, and every reward ha
 
 When the first eight were named, Chief Executive John Lee said: *"The only way to end their destiny of being an abscondee who will be pursued for life is to surrender."* ([info.gov.hk transcript](https://www.info.gov.hk/gia/general/202307/04/P2023070400316.htm)).
 
+### Preserved records, and how to verify them | 存檔紀錄
+
+With each round, the government published an **annex**: a text table naming each person, the offence alleged, and its account of "the facts of the case". These annexes are the official record of what Hong Kong says these people did. Government pages can be edited or taken down, so the archive keeps a dated private copy of each one. We **do not republish them**. They are the government's allegations, not findings, and we do not re-host wanted notices. Below are the source link and the file's **SHA-256 fingerprint**. The fingerprint works as a tamper-evidence seal: if a single byte of the file changes, the fingerprint changes too.
+
+| Date | Document | SHA-256 |
+|---|---|---|
+| 3 Jul 2023 | Warrants, round 1 (8 people): [annex PDF](https://gia.info.gov.hk/general/202307/03/P2023070300526_424125_1_1688396853946.pdf) | `d23c387e68d743de32159ae25a1ba2ab1d40127b395ab8359d860c57e3b655c8` |
+| 14 Dec 2023 | Warrants, round 2 (5 people): [annex PDF](https://gia.info.gov.hk/general/202312/14/P2023121400617_442112_1_1702554754971.pdf) | `bbaecf23f8e8c1adccd153ed1ff975cb196044caf43f4235ba79254f653282fa` |
+| 12 Jun 2024 | "Specified absconders" (6 people): [annex PDF](https://gia.info.gov.hk/general/202406/12/P2024061200018_460931_1_1718150675198.pdf) | `c879bc6463575e9a84933671c937a53e34439fb2528c0ca8d93732c05b7c2fab` |
+| 24 Dec 2024 | Warrants, round 3 (6 people): [annex PDF](https://gia.info.gov.hk/general/202412/24/P2024122400514_481615_1_1735039902998.pdf) | `8579ecfafbe9bcd6b206dccdc7e0fba1a39fa7f7bd39eb212e384c0b25dc93e1` |
+| 24 Dec 2024 | "Specified absconders" (7 people): published inline in the [press release](https://www.info.gov.hk/gia/general/202412/24/P2024122400244.htm), with no PDF | *capture pending* |
+| 25 Jul 2025 | Warrants, round 4 ("Hong Kong Parliament"): [annex PDF](https://gia.info.gov.hk/general/202507/25/P2025072500736_503916_1_1753435342049.pdf) | `ed742273c889c840559a2970e4e85937ea6632ba2d820b72fff344c9ee8fc607` |
+| 4 Aug 2025 | "Specified absconders" (16 people): [annex PDF](https://gia.info.gov.hk/general/202508/04/P2025080400303_505192_1_1754278467727.pdf) | `e3bf549b3e8ce483f8893db973cbd315b33f37bc674176cfd19caddf1a20c4a9` |
+
+**To check a copy yourself:** download the PDF and run `sha256sum <file>` (Linux), `shasum -a 256 <file>` (macOS) or `Get-FileHash <file>` (Windows PowerShell). A matching result means your file is byte-for-byte the one we preserved. All six annexes were preserved on 12 December 2026, and on 19 December 2026 the government's links still served identical files. If a file at these links ever stops matching, the government's copy has changed, and the copy kept in the archive is the reference.
+
 ## How the law reaches abroad | 法律如何越境
 
 <figure style="margin:0.5rem 0 1rem 0;">
@@ -144,6 +160,19 @@ When the first eight were named, Chief Executive John Lee said: *"The only way t
 - **Only Washington has sanctioned anyone.** In March 2025 the US sanctioned six Hong Kong officials, including the Secretary for Justice and the Police Commissioner, citing the targeting of "19 pro-democracy activists… including a U.S. citizen and four other U.S. residents" ([State Department](https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy)). As one British MP told the Commons in March 2026, *"the UK, which used to run Hong Kong, has sanctioned absolutely nobody"* ([Hansard](https://hansard.parliament.uk/Commons/2026-03-03/debates/C629FE3B-7C63-4C81-B7E2-4C5A4BA98BEF)).
 - **Protection.** Britain, Australia and Canada have granted asylum, refugee status or resettlement to several of those named. Britain also convicted the Hong Kong trade office's London manager and a Border Force officer of spying on dissidents, and Canada's foreign-influence registry took effect in August 2026.
 - **Hong Kong's answer** to every statement has been the same: extraterritoriality "is in fact a common feature of national security laws", and "No country should harbour criminals" ([info.gov.hk](https://www.info.gov.hk/gia/general/202307/04/P2023070400443.htm)).
+
+## Part of a wider pattern, country by country | 跨國模式
+
+Hong Kong's warrants and rewards are one strand of something larger. The same state apparatus, led by the mainland's **Ministry of State Security**, also reaches mainland dissidents and Taiwanese people abroad. In the countries where these people live, the clearest evidence is usually a **host-state file**: a charge, a conviction, an expulsion order or a sanctions designation. Below, country by country, are the cases where a host state has acted on the record.
+
+- **🇬🇧 United Kingdom.** In May 2026 a London jury convicted the Hong Kong Economic and Trade Office's office manager and a former Border Force officer of assisting a foreign intelligence service by researching UK-based dissidents. They were jailed for 8 and 10 years ([CPS](https://www.cps.gov.uk/cps/news/updated-sentence-cps-secures-convictions-hong-kong-unlawful-surveillance-case)). In the same period, letters about Carmen Lau and Tony Chung went to their neighbours, and sexualised fakes followed (see *Neighbours, inboxes and spies abroad* above).
+- **🇦🇺 Australia.** On 8 December 2026 federal police charged **Yixin Shen**, a 40-year-old Sydney accountant and Australian citizen, with intentional foreign interference and knowingly supporting a foreign intelligence agency, which they identified as the Ministry of State Security. The charges carry up to 20 and 15 years. Police allege he gathered information on "pro-Hong Kong democracy activists, senior religious leaders, Australian high office holders", then hired a private investigator to collect a Hong Kong democracy activist's addresses, occupation, bank details, assets and associates ([HKFP/AFP](https://hongkongfp.com/2026/12/08/australian-police-charge-man-with-spying-on-hong-kong-activists-for-chinese-intelligence/)). Earlier in 2026 Australia jailed one man for reckless foreign interference and charged two others over a Buddhist group banned in China.
+- **🇺🇸 United States.** On 4 October 2026 the FBI arrested **Wanying Zhang**, 34, of Irvine, California, at Los Angeles airport before a flight to China. She is charged with acting as an unregistered foreign agent. Prosecutors say she travelled to Seattle in 2025 at the direction of Chinese officials and sent photos, video and licence-plate details of **Lai Ting-yu**, son of Taiwan's President Lai Ching-te, and his family back to China ([Al Jazeera/Reuters](https://www.aljazeera.com/news/2026/10/5/fbi-arrests-chinese-foreign-agent-for-spying-on-taiwan-presidents-son); [AsiaNews Network](https://asianews.network/fbi-arrests-california-realtor-over-alleged-china-spy-mission-targeting-taiwan-presidents-son/)). Washington is also the only government to have sanctioned Hong Kong officials over the bounties (see above).
+- **🇮🇹 Italy.** In November 2026 Milan prosecutors closed an investigation into a China-linked network accused of tracking and harassing **Li Ying (李老師, "Teacher Li")**. Li is the Italy-based artist whose X account documented China's 2022 "White Paper" protests ([Reuters via US News](https://www.usnews.com/news/world/articles/2026-11-06/italian-prosecutors-target-china-linked-network-accused-of-tracking-dissident)). Li's team says Italy then deported eight Chinese nationals who had helped "Chinese overseas police" target him ([Decode39](https://decode39.com/13820/italy-moves-against-8-chinese-nationals-tied-to-targeting-activist-teacher-li/)).
+- **🇨🇦 Canada.** An MP suggested people could take Joe Tay to the consulate for the reward, and the RCMP looked into the remark (see above). Canada's foreign-influence transparency registry took effect in August 2026. Canada also took in **Zhang Xinyan** after Thailand detained her (see *The diaspora vote*).
+- **🇹🇭 Thailand.** Thailand is a transit country, not a refuge. Zhang Xinyan, a UN-recognised refugee named in the July 2025 round, was held in Bangkok and blocked from a resettlement flight before Canada intervened ([HRW](https://www.hrw.org/news/2026/07/14/thailand-dont-forcibly-return-chinese-dissidents)).
+
+Not yet mapped here: Germany and France, which host Hong Kong exiles, and the far older campaigns against Tibetans and Uyghurs abroad. The archive tracks this section as a standing watch. Primary documents (charge sheets, court records, expulsion orders) are added to the preserved records as they are obtained.
 
 ## What comes next | 接下來
 

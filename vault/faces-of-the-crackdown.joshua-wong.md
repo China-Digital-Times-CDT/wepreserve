@@ -2,7 +2,7 @@
 id: k96jbfw1qtqp2c3ip7njw988
 title: "⚖️ Joshua Wong|黃之鋒"
 desc: The teenage face of Hong Kong's 2014 Umbrella Movement turned serial national-security defendant — jailed in the Hong Kong 47 case and, in 2026, pleading guilty to a second charge that could mean life.
-updated: 1794172471000
+updated: 1797722753959
 created: 1789128000000
 ---
 
@@ -57,6 +57,22 @@ Nearly six years into continuous detention, a different Wong emerges from the le
 
 He has filled the years: reading widely (he mails Chin newspaper clippings on the Beatles and the Second World War), putting on muscle, and taking up the guitar. But the weight of the sentence runs through the letters. "**Fretting about whether it's 2032 or 2037, my mental state is hardly all right,**" he wrote of his uncertain release. He turns the idea of duty over on itself — "**Responsibility is, in fact, response-ability. But who will respond?**" — and still holds himself to the standard of his teens: "**Only by refusing a life of mediocrity can we be worthy of the world we envisioned.**" One quiet grief recurs through the correspondence: as the years pass, fewer letters arrive ([HKFP](https://hongkongfp.com/2026/11/16/joshua-wongs-prison-letters-reveal-inner-shift-as-hong-kong-activist-faces-another-decade-behind-bars/)).
 
+## Write to him | 寫信俾佢
+
+His letters return to one quiet grief: as the years pass, fewer letters arrive. Writing to him is one of the few kinds of solidarity that still reaches him. When Wong was remanded in custody in November 2020, his team announced a forwarding box for letters to him and to his fellow defendants Agnes Chow and Ivan Lam ([@joshuawongcf, 24 Nov 2020](https://twitter.com/joshuawongcf/status/1331287026243657728) · [archived](https://web.archive.org/web/20201124180200/https://twitter.com/joshuawongcf/status/1331287026243657728)):
+
+> **P.O. Box 73962, Kowloon Central Post Office, Yau Ma Tei, Kowloon, Hong Kong**
+> No need to put your name on the envelope.
+
+The same thread set out what to send and what to avoid ([archived](https://web.archive.org/web/20201124212318/https://twitter.com/joshuawongcf/status/1331287028215017474)):
+- ✅ Share your life, or your thoughts on current affairs. Write on plain printer paper.
+- ❌ Don't include personal details or anything about protests: prison staff read every letter.
+- ❌ No cards or cardboard, no shimmer ink, and no stickers, bookmarks or other extras. These are held back.
+
+Long-running Hong Kong letter-writing campaigns add one more piece of advice: if you want a reply, write your name and return address **inside** the letter, not on the envelope. Use enough postage, and expect replies to be slow.
+
+*This address was announced in 2020, and we have not yet confirmed that it is still checked during his current sentence. Please check with a current source before you write. The archive keeps a fingerprinted copy of the announcement (SHA-256 `e6bcff95ea5525cf0f70d283ff5f2176da8ed30cec91ec87774641163568cfd6`, the Wayback capture linked above).*
+
 ## Even the film is under review (2026)
 
 Wong's story reached a global audience through **_Joshua: Teenager vs. Superpower_** (2017), the 78-minute Netflix documentary by American director **Joe Piscatella** that follows his Scholarism years and features **Nathan Law** and **Agnes Chow**. Nearly a decade on, the film itself became a target. On **15 September 2026**, Hong Kong's **Security Bureau** said it was "**taking follow-up action**" over the documentary — still streamable in the city, rated 13+ — stressing that "**all films broadcast in the city must meet Hong Kong law**," including the National Security Law and the 2024 Safeguarding National Security Ordinance. Whether any act amounts to a crime, it said, "depends on the facts and circumstances of each case" and "cannot be judged in the abstract"; if violations were found, "law-enforcement agencies will act according to the law" ([Dim Sum Daily](https://www.dimsumdaily.hk/security-bureau-reviewing-netflix-film-on-joshua-wong/)).
@@ -72,6 +88,7 @@ Wong's activism made him one of the movement's most decorated figures abroad —
 - [HKFP: Joshua Wong sentenced to 10 years over foreign collusion (5 Nov 2026)](https://hongkongfp.com/2026/11/05/breaking-jailed-hong-kong-activist-joshua-wong-sentenced-to-10-years-over-foreign-collusion/)
 - [CNN: Joshua Wong handed another 10 years in jail (5 Nov 2026)](https://www.cnn.com/2026/11/04/china/hong-kong-china-joshua-wong-sentence-hnk-intl)
 - [HKFP: Police welcome 10-year sentence amid int'l outcry; Amnesty responds (5 Nov 2026)](https://hongkongfp.com/2026/11/05/truly-reflective-of-his-offence-police-welcome-10-year-prison-sentence-for-activist-joshua-wong-amid-intl-outcry/)
+- [@joshuawongcf (Wong's team): letters thread with the P.O. Box address (24 Nov 2020)](https://twitter.com/joshuawongcf/status/1331287026243657728) ([archived](https://web.archive.org/web/20201124180200/https://twitter.com/joshuawongcf/status/1331287026243657728))
 - [HKFP: Joshua Wong's prison letters reveal an inner shift (Hans Tse, 15 Nov 2026)](https://hongkongfp.com/2026/11/16/joshua-wongs-prison-letters-reveal-inner-shift-as-hong-kong-activist-faces-another-decade-behind-bars/)
 - [SCMP: Joshua Wong jailed for 10 years over bid to instigate sanctions (5 Nov 2026)](https://www.scmp.com/news/hong-kong/law-and-crime/article/3373335/joshua-wong-jailed-10-years-over-bid-instigate-sanctions-beijing-hong-kong)
 - [RFI: Süddeutsche Zeitung — "Joshua Wong is the symbol of an entire generation" (8 Nov 2026)](https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261108-%E5%8D%97%E5%BE%B7%E6%84%8F%E5%BF%97%E6%8A%A5-%E9%BB%84%E4%B9%8B%E9%94%8B%E6%98%AF%E6%95%B4%E6%95%B4%E4%B8%80%E4%BB%A3%E4%BA%BA%E7%9A%84%E8%B1%A1%E5%BE%81) ([archived](https://web.archive.org/web/20261108211313/https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261108-%E5%8D%97%E5%BE%B7%E6%84%8F%E5%BF%97%E6%8A%A5-%E9%BB%84%E4%B9%8B%E9%94%8B%E6%98%AF%E6%95%B4%E6%95%B4%E4%B8%80%E4%BB%A3%E4%BA%BA%E7%9A%84%E8%B1%A1%E5%BE%81))
