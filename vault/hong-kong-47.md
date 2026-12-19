@@ -2,7 +2,7 @@
 id: gvw1ox7itfk6rrbvvp082bey
 title: "⚖️ The Hong Kong 47|民主派初選案"
 desc: The largest case ever brought under Hong Kong's National Security Law — 47 pro-democracy figures prosecuted for conspiracy to subvert state power over a 2020 opposition primary election.
-updated: 1789128000000
+updated: 1797723140871
 created: 1789128000000
 ---
 
@@ -60,6 +60,15 @@ By early 2026, some of the shorter-sentenced defendants — credited with years 
 ## Why it matters
 
 The case criminalised the ordinary machinery of opposition politics — a primary, a manifesto, a plan to win seats and use them. Prosecutors did not allege violence; the "subversion" lay in the **intention to win a legislative majority and use its budget veto**. That theory, now upheld on appeal, marks how far the NSL has redrawn the limits of dissent: the same years that saw the [[Hong Kong Alliance|sites.hka]] convicted for a Tiananmen slogan, [[faces-of-the-crackdown.jimmy-lai]] jailed for his newspaper, and the city's [[bookshops raided|book-censorship]], also saw an entire pro-democracy generation — its scholars, students, unionists and reporters — imprisoned for contesting an election.
+
+## Write to them | 寫信俾佢
+
+Many of the 47 are still in prison, and letters from outside matter more as the years pass. We list a channel only after confirming it is current. Old circulated lists often carry dead addresses or the names of people who have since been released.
+
+- **Owen Chow 鄒家成.** Owen Chow is one of Amnesty International's *Write for Rights* cases for 2026. Amnesty says he was sentenced to more than 12 years in total across his cases (his 7 years 9 months in this case plus two others) and may not be released until 2032 ([Amnesty](https://www.amnesty.org/en/petition/free-owen-chow/)). Amnesty forwards solidarity cards for him through its national sections. **Amnesty Netherlands**, *t.a.v. Individuals at Risk*, Postbus 1968, 1000 BZ Amsterdam, accepts cards until **February 2027**. Write in English; Amnesty suggests a message like "You are not forgotten" ([Amnesty NL card](https://www.amnesty.nl/content/uploads/2026/07/Amnesty_GRTZ_Owen_A5.pdf)). **Amnesty Australia** collects letters and cards at Locked Bag 23, Broadway NSW 2007, until **31 January 2027** ([toolkit](https://www.amnesty.org.au/write-for-rights-2026-activist-toolkit/)). You can also sign the [online petition](https://www.amnesty.org/en/petition/free-owen-chow/).
+- **Joshua Wong 黃之鋒.** See [[Write to him|faces-of-the-crackdown.joshua-wong]]. A forwarding P.O. box was announced in 2020; we have not confirmed it is still in use.
+
+We will add others as their channels are verified. Do not put anything in a letter that could put the writer or the recipient at risk: prison staff read all mail.
 
 ## Sources
 
