@@ -57,6 +57,30 @@ HUBS = [
     ("sites", "M3 4h18v4H3z M5 8v12h14V8 M10 12h4", "網站典藏",
      "The newsrooms, unions and civil-society sites we have preserved.", "Preserved Sites"),
 ]
+# Styles travel with the markup: the site's Next.js head is rebuilt on hydration,
+# which drops <style> injected via header.html, but a <style> in the note body stays.
+CSS = (
+    ".shko-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin:20px 0 28px;line-height:1.45}"
+    ".shko-tile{background:#fff;border:1px solid #e3e5e8;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 2px rgba(16,24,40,.04)}"
+    ".shko-tile__head{display:flex;gap:14px;align-items:center;color:#17191c!important;text-decoration:none!important}"
+    ".shko-tile__head:hover .shko-tile__title{text-decoration:underline}"
+    ".shko-tile__icon{flex:none;width:54px;height:54px;border-radius:14px;background:#eaf1fb;color:#1f5fbf;display:flex;align-items:center;justify-content:center}"
+    ".shko-tile__name{display:flex;flex-direction:column;gap:2px;min-width:0}"
+    ".shko-tile__title{font-size:18px;font-weight:650;line-height:1.25}"
+    ".shko-tile__zh{font-size:15px;color:#5b616b}"
+    ".shko-tile__intro{margin:0!important;font-size:15px;color:#3d434b}"
+    ".shko-tile__subs{margin:0!important;padding:12px 0 0!important;list-style:none!important;border-top:1px solid #eef0f2;display:flex;flex-direction:column;gap:6px;flex-grow:1}"
+    ".shko-tile__subs li{margin:0!important;padding-left:14px;position:relative;font-size:14.5px;line-height:1.4}"
+    ".shko-tile__subs li::before{content:\"›\";position:absolute;left:0;color:#9aa1aa}"
+    ".shko-tile__subs li.shko-tile__more::before{content:\"\"}"
+    ".shko-tile__more a{color:#5b616b}"
+    ".shko-tile__latest{margin:0!important;font-size:13px;color:#5b616b;display:flex;gap:8px;align-items:baseline}"
+    ".shko-tile__latest b{font-weight:500;color:#2b3036}"
+    ".shko-tile__dot{flex:none;width:8px;height:8px;border-radius:50%;background:#c4c9cf;transform:translateY(-1px)}"
+    ".shko-tile--recent .shko-tile__dot{background:#c2410c}"
+    ".shko-tile--recent .shko-tile__latest b{font-weight:600}"
+)
+
 RECENT_DAYS = 14  # an orange dot marks collections updated within this many days
 
 SKIP_H2 = re.compile(r"^(sources|references|see also|archives|help preserve|香港中文報道|related|further reading)",
@@ -174,9 +198,9 @@ def fmt_date(iso):
 
 
 def render(tiles):
-    """Design A ("Cards", chosen 20 Dec 2026). Styles live in header.html (.shko-grid*)."""
+    """Design A ("Cards", chosen 20 Dec 2026). Styles are emitted inline (CSS above)."""
     e = html.escape
-    out = [START, '<div class="shko-grid">']
+    out = [START, '<style>' + CSS + '</style>', '<div class="shko-grid">']
     for t in tiles:
         subs = "".join('<li><a href="%s">%s</a></li>' % (e(s["url"]), e(s["title"])) for s in t["subs"])
         more = t["count"] - len(t["subs"])
