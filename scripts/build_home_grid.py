@@ -64,15 +64,17 @@ CSS = (
     ".shko-tile{background:#fff;border:1px solid #e3e5e8;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 2px rgba(16,24,40,.04)}"
     ".shko-tile__head{display:flex;gap:14px;align-items:center;color:#17191c!important;text-decoration:none!important}"
     ".shko-tile__head:hover .shko-tile__title{text-decoration:underline}"
-    ".shko-tile__icon{flex:none;width:54px;height:54px;border-radius:14px;background:#eaf1fb;color:#1f5fbf;display:flex;align-items:center;justify-content:center}"
+    ".shko-tile__icon{flex:none;width:54px;height:54px;border-radius:14px;background:#ecf6e8;color:#2f7d1f;display:flex;align-items:center;justify-content:center}"
     ".shko-tile__name{display:flex;flex-direction:column;gap:2px;min-width:0}"
     ".shko-tile__title{font-size:18px;font-weight:650;line-height:1.25}"
     ".shko-tile__zh{font-size:15px;color:#5b616b}"
     ".shko-tile__intro{margin:0!important;font-size:15px;color:#3d434b}"
     ".shko-tile__subs{margin:0!important;padding:12px 0 0!important;list-style:none!important;border-top:1px solid #eef0f2;display:flex;flex-direction:column;gap:6px;flex-grow:1}"
     ".shko-tile__subs li{margin:0!important;padding-left:14px;position:relative;font-size:14.5px;line-height:1.4}"
-    ".shko-tile__subs li::before{content:\"›\";position:absolute;left:0;color:#9aa1aa}"
-    ".shko-tile__subs li.shko-tile__more::before{content:\"\"}"
+    ".shko-grid .shko-tile__subs li{list-style:none!important}"
+    ".shko-grid .shko-tile__subs li::before{content:\"›\"!important;position:absolute!important;left:0!important;top:0!important;color:#9aa1aa!important;margin:0!important}"
+    ".shko-grid .shko-tile__subs li.shko-tile__more::before{content:\"\"!important}"
+    ".shko-tile__new{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;background:#fff1e8;color:#9a3412;font-size:11.5px;font-weight:600;vertical-align:1px}"
     ".shko-tile__more a{color:#5b616b}"
     ".shko-tile__latest{margin:0!important;font-size:13px;color:#5b616b;display:flex;gap:8px;align-items:baseline}"
     ".shko-tile__latest b{font-weight:500;color:#2b3036}"
@@ -202,12 +204,15 @@ def render(tiles):
     e = html.escape
     out = [START, '<style>' + CSS + '</style>', '<div class="shko-grid">']
     for t in tiles:
-        subs = "".join('<li><a href="%s">%s</a></li>' % (e(s["url"]), e(s["title"])) for s in t["subs"])
+        lt = t["latest"]
+        # The newest sub-section is listed first; tag it when the collection is recent.
+        tag_first = t["recent"] and lt["title"] and t["subs"] and t["subs"][0]["title"] == lt["title"]
+        subs = "".join('<li><a href="%s">%s</a>%s</li>' % (
+            e(s["url"]), e(s["title"]), '<span class="shko-tile__new">latest</span>' if (i == 0 and tag_first) else "")
+            for i, s in enumerate(t["subs"]))
         more = t["count"] - len(t["subs"])
         if more > 0:
             subs += '<li class="shko-tile__more"><a href="%s">+ %d more</a></li>' % (e(t["url"]), more)
-        lt = t["latest"]
-        what = (' · <a href="%s">%s</a>' % (e(lt["url"]), e(lt["title"]))) if lt["title"] else ""
         out.append(
             '<div class="shko-tile%s">'
             '<a class="shko-tile__head" href="%s">'
@@ -219,9 +224,9 @@ def render(tiles):
             '<p class="shko-tile__intro">%s</p>'
             '<ul class="shko-tile__subs">%s</ul>'
             '<p class="shko-tile__latest"><span class="shko-tile__dot" aria-hidden="true"></span>'
-            '<span><b>Updated %s</b>%s</span></p>'
+            '<span><b>Updated %s</b></span></p>'
             '</div>' % (" shko-tile--recent" if t["recent"] else "", e(t["url"]), e(t["icon"]),
-                        e(t["title"]), e(t["zh"]), e(t["intro"]), subs, fmt_date(lt["date"]), what))
+                        e(t["title"]), e(t["zh"]), e(t["intro"]), subs, fmt_date(lt["date"])))
     out += ["</div>", END]
     return "\n".join(out)
 
