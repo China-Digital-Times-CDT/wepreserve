@@ -2,7 +2,7 @@
 id: k96jbfw1qtqp2c3ip7njw988
 title: "⚖️ Joshua Wong|黃之鋒"
 desc: The teenage face of Hong Kong's 2014 Umbrella Movement turned serial national-security defendant — jailed in the Hong Kong 47 case and, in 2026, pleading guilty to a second charge that could mean life.
-updated: 1797722753959
+updated: 1797762714537
 created: 1789128000000
 ---
 
@@ -71,7 +71,8 @@ The same thread set out what to send and what to avoid ([archived](https://web.a
 
 Long-running Hong Kong letter-writing campaigns add one more piece of advice: if you want a reply, write your name and return address **inside** the letter, not on the envelope. Use enough postage, and expect replies to be slow.
 
-*This address was announced in 2020, and we have not yet confirmed that it is still checked during his current sentence. Please check with a current source before you write. The archive keeps a fingerprinted copy of the announcement (SHA-256 `e6bcff95ea5525cf0f70d283ff5f2176da8ed30cec91ec87774641163568cfd6`, the Wayback capture linked above).*
+*How current is it? Helpers collect letters at this box and forward them in batches, and it is shared with fellow prisoner Gwyneth Ho; do not put his name on the envelope ([HKFP guide, 2021](https://hongkongfp.com/2021/03/20/hkfp-guide-writing-to-prisoners-in-hong-kong/)). A Telegram channel that relays his prison letters still gave the box in April 2023 ([Telegram](https://t.me/s/youarenotalonehk_mailbox?q=73962)), and the Committee for Freedom in Hong Kong's prisoner profile still listed it in December 2025 ([archived 8 Dec 2025](https://web.archive.org/web/20251208080512/https://thecfhk.org/prisoner/joshua-wong-chi-fung-%E9%BB%83%E4%B9%8B%E9%8B%92/)). We have found no notice that it has closed, and no confirmation dated 2026. Letters can also go to the prison directly, but only with his full name and prisoner number on the envelope, and that number is not public. The archive keeps fingerprinted copies of the 2020 announcement (SHA-256 `e6bcff95ea5525cf0f70d283ff5f2176da8ed30cec91ec87774641163568cfd6`) and of the December 2025 profile (SHA-256 `4741afd4c969e23877479fb9c3ec89f21b6a2a645c4b7b1760a62c8aabc5c58a`). Checked 20 Dec 2026.*
+
 
 ## Even the film is under review (2026)
 
