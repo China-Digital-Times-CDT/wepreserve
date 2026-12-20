@@ -2,7 +2,7 @@
 id: mcinhplp2561j8cd3ggwbyy5
 title: "🎬 Films & Documentaries|紀錄片與電影"
 desc: The Hong Kong protest movement on film — a decade of documentaries and features, many banned or unshowable at home, gathered here with their trailers and where they can still be watched.
-updated: 1789732800000
+updated: 1797760509407
 created: 1789732800000
 ---
 
@@ -72,6 +72,14 @@ Hong Kong director **仲錦妮 (Chung Kam-nei)**'s short film won **Best Live Ac
 
 At the same ceremony Hong Kong cinema swept the major prizes, even as much of it cannot screen at home: *We Are Born Good* took **Best Film** and Best Original Screenplay, and **Chan Kam-hei**'s *Scenes from Departure* (離開即景) — a personal documentary set against the 2019 pro-democracy movement — won **Best Documentary Feature**. Beijing has kept mainland films and stars away from Golden Horse since 2019, leaving the awards a haven for the Hong Kong and Taiwanese work that Chinese censorship pushes out ([HKFP/AFP](https://hongkongfp.com/2026/11/23/hong-kong-cinema-takes-spotlight-at-taiwans-golden-horse-film-awards/)).
 
+### Dark Flame (污雲密埔, 2026)
+
+A 63-minute Cantonese documentary on the [[Wang Fuk Court fire|hong-kong-fire-2025]], filmed over the year after the blaze that killed 168 people. It was made by an uncredited Hong Kong production team, with the independent outlet **集誌社 The Collective** as co-producer. It premiered on **17 December 2026** on Taiwan's public broadcaster **PTS**, in its *Viewpoint* (紀錄觀點) documentary strand ([PTS](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693)).
+
+The film's eight chapters follow two families from the estate. **Ms Ho** refused to sell her flat to the government. **Ms Chung**'s family lost the grandmother and in the end accepted the government buyback. The film plays a recording in which a law-enforcement officer presses Ms Ho to take down an "I love Wang Fuk" (我愛宏福) banner from her window, citing offences such as criminal damage. One chapter, titled 「嬌」 ("Guilt"), examines former DAB councillor [[Peggy Wong 黃碧嬌|hong-kong-fire-2025.people]] and the proxy votes gathered before the renovation tender. She has denied wrongdoing and has not been charged ([Pulse HK News](https://pulsehknews.com/ptswanfuk/); commentary by former *Apple Daily* columnist 馮睎乾 via [台灣放送](https://www.telltaiwan.org/31041)).
+
+It streams free on PTS+ until **17 March 2027**, but only inside Taiwan. No Hong Kong broadcaster has shown it, so the people it records cannot watch it at home.
+
 ## Portraits
 
 - **_Joshua: Teenager vs. Superpower_** (2017, dir. Joe Piscatella) — the **Netflix** documentary on [[Joshua Wong|faces-of-the-crackdown.joshua-wong]]'s student years, still streamable in Hong Kong but, as of **September 2026**, under **Security Bureau "follow-up action"** for national-security compliance — the censorship drive reaching an international platform ([Netflix](https://www.netflix.com/title/80169348) · [IMDb](https://www.imdb.com/title/tt6333072/)).
@@ -98,6 +106,7 @@ Each title links to its IMDb page.
 | [Blue Island 憂鬱之島](https://www.imdb.com/title/tt15282802/) | 2022 | Chan Tze-woon | Generations of HK dissent | International only |
 | [The Hongkonger](https://www.imdb.com/title/tt25669916/) | 2022 | Acton Institute | Jimmy Lai | International only |
 | [Three Little Pigs 三隻小豬](https://www.goldenhorse.org.tw/film/programme/films/detail/4577) | 2026 | 仲錦妮 Chung Kam-nei | Protest aftermath; the jailed "little pigs" (short) | Int'l festival (Golden Horse) |
+| [Dark Flame 污雲密埔](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693) | 2026 | HK production team (uncredited), with 集誌社 | The Wang Fuk Court fire, one year on | Taiwan only (PTS TV + PTS+) |
 
 ## Preserve the record
 
@@ -113,3 +122,4 @@ If you have **festival programmes, posters, subtitle files, press kits or record
 - [Dim Sum Daily: Security Bureau reviewing Netflix film on Joshua Wong (15 Sept 2026)](https://www.dimsumdaily.hk/security-bureau-reviewing-netflix-film-on-joshua-wong/)
 - [CNA 中央社: Hong Kong short "Three Little Pigs" wins Golden Horse; team dedicates it to those in prison (22 Nov 2026)](https://www.cna.com.tw/news/amov/202611220170.aspx)
 - [HKFP/AFP: Hong Kong cinema takes spotlight at Taiwan's Golden Horse film awards (23 Nov 2026)](https://hongkongfp.com/2026/11/23/hong-kong-cinema-takes-spotlight-at-taiwans-golden-horse-film-awards/)
+- [PTS 紀錄觀點: 污雲密埔 Dark Flame (premiered 17 Dec 2026)](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693) · [Pulse HK News 追光者: 台灣公視播宏福苑大火紀錄片 (Dec 2026)](https://pulsehknews.com/ptswanfuk/) · [台灣放送: 馮睎乾 on 《污雲密埔》 (20 Dec 2026)](https://www.telltaiwan.org/31041)
