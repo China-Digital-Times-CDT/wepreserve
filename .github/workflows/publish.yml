@@ -110,6 +110,9 @@ jobs:
     - name: Apply template overrides (expand sidebar tree)
       run: cp "$GITHUB_WORKSPACE/scripts/overrides/DendronTreeMenu.tsx" .next/components/DendronTreeMenu.tsx
 
+    - name: Refresh homepage grid (latest sub-sections and update dates)
+      run: python3 scripts/build_home_grid.py --write
+
     - name: Export notes
       run: yarn dendron publish export --target github --yes
       

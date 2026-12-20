@@ -15,7 +15,7 @@ Checks:
      that has already passed (heuristic, for human review).
   4. Convention gaps (informational) — hub/site pages with no "Sources" and
      no "香港中文報道" block.
-  5. Orphan pages (informational) — no inbound wikilinks from any other page.
+  5. Orphan pages (informational) — no inbound wikilinks (or /notes/<id>/ links) from any other page.
 """
 import re
 import sys
@@ -41,6 +41,14 @@ convention = []      # (file,)
 inbound = {fn: 0 for fn in fnames}
 
 WIKILINK = re.compile(r"\[\[([^\]]+)\]\]")
+# Published-URL links (/notes/<id>/) also count as inbound: the homepage grid
+# (scripts/build_home_grid.py) links hubs that way, not by wikilink.
+NOTELINK = re.compile(r"/notes/([A-Za-z0-9]+)/")
+ID_TO_FN = {}
+for _f in files:
+    _m = re.search(r"^id:\s*(\S+)", open(_f, encoding="utf-8").read(3000), re.M)
+    if _m:
+        ID_TO_FN[_m.group(1)] = os.path.basename(_f)[:-3]
 
 def parse_frontmatter(text):
     if not text.startswith("---"):
@@ -75,6 +83,11 @@ for f in files:
             inbound[target] = inbound.get(target, 0) + 1
         if target not in fnames:
             broken.append((fn, f"[[{inner}]]", target))
+
+    for m in NOTELINK.finditer(text):
+        target = ID_TO_FN.get(m.group(1))
+        if target and target != fn:
+            inbound[target] = inbound.get(target, 0) + 1
 
     # stale pending dates (heuristic): a forward-looking phrase whose date has
     # now passed. Require the date to sit close after a "due/expected/..." cue,
