@@ -2,7 +2,7 @@
 id: mcinhplp2561j8cd3ggwbyy5
 title: "🎬 Films & Documentaries|紀錄片與電影"
 desc: The Hong Kong protest movement on film — a decade of documentaries and features, many banned or unshowable at home, gathered here with their trailers and where they can still be watched.
-updated: 1797760509407
+updated: 1797766839024
 created: 1789732800000
 ---
 
@@ -79,6 +79,8 @@ A 63-minute Cantonese documentary on the [[Wang Fuk Court fire|hong-kong-fire-20
 The film's eight chapters follow two families from the estate. **Ms Ho** refused to sell her flat to the government. **Ms Chung**'s family lost the grandmother and in the end accepted the government buyback. The film plays a recording in which a law-enforcement officer presses Ms Ho to take down an "I love Wang Fuk" (我愛宏福) banner from her window, citing offences such as criminal damage. One chapter, titled 「嬌」 ("Guilt"), examines former DAB councillor [[Peggy Wong 黃碧嬌|hong-kong-fire-2025.people]] and the proxy votes gathered before the renovation tender. She has denied wrongdoing and has not been charged ([Pulse HK News](https://pulsehknews.com/ptswanfuk/); commentary by former *Apple Daily* columnist 馮睎乾 via [台灣放送](https://www.telltaiwan.org/31041)).
 
 It streams free on PTS+ until **17 March 2027**, but only inside Taiwan. No Hong Kong broadcaster has shown it, so the people it records cannot watch it at home.
+
+*Preserved record:* the archive keeps a private copy of the [PTS programme page](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693) as captured on 20 Dec 2026, so the listing survives after the stream ends. Page HTML SHA-256 `77299a1ada4c0754de653e4e840309d7bd312e817eb36398fe36125392a6ff6d`; screenshot SHA-256 `6cda2a33f355ca34666d995c9d2f67f03649961b5aabd10914d57dab82a40d77`. The film itself is not archived here.
 
 ## Portraits
 
