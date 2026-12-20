@@ -2,7 +2,7 @@
 id: ebwvkii7n5nl76w21b65gm5
 title: "📰 Press Freedom under Siege|新聞自由淪陷"
 desc: How Hong Kong dismantled one of Asia's freest presses in half a decade — the raids that closed Apple Daily and Stand News, the revival of a colonial sedition law, and the steady criminalisation of journalism itself.
-updated: 1793750507000
+updated: 1797766706047
 created: 1790640000000
 ---
 
@@ -48,6 +48,16 @@ Tang was **released on bail shortly after midnight on 2 October**, after almost 
 Lee's case then broke new legal ground. On **3 December 2026**, national-security police **re-arrested her** in Sham Shui Po for allegedly **breaching the "action-restriction order"** imposed as a condition of her bail — she was said to have entered a place the order barred her from on both **1 and 3 December**. It was the **first arrest for that offence** — **section 86 of the Safeguarding National Security Ordinance** — since the Article 23 law took effect in 2024: the law lets a court restrict a bailed person's movements for up to **three months**, and breaching the order carries up to **a year's** imprisonment. Police accused her of "**openly challenging the authority**" of the national-security laws and of contempt of court; their statement did not name her, but multiple outlets identified her as Lee ([棱角 Points](https://points-media.com/最新/李盈姿被指違法院行動限制令-國安警以23條拘捕/) · [法庭線 The Witness](https://thewitnesshk.com/%E5%9C%8B%E5%AE%89%E8%99%95%E6%8B%9858%E6%AD%B2%E5%A5%B3%E5%AD%90-%E6%8C%87930%E8%A2%AB%E6%8D%95%E4%BF%9D%E9%87%8B%E5%BE%8C%E9%81%95%E8%A1%8C%E5%8B%95%E9%99%90%E5%88%B6%E4%BB%A4/)).
 
 Then the pressure moved from his reporting to his livelihood. On **7 October**, Tang said all of his **personal bank accounts had been frozen** — no advance notice, no formal freezing order shown — leaving him on cash, unable to take even food-delivery work, and, in his words, facing having to "resort to begging." No bank was named and no amount disclosed, and the authorities did not confirm ordering the freeze. It was first reported by the exile outlet **Points Media** (棱角媒體) and documented by the China Media Project's *[Lingua Sinica](https://lingua-sinica.org/frozen-out)*. Freezing the everyday banking of a journalist who has been charged with nothing echoes the asset and funding measures aimed at exiles abroad (see [[🌏 Pursued Abroad|pursued-abroad]]) — the same logic of cutting off money, now turned on someone still in the city.
+
+## Measuring the decline, and condemning the messenger (December 2026)
+
+On **10 December 2026** the **Hong Kong Journalists Association** (記協) published its annual press-freedom index. The **public's score fell to 40.2**, the lowest since the index began, about two points below 2024 and the first statistically significant drop in seven years (the public survey was not run in 2025). The **journalists' own index fell to 28.1**, from 28.9. The public poll of **506 residents** was run by telephone in September; **199 journalists** answered between September and October. The sharpest rises were in media **hesitating to criticise the government**, **self-censorship**, and the difficulty of getting information ([HKFP](https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/)).
+
+HKJA chair **Selina Cheng** tied the findings to the newsroom row over the **Wang Fuk Court fire anniversary**: a Now News director's axing of an anniversary episode, the kind of internal censorship, she said, that happens often but is almost never made known (see [[One Year On|hong-kong-fire-2025.anniversary]]). The government maintains that press freedom is intact.
+
+The answer came from the pro-Beijing **Hong Kong Federation of Journalists** (香港新聞工作者聯會), which accused the HKJA of "**exploiting**" the Tai Po fire, of "wantonly smearing" press freedom in Hong Kong, and of publishing findings with "zero credibility or scientific basis" ([HKFP](https://hongkongfp.com/2026/12/11/pro-beijing-press-group-accuses-journalists-union-of-exploiting-tai-po-fire-in-press-freedom-report/)). The index is measuring a newsroom climate in which the measurement itself is treated as an attack.
+
+*The index is published every December; the archive captures each edition (tracked in [issue #54](https://github.com/China-Digital-Times-CDT/wepreserve/issues/54)).*
 
 ## The weapons
 
@@ -97,4 +107,6 @@ Hong Kong's free press is being written out of the city's own memory — newsroo
 **香港中文報道 (Chinese-language HK coverage):**
 
 - [法庭線 The Witness：立場新聞案報道一覽](https://thewitnesshk.com/) — 法庭線本身亦為本檔案保存的對象：[[法庭線|sites.thewitness]]
+- [HKFP — Hong Kong press freedom index hits record low among public (10 Dec 2026)](https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/)
+- [HKFP — Pro-Beijing press group accuses journalists’ union of ‘exploiting’ Tai Po fire (11 Dec 2026)](https://hongkongfp.com/2026/12/11/pro-beijing-press-group-accuses-journalists-union-of-exploiting-tai-po-fire-in-press-freedom-report/)
 - [香港記者協會 HKJA 聲明](https://hkja.org.hk/) — [[記協|sites.hkja]]

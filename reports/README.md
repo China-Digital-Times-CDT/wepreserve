@@ -107,10 +107,14 @@ promotes matured proposals (step 5b — see [Live issues](#live-issues)).
      otherwise leave it waiting. Purely mechanical issues (a CI bug, a one-off
      fix) are out of scope. The point is to let topics mature on their own
      cadence and act only when one has earned the work.
+     *Finally*, scan the open **`annual`** issues (`labels=annual`): for each,
+     read its window and flag **📅 due** if it opens within about three weeks
+     of this run (name what to capture and where), else stay silent. See
+     [Annual tickets](#annual-tickets).
 6. **Report the digest as the run's final message** — do NOT publish or
    update any Claude Doc or artifact. Rank it 🔴 must-fix / 🟡 should-update /
    🟢 nice-to-have, with lineage items ahead of relevance-only ones inside 🟡,
-   plus a **📋 Live-issues review** section (one line per `live` issue:
+   plus a **📋 Live-issues review** section (any 📅 due `annual` tickets first, then one line per `live` issue:
    `#<n> <title> — 🆕 new / 🔭 retrospectable / ⏸ no change / ✅ mature`, with
    the one-line reason and any new material; 🆕 and 🔭 first, then any
    ▶ promote) and a Watchlist-status line. Must-fix items
@@ -181,11 +185,16 @@ built → **`active-watch`** while a routine or the news cycle feeds it →
 the page is mature. The registry at any moment is
 `gh issue list --label live`.
 
+### Annual tickets
+
 **`annual`** (a label used alongside `live` or on its own) marks a
 **calendar ticket**: a recurrence on a long cycle, such as the HKJA
-press-freedom index each December (#54). The issue stays open between cycles,
-names the window, and says what to capture when it opens. The weekly review
-raises it only when the window is near.
+press-freedom index each December (#54) or the Wang Fuk Court fire anniversary
+each 26 November. The issue stays open between cycles, names its **window**
+(month, and day where fixed), and says what to capture when it opens, with a
+**log of editions** at the bottom. The weekly review raises it only when the
+window is near (step 5b): **📅 due** when the window opens within about three
+weeks. After each capture, append a log bullet and keep the issue open.
 
 ## Preserved records (document fingerprints)
 
