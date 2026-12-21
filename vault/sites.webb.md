@@ -7,7 +7,7 @@ created: 1751321669226
 status: live
 ---
 
-<span class="shko-status shko-status--live">Live</span> <span class="shko-status__note">online</span>
+<span class="shko-status shko-status--live" style="display:inline-block;font-size:.70rem;font-weight:700;line-height:1;letter-spacing:.04em;text-transform:uppercase;padding:.36em .66em;border-radius:999px;color:#fff;vertical-align:middle;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.2);font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#15803d;">Live</span> <span class="shko-status__note" style="font-size:.82rem;color:#5b616b;margin-left:.55em;font-style:italic;">online</span>
 
 Webb-site.com is a Hong Kong-based financial news and information website, founded by David Webb in 1998. It provides independent analysis of Hong Kong's financial markets, companies, and government policies. The site is known for its critical stance on corporate governance issues and its advocacy for shareholder rights.
 https://webb-site.com

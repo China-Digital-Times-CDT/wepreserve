@@ -7,7 +7,7 @@ created: 1648712132647
 status: atrisk
 ---
 
-<span class="shko-status shko-status--atrisk">At risk</span> <span class="shko-status__note">operating under pressure</span>
+<span class="shko-status shko-status--atrisk" style="display:inline-block;font-size:.70rem;font-weight:700;line-height:1;letter-spacing:.04em;text-transform:uppercase;padding:.36em .66em;border-radius:999px;color:#fff;vertical-align:middle;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.2);font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#dc2626;">At risk</span> <span class="shko-status__note" style="font-size:.82rem;color:#5b616b;margin-left:.55em;font-style:italic;">operating under pressure</span>
 
 >
 Founded in 2015, Hong Kong Free Press is an impartial, non-profit, award-winning English-language newspaper.

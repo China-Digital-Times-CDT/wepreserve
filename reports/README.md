@@ -129,9 +129,10 @@ Every `sites.*` page carries a **status sticker** — a coloured pill at the top
 showing the *subject's* real-world state (**not** our archiving progress, which
 stays as the terse `(State: …)` line inside `## Archives`). It is driven by a
 `status:` frontmatter field — so it stays machine-readable (the watchlist #51
-can read it) — and styled centrally by `header.html` (injected site-wide via
-`publishing.customHeaderPath`), so the design can't drift into the way the old
-`(State:)` strings did.
+can read it) — and styled centrally by `scripts/status_pills.py`, which writes
+one fixed inline style per status, so the design can't drift into the way the
+old `(State:)` strings did. (`header.html` holds the same rules, but they only
+apply until the page's scripts load; see the step below.)
 
 Controlled vocabulary (`status:` value → pill):
 
@@ -146,6 +147,12 @@ class, the label, and the `status:` field together:
 ```
 <span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">disbanded 29 Jun 2025</span>
 ```
+
+Then run `python3 scripts/status_pills.py --write`: it adds the pill's look
+**inline** (keeping the classes). This is required: the site's Next.js template
+rebuilds `<head>` when the page loads and drops the `<style>` from
+`header.html`, so a pill styled only by class shows as plain text.
+`--check` exits 1 if any pill lacks its inline style.
 
 The note is a short plain-text detail (when/why). Colour never carries meaning
 alone — the word does — so it degrades gracefully if the CSS ever fails to load.

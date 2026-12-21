@@ -7,7 +7,7 @@ created: 1650505108657
 status: gone
 ---
 
-<span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">forced to close, 29 Dec 2021</span>
+<span class="shko-status shko-status--gone" style="display:inline-block;font-size:.70rem;font-weight:700;line-height:1;letter-spacing:.04em;text-transform:uppercase;padding:.36em .66em;border-radius:999px;color:#fff;vertical-align:middle;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.2);font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#4b5563;">Gone</span> <span class="shko-status__note" style="font-size:.82rem;color:#5b616b;margin-left:.55em;font-style:italic;">forced to close, 29 Dec 2021</span>
 
 Related: [[📰 Press Freedom under Siege|press-freedom]] | [[⚖️ Jimmy Lai|faces-of-the-crackdown.jimmy-lai]] | [[Apple Daily|sites.appledaily]]
 

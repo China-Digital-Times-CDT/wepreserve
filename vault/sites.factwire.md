@@ -7,7 +7,7 @@ created: 1650474501518
 status: gone
 ---
 
-<span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">dissolved, 2022</span>
+<span class="shko-status shko-status--gone" style="display:inline-block;font-size:.70rem;font-weight:700;line-height:1;letter-spacing:.04em;text-transform:uppercase;padding:.36em .66em;border-radius:999px;color:#fff;vertical-align:middle;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.2);font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#4b5563;">Gone</span> <span class="shko-status__note" style="font-size:.82rem;color:#5b616b;margin-left:.55em;font-style:italic;">dissolved, 2022</span>
 
 https://www.factwire.org
 status: Closed

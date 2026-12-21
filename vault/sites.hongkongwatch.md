@@ -7,7 +7,7 @@ created: 1650423908013
 status: live
 ---
 
-<span class="shko-status shko-status--live">Live</span> <span class="shko-status__note">UK-based, operating</span>
+<span class="shko-status shko-status--live" style="display:inline-block;font-size:.70rem;font-weight:700;line-height:1;letter-spacing:.04em;text-transform:uppercase;padding:.36em .66em;border-radius:999px;color:#fff;vertical-align:middle;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.2);font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#15803d;">Live</span> <span class="shko-status__note" style="font-size:.82rem;color:#5b616b;margin-left:.55em;font-style:italic;">UK-based, operating</span>
 
 Founded by [Benedict Rogers](https://en.wikipedia.org/wiki/Benedict_Rogers), Hong Kong Watch is a non-governmental organisation based in the United Kingdom that was established to monitor the conditions of human rights, freedoms and rule of law in Hong Kong. 
 

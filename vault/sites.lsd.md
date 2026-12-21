@@ -7,7 +7,7 @@ created: 1652203938749
 status: gone
 ---
 
-<span class="shko-status shko-status--gone">Gone</span> <span class="shko-status__note">disbanded 29 Jun 2025</span>
+<span class="shko-status shko-status--gone" style="display:inline-block;font-size:.70rem;font-weight:700;line-height:1;letter-spacing:.04em;text-transform:uppercase;padding:.36em .66em;border-radius:999px;color:#fff;vertical-align:middle;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.2);font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:#4b5563;">Gone</span> <span class="shko-status__note" style="font-size:.82rem;color:#5b616b;margin-left:.55em;font-style:italic;">disbanded 29 Jun 2025</span>
 
 > **Disbanded 29 June 2025.** After nearly 19 years, the League of Social Democrats announced its dissolution, citing “immense political pressure” and concern for its members’ safety — the last Hong Kong pro-democracy party that still staged street protests. Chair Chan Po-ying said almost all its leadership faced imprisonment over acts of civil disobedience ([Al Jazeera](https://www.aljazeera.com/news/2025/6/29/hong-kong-league-of-social-democrats-announces-disbandment) · [RFA](https://www.rfa.org/english/china/2025/06/27/social-democrats-hong-kong-disband)).
 
