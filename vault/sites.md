@@ -1,6 +1,6 @@
 ---
 id: wx39zljncctue32jn06u29u
-title: Collections
+title: "🗂️ Collections"
 desc: ''
 updated: 1653992736887
 created: 1648613469250

@@ -27,7 +27,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 VAULT = os.path.join(ROOT, "vault")
 START, END = "<!-- home-grid:start -->", "<!-- home-grid:end -->"
 
-# Curated: order, icon (24x24 stroke path), Chinese title, one-line intro,
+# Curated: order, fallback icon (24x24 stroke path; tiles show the menu emoji from title: when there is one), Chinese title, one-line intro,
 # optional display title. Everything else is derived from the vault.
 HUBS = [
     ("hong-kong-fire-2025", "M12 3c2 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 2 3 3 3 0-3-1-5 0-7z", "宏福苑大火",
@@ -65,6 +65,7 @@ CSS = (
     ".shko-tile__head{display:flex;gap:14px;align-items:center;color:#17191c!important;text-decoration:none!important}"
     ".shko-tile__head:hover .shko-tile__title{text-decoration:underline}"
     ".shko-tile__icon{flex:none;width:54px;height:54px;border-radius:14px;background:#ecf6e8;color:#2f7d1f;display:flex;align-items:center;justify-content:center}"
+    ".shko-tile__emoji{font-size:30px;line-height:1;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif}"
     ".shko-tile__name{display:flex;flex-direction:column;gap:2px;min-width:0}"
     ".shko-tile__title{font-size:18px;font-weight:650;line-height:1.25}"
     ".shko-tile__zh{font-size:15px;color:#5b616b}"
@@ -115,6 +116,12 @@ def clean_title(t):
     t = t.split("|")[0]
     t = re.sub(r"^[^\w(]+", "", t, flags=re.U)  # leading emoji / symbols
     return t.strip()
+
+
+def menu_emoji(t):
+    """The emoji the sidebar shows for this hub ('🔥 Hong Kong Fire 2025' -> '🔥'), or ''."""
+    m = re.match(r"^([^\w\s(\"']+)\s", t.split("|")[0], flags=re.U)
+    return m.group(1) if m else ""
 
 
 def slug(heading):
@@ -182,7 +189,7 @@ def tile(fname, icon, zh, intro, display=None, today=None):
             subs = [newest_sec] + [s for s in subs if s is not newest_sec]
         kind = "sections"
     return {
-        "fname": fname, "icon": icon, "title": display or clean_title(hub["title"]) or fname,
+        "fname": fname, "icon": icon, "emoji": menu_emoji(hub["title"]), "title": display or clean_title(hub["title"]) or fname,
         "recent": (today - dt.date.fromisoformat(latest["date"])).days <= RECENT_DAYS,
         "zh": zh, "intro": intro, "url": url(hub), "kind": kind,
         "count": len(subs), "subs": subs[:MAX_SUBS], "latest": latest,
@@ -213,19 +220,24 @@ def render(tiles):
         more = t["count"] - len(t["subs"])
         if more > 0:
             subs += '<li class="shko-tile__more"><a href="%s">+ %d more</a></li>' % (e(t["url"]), more)
+        # Same emoji as the sidebar menu (from the hub's title:); line icon only as fallback.
+        if t["emoji"]:
+            icon = '<span class="shko-tile__icon" aria-hidden="true"><span class="shko-tile__emoji">%s</span></span>' % e(t["emoji"])
+        else:
+            icon = ('<span class="shko-tile__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" '
+                    'stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" '
+                    'aria-hidden="true"><path d="%s"></path></svg></span>' % e(t["icon"]))
         out.append(
             '<div class="shko-tile%s">'
             '<a class="shko-tile__head" href="%s">'
-            '<span class="shko-tile__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" '
-            'stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" '
-            'aria-hidden="true"><path d="%s"></path></svg></span>'
+            '%s'
             '<span class="shko-tile__name"><span class="shko-tile__title">%s</span>'
             '<span class="shko-tile__zh" lang="zh-Hant">%s</span></span></a>'
             '<p class="shko-tile__intro">%s</p>'
             '<ul class="shko-tile__subs">%s</ul>'
             '<p class="shko-tile__latest"><span class="shko-tile__dot" aria-hidden="true"></span>'
             '<span><b>Updated %s</b></span></p>'
-            '</div>' % (" shko-tile--recent" if t["recent"] else "", e(t["url"]), e(t["icon"]),
+            '</div>' % (" shko-tile--recent" if t["recent"] else "", e(t["url"]), icon,
                         e(t["title"]), e(t["zh"]), e(t["intro"]), subs, fmt_date(lt["date"])))
     out += ["</div>", END]
     return "\n".join(out)
