@@ -2,7 +2,7 @@
 id: jl8k2mxp4vy7nrt1qw5b3ez
 title: "⚖️ Jimmy Lai|黎智英"
 desc: Founder of Apple Daily, sentenced to 20 years in 2026
-updated: 1793622876000
+updated: 1797940584028
 created: 1739577600000
 ---
 
@@ -318,6 +318,15 @@ The push followed earlier appeals from the UN, UK, EU, and rights groups for Lai
 - **5 December 2026** — Twenty **cross-party British parliamentarians** wrote to Chief Executive **John Lee** seeking permission to **visit Lai** — a British citizen — in prison, to speak with him privately, and to **independently verify whether he is receiving adequate medical care**. The letter cited his **diabetes and cataracts** and reports that he has grown **increasingly frail**, is in **considerable pain**, and has at times been **unable to stand without assistance** ([The Independent](https://sg.news.yahoo.com/british-mps-request-permission-visit-085556578.html)).
 - **8 December 2026** — Lai spent his **79th birthday** in custody, after more than five years held, much of it in solitary confinement. His family and international supporters renewed calls for his release on humanitarian grounds, warning that for a man of his age and health a 20-year term is effectively a death sentence.
 
+### Reported in hospital (22 December 2026)
+
+Several news organisations, all citing unnamed sources, reported on **22 December 2026** that Lai had been taken from prison to **Queen Mary Hospital (瑪麗醫院)**. The authorities have neither confirmed nor denied it.
+
+- **What is reported** — A source confirmed the admission to **AFP**, and **Ming Pao** (明報) cited two sources. **The Collective** (集誌社) reported that he had been admitted several days earlier with a **liver problem** and was in a **stable** condition, not "critical" as posts circulating online since 21 December had claimed. **Sing Tao** (星島) reported that an inmate, whom it did not name, was being treated for suspected liver inflammation and was stable ([AFP](https://sg.news.yahoo.com/hong-kongs-jimmy-lai-hospitalised-071111825.html) · [The Collective](https://thecollectivehk.com/%E9%BB%8E%E6%99%BA%E8%8B%B1%E5%85%A5%E9%99%A2%EF%BD%9C%E5%82%B3%E8%82%9D%E8%87%9F%E7%99%BC%E7%82%8E%E5%85%A5%E9%99%A2%E3%80%80%E8%AD%A6%E6%B5%81%E5%8B%95%E6%8C%87%E6%8F%AE%E8%BB%8A%E6%B3%8A%E7%91%AA/) · [The Witness](https://thewitnesshk.com/%E9%BB%8E%E6%99%BA%E8%8B%B1%E6%93%9A%E5%A0%B1%E6%97%A5%E5%89%8D%E5%85%A5%E9%99%A2-%E6%94%BF%E5%BA%9C%E7%99%BC%E8%A8%80%E4%BA%BA%E6%8C%87%E4%B8%8D%E4%BA%88%E9%80%8F%E9%9C%B2%E5%9C%A8%E5%9B%9A/)).
+- **At the hospital** — Reporters saw police vehicles and plainclothes officers outside, and officers guarding the custodial ward, where media were not allowed to film. Officers did not answer when asked whether Lai was inside ([AFP](https://sg.news.yahoo.com/hong-kongs-jimmy-lai-hospitalised-071111825.html) · [HK01](https://www.hk01.com/%E6%94%BF%E6%83%85/60424659/%E9%BB%8E%E6%99%BA%E8%8B%B1%E6%93%9A%E5%A0%B1%E7%95%99%E9%86%AB%E7%91%AA%E9%BA%97-%E9%99%A2%E5%A4%96%E8%AD%A6%E5%93%A1%E9%A7%90%E5%AE%88-%E6%94%BF%E5%BA%9C%E7%99%BC%E8%A8%80%E4%BA%BA-%E6%B6%89%E7%A7%81%E9%9A%B1%E4%B8%8D%E4%BA%88%E9%80%8F%E9%9C%B2)).
+- **The government's response** — A spokesperson said the Correctional Services Department protects the privacy of people in custody and would not disclose whether Lai was in hospital or his condition. It said custody is safe and humane, with 24-hour medical care, and that doctors refer inmates to public hospitals when needed.
+- **Reaction** — **Reporters Without Borders** told AFP it had "serious fears for his life" and called on the UK government to use all means to secure the release of Lai, a British citizen.
+
 ## Related
 
 - [[sites.appledaily]] — Apple Daily main page
@@ -343,3 +352,7 @@ The push followed earlier appeals from the UN, UK, EU, and rights groups for Lai
 - [Dimsum Daily: Apple Daily trio said freed ahead of full terms (Nov 2, 2026)](https://www.dimsumdaily.hk/apple-daily-trio-said-freed-ahead-of-full-terms/)
 - [CNA (中央社): 前壹傳媒行政總裁張劍虹判刑後首露面 (Nov 1, 2026)](https://www.cna.com.tw/news/acn/202611010144.aspx)
 - [Mirror Media (鏡週刊): on Cheung's tour and Phoenix TV's ownership (Nov 2, 2026)](https://www.mirrormedia.mg/story/20261102-91pol-115454)
+- [AFP via Yahoo News: Hong Kong's Jimmy Lai hospitalised (Dec 22, 2026)](https://sg.news.yahoo.com/hong-kongs-jimmy-lai-hospitalised-071111825.html)
+- [法庭線 The Witness: 黎智英據報日前入院 政府發言人：不予透露在囚人士私隱 (Dec 22, 2026)](https://thewitnesshk.com/%E9%BB%8E%E6%99%BA%E8%8B%B1%E6%93%9A%E5%A0%B1%E6%97%A5%E5%89%8D%E5%85%A5%E9%99%A2-%E6%94%BF%E5%BA%9C%E7%99%BC%E8%A8%80%E4%BA%BA%E6%8C%87%E4%B8%8D%E4%BA%88%E9%80%8F%E9%9C%B2%E5%9C%A8%E5%9B%9A/)
+- [集誌社 The Collective: 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 (Dec 22, 2026)](https://thecollectivehk.com/%E9%BB%8E%E6%99%BA%E8%8B%B1%E5%85%A5%E9%99%A2%EF%BD%9C%E5%82%B3%E8%82%9D%E8%87%9F%E7%99%BC%E7%82%8E%E5%85%A5%E9%99%A2%E3%80%80%E8%AD%A6%E6%B5%81%E5%8B%95%E6%8C%87%E6%8F%AE%E8%BB%8A%E6%B3%8A%E7%91%AA/)
+- [HK01: 黎智英據報留醫瑪麗 院外警員駐守 (Dec 22, 2026)](https://www.hk01.com/%E6%94%BF%E6%83%85/60424659/%E9%BB%8E%E6%99%BA%E8%8B%B1%E6%93%9A%E5%A0%B1%E7%95%99%E9%86%AB%E7%91%AA%E9%BA%97-%E9%99%A2%E5%A4%96%E8%AD%A6%E5%93%A1%E9%A7%90%E5%AE%88-%E6%94%BF%E5%BA%9C%E7%99%BC%E8%A8%80%E4%BA%BA-%E6%B6%89%E7%A7%81%E9%9A%B1%E4%B8%8D%E4%BA%88%E9%80%8F%E9%9C%B2)
