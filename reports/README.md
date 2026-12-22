@@ -170,9 +170,10 @@ and *is this now settled enough to deepen?*
 - Label the issue **`live`**. It stays **open by design**; it closes only when
   the page is mature (then only the weekly audit tends it).
 - Add exactly one **status** sub-label:
-  - **`active-watch`** 🔴 — fast-moving; a cloud routine is appending to its
-    page (M+/culture, the fire anniversary, the Pillar ruling). The issue
+  - **`active-watch`** 🔴 — fast-moving; a cloud routine is watching the
+    story (HK47 final appeal, M+/culture, the Pillar ruling). The issue
     records the routine id so it can be disabled when the story resolves.
+    See [Watch routines](#watch-routines-report-only).
   - **`growing`** 🟡 — being built out from research/submissions (the banned-
     books registry, the Cantonese collection). Matures as material accrues.
   - **`retrospectable`** 🔭 — the event has settled; the next move is a
@@ -191,6 +192,26 @@ built → **`active-watch`** while a routine or the news cycle feeds it →
 **`retrospectable`** once it settles, for a deepening pass → **closed** when
 the page is mature. The registry at any moment is
 `gh issue list --label live`.
+
+### Watch routines (report-only)
+
+Since 22 Dec 2026 every watch routine **reports and never edits**, like the
+weekly check. Cloud sessions have no write access to this repo (pushes fail
+with a 403), so the HK47 watch lost the same edit on 16, 19 and 22 December.
+They also cannot open most news sites, so a finding is a **lead** that rests on
+search summaries.
+
+| Story | Issue | Routine |
+|---|---|---|
+| Hong Kong 47 final appeal | #52 | `trig_01S8FbTeVwYAVUA3G1yapADr` |
+| Culture Under Control (M+) | #45 | `trig_01ADYdTNwkEKtHEoKHbwQhxL` |
+| Pillar of Shame ruling | #47 | `trig_01FASCqLfqe4YbA3BAMuPxzZ` |
+
+A finding arrives as a push notification starting "… watch: NEW", and is
+repeated every run until the page on `main` records it. If the notification has
+gone, read the run itself: `RemoteTrigger` → `list_runs`, then `get_run_log`.
+Then open the full articles locally (`scripts/fetch_extract.py`), update the
+page, push, and log the outcome on the live issue.
 
 ### Annual tickets
 
