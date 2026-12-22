@@ -206,6 +206,7 @@ search summaries.
 | Hong Kong 47 final appeal | #52 | `trig_01S8FbTeVwYAVUA3G1yapADr` |
 | Culture Under Control (M+) | #45 | `trig_01ADYdTNwkEKtHEoKHbwQhxL` |
 | Pillar of Shame ruling | #47 | `trig_01FASCqLfqe4YbA3BAMuPxzZ` |
+| Jimmy Lai's health (daily, temporary; since 22 Dec 2026) | #58 | `trig_01REemaTANEKXohDmrqfJzza` |
 
 A finding arrives as a push notification starting "… watch: NEW", and is
 repeated every run until the page on `main` records it. If the notification has
