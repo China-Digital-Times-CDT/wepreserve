@@ -1,8 +1,8 @@
 ---
 id: f897b6a610c4479c8f62690
 title: "🖼️ Culture Under Control|文化審查"
-desc: "How Hong Kong's flagship cultural institutions — above all the M+ museum and the West Kowloon Cultural District — have quietly policed their own programmes under the National Security Law: works pulled, films renamed, screenings cancelled with no reason given."
-updated: 1794573605019
+desc: "How Hong Kong's flagship cultural institutions — above all the M+ museum and the West Kowloon Cultural District — have quietly policed their own programmes under the National Security Law: works pulled, films renamed, screenings cancelled for \"technical reasons\" that turn out to be the censor."
+updated: 1798056112300
 created: 1794573605019
 ---
 
@@ -18,9 +18,13 @@ On **13 November 2026**, with no advance warning, M+ posted a notice on its webs
 
 > **"Due to technical reasons, all the screenings of *The Time to Live and the Time to Die* have been cancelled. Ticket holders are entitled to a full refund and will be contacted with details."**
 
-The two screenings — **22 Nov 2026, 14:30** and **12 Dec 2026, 14:00** — are both now marked *Cancelled* on the film's page. No further explanation of the "technical reasons" has been given.
+The two screenings — **22 Nov 2026, 14:30** and **12 Dec 2026, 14:00** — are both now marked *Cancelled* on the film's page.
 
-What makes the stated reason hard to credit:
+**The next day M+ gave a different reason.** Asked by HK01 on **14 November 2026**, the museum said the screenings were cancelled because the film censors — the **Office for Film, Newspaper and Article Administration** (電影、報刊及物品管理辦事處, 電檢處) — **had not granted approval** (未獲電檢處批出許可), and apologised. The office said it handles every submission under the **Film Censorship Ordinance** and does not comment on individual films. Since a 2021 amendment, the ordinance has made national security one of the grounds for that decision. The film had already been shown in Hong Kong cinemas in **1986**. Neither the museum nor the office has said why approval was not given ([HK01](https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60410835/m-%E5%8F%96%E6%B6%88%E6%94%BE%E6%98%A0%E5%8F%B0%E5%B0%8E%E6%BC%94%E4%BE%AF%E5%AD%9D%E8%B3%A2%E4%BD%9C%E5%93%81-%E7%AB%A5%E5%B9%B4%E5%BE%80%E4%BA%8B-%E7%A8%B1%E6%9C%AA%E7%8D%B2%E9%9B%BB%E6%AA%A2%E8%99%95%E6%89%B9%E5%87%BA%E8%A8%B1%E5%8F%AF) · [CNA 中央社](https://www.cna.com.tw/news/acn/202611150119.aspx) · [UDN 聯合報](https://udn.com/news/story/7331/9880585)).
+
+The museum's own notice has not been corrected: on **23 December 2026** the film's page still said "technical reasons."
+
+What made the "technical reasons" hard to credit from the start:
 
 - **Only this one film was cut.** It was the opening title of **"Lightcatcher: The Cinematography of Mark Lee Ping-Bing" (追光逐影：李屏賓的攝影藝術)**, a ten-film programme running **21 Nov – 26 Dec 2026**. The other nine screenings are untouched — **including two other Hou Hsiao-hsien films shot by the same cinematographer**, *The Assassin* (刺客聶隱娘) and *Flowers of Shanghai* (海上花), and his *Café Lumière* (珈琲時光) in a separate strand. A "technical" fault that strikes one 137-minute print in a retrospective and no other is an unusual kind of fault.
 - *The Time to Live and the Time to Die* is a **canonical work of Taiwan New Cinema** with no protest or security content — a childhood memoir of a mainland-émigré family in 1950s–60s southern Taiwan. The sensitivity, if any, lies not in the film but in what it stands for: a landmark of **Taiwanese** cinema, screened as cross-strait cultural exchange narrows.
@@ -31,7 +35,7 @@ What makes the stated reason hard to credit:
 - Film page with the cancellation notice — [screenshot](https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/mplus-ttltd-cancelled/20261113T123612Z.png) · [HTML cold copy](https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/mplus-ttltd-cancelled/20261113T123612Z.html) · [live page](https://www.mplus.org.hk/en/cinema/lightcatcher-the-cinematography-of-mark-lee-ping-bing/the-time-to-live-and-the-time-to-die/)
 - Programme page (still showing the screening) — [screenshot](https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/mplus-lightcatcher-series/20261113T123628Z.png) · [HTML cold copy](https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/mplus-lightcatcher-series/20261113T123628Z.html) · [live page](https://www.mplus.org.hk/en/cinema/lightcatcher-the-cinematography-of-mark-lee-ping-bing/)
 
-<a name="watch"></a>*Open questions being tracked: does M+ give any real explanation of the "technical reasons"? Is the film quietly reinstated or permanently dropped? Do other outlets (HKFP, SCMP, The Witness) confirm it, and is it part of a wider pattern of cancellations? Updates are added here as they surface.*
+<a name="watch"></a>*Open questions being tracked: why was approval not given — was the film refused, or was a decision still pending? Is it ever shown at M+? Is it part of a wider pattern of cancellations? Updates are added here as they surface.*
 
 ## Earlier cases
 
@@ -45,7 +49,7 @@ As M+ prepared to open in 2021, pro-Beijing politicians claimed that **Ai Weiwei
 
 ## Why it matters
 
-A museum is supposed to be where a society keeps what it has decided is worth remembering. When the keeping becomes selective — when a film can be cancelled without a reason, a work withheld before it is ever hung, a title altered to pass a censor — the record itself is quietly rewritten. The cases here are small next to a jailed publisher or a banned song, which is precisely why they are easy to miss and worth preserving: they mark the point at which control stops needing to announce itself.
+A museum is supposed to be where a society keeps what it has decided is worth remembering. When the keeping becomes selective — when a film can be cancelled for "technical reasons" that are really the censor's, a work withheld before it is ever hung, a title altered to pass a censor — the record itself is quietly rewritten. The cases here are small next to a jailed publisher or a banned song, which is precisely why they are easy to miss and worth preserving: they mark the point at which control stops needing to announce itself.
 
 ## Preserve the record
 
@@ -53,6 +57,9 @@ If you hold **programmes, tickets, booking-page screenshots, email notices to ti
 
 ## Sources
 
+- [HK01：M+取消放映台導演侯孝賢作品《童年往事》 稱未獲電檢處批出許可 (14 Nov 2026)](https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60410835/m-%E5%8F%96%E6%B6%88%E6%94%BE%E6%98%A0%E5%8F%B0%E5%B0%8E%E6%BC%94%E4%BE%AF%E5%AD%9D%E8%B3%A2%E4%BD%9C%E5%93%81-%E7%AB%A5%E5%B9%B4%E5%BE%80%E4%BA%8B-%E7%A8%B1%E6%9C%AA%E7%8D%B2%E9%9B%BB%E6%AA%A2%E8%99%95%E6%89%B9%E5%87%BA%E8%A8%B1%E5%8F%AF)
+- [中央社 CNA：未獲許可 香港M+博物館取消放映侯孝賢童年往事 (15 Nov 2026)](https://www.cna.com.tw/news/acn/202611150119.aspx)
+- [聯合報 UDN：侯孝賢「童年往事」在港撤映 電檢處：不評論個案 (Nov 2026)](https://udn.com/news/story/7331/9880585)
 - [HK01：M+公布原放映侯孝賢作品《童年往事》 因技術問題取消所有場次 (2026)](https://www.hk01.com/社會新聞/60410613/)
 - [M+: *The Time to Live and the Time to Die* — programme page (with cancellation notice)](https://www.mplus.org.hk/en/cinema/lightcatcher-the-cinematography-of-mark-lee-ping-bing/the-time-to-live-and-the-time-to-die/)
 - [M+: Lightcatcher — The Cinematography of Mark Lee Ping-Bing](https://www.mplus.org.hk/en/cinema/lightcatcher-the-cinematography-of-mark-lee-ping-bing/)

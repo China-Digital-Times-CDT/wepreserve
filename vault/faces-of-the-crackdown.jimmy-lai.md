@@ -2,7 +2,7 @@
 id: jl8k2mxp4vy7nrt1qw5b3ez
 title: "⚖️ Jimmy Lai|黎智英"
 desc: Founder of Apple Daily, sentenced to 20 years in 2026
-updated: 1797940584028
+updated: 1798056112281
 created: 1739577600000
 ---
 
@@ -326,6 +326,9 @@ Several news organisations, all citing unnamed sources, reported on **22 Decembe
 - **At the hospital** — Reporters saw police vehicles and plainclothes officers outside, and officers guarding the custodial ward, where media were not allowed to film. Officers did not answer when asked whether Lai was inside ([AFP](https://sg.news.yahoo.com/hong-kongs-jimmy-lai-hospitalised-071111825.html) · [HK01](https://www.hk01.com/%E6%94%BF%E6%83%85/60424659/%E9%BB%8E%E6%99%BA%E8%8B%B1%E6%93%9A%E5%A0%B1%E7%95%99%E9%86%AB%E7%91%AA%E9%BA%97-%E9%99%A2%E5%A4%96%E8%AD%A6%E5%93%A1%E9%A7%90%E5%AE%88-%E6%94%BF%E5%BA%9C%E7%99%BC%E8%A8%80%E4%BA%BA-%E6%B6%89%E7%A7%81%E9%9A%B1%E4%B8%8D%E4%BA%88%E9%80%8F%E9%9C%B2)).
 - **The government's response** — A spokesperson said the Correctional Services Department protects the privacy of people in custody and would not disclose whether Lai was in hospital or his condition. It said custody is safe and humane, with 24-hour medical care, and that doctors refer inmates to public hospitals when needed.
 - **Reaction** — **Reporters Without Borders** told AFP it had "serious fears for his life" and called on the UK government to use all means to secure the release of Lai, a British citizen.
+- **The US and UK call for his release (22–23 December)** — A US State Department spokesperson told AFP that "the United States urges the authorities to grant Mr. Lai **humanitarian parole**." Britain's Foreign Office said it continues to call for his "**immediate release**" and is engaging with the Chinese and Hong Kong authorities "including at the highest levels"; a British government source told Reuters that Britain had always called for him to have access to "all necessary treatment and independent medical professionals." Conservative MP **Alicia Kearns** asked the prime minister to secure access for British officials to assess his health, before Chinese Premier Li Qiang's planned visit to the UK in January. The **Committee to Protect Journalists** called for his immediate and unconditional release ([AFP](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/us-calls-for-humanitarian-parole-for-hospitalised-jimmy-lai) · [Reuters](https://www.usnews.com/news/world/articles/2026-12-22/hong-kong-media-tycoon-and-democracy-activst-jimmy-lai-hospitalised-ft-says) · [BBC](https://www.yahoo.com/news/world/articles/uk-calls-release-jimmy-lai-020121339.html)).
+- **Beijing's response (23 December)** — Foreign ministry spokesperson **Guo Jiakun**, without confirming or denying that Lai was in hospital, said the Hong Kong government treats all persons in custody equally and provides "appropriate and timely medical support," and that China "firmly opposes external forces exploiting the case" ([Reuters](https://www.usnews.com/news/world/articles/2026-12-22/hong-kong-media-tycoon-and-democracy-activst-jimmy-lai-hospitalised-ft-says)).
+- **Still unconfirmed** — The Financial Times also reported the admission. **Reuters** said it could not independently verify the reports, and that there was no confirmed information on his condition or when he was admitted ([Reuters](https://www.usnews.com/news/world/articles/2026-12-22/hong-kong-media-tycoon-and-democracy-activst-jimmy-lai-hospitalised-ft-says)).
 
 ## Related
 
@@ -356,3 +359,6 @@ Several news organisations, all citing unnamed sources, reported on **22 Decembe
 - [法庭線 The Witness: 黎智英據報日前入院 政府發言人：不予透露在囚人士私隱 (Dec 22, 2026)](https://thewitnesshk.com/%E9%BB%8E%E6%99%BA%E8%8B%B1%E6%93%9A%E5%A0%B1%E6%97%A5%E5%89%8D%E5%85%A5%E9%99%A2-%E6%94%BF%E5%BA%9C%E7%99%BC%E8%A8%80%E4%BA%BA%E6%8C%87%E4%B8%8D%E4%BA%88%E9%80%8F%E9%9C%B2%E5%9C%A8%E5%9B%9A/)
 - [集誌社 The Collective: 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 (Dec 22, 2026)](https://thecollectivehk.com/%E9%BB%8E%E6%99%BA%E8%8B%B1%E5%85%A5%E9%99%A2%EF%BD%9C%E5%82%B3%E8%82%9D%E8%87%9F%E7%99%BC%E7%82%8E%E5%85%A5%E9%99%A2%E3%80%80%E8%AD%A6%E6%B5%81%E5%8B%95%E6%8C%87%E6%8F%AE%E8%BB%8A%E6%B3%8A%E7%91%AA/)
 - [HK01: 黎智英據報留醫瑪麗 院外警員駐守 (Dec 22, 2026)](https://www.hk01.com/%E6%94%BF%E6%83%85/60424659/%E9%BB%8E%E6%99%BA%E8%8B%B1%E6%93%9A%E5%A0%B1%E7%95%99%E9%86%AB%E7%91%AA%E9%BA%97-%E9%99%A2%E5%A4%96%E8%AD%A6%E5%93%A1%E9%A7%90%E5%AE%88-%E6%94%BF%E5%BA%9C%E7%99%BC%E8%A8%80%E4%BA%BA-%E6%B6%89%E7%A7%81%E9%9A%B1%E4%B8%8D%E4%BA%88%E9%80%8F%E9%9C%B2)
+- [AFP via The Star: US calls for humanitarian parole for hospitalised Jimmy Lai (23 Dec 2026)](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/us-calls-for-humanitarian-parole-for-hospitalised-jimmy-lai)
+- [Reuters via US News: Hong Kong democracy activist Jimmy Lai hospitalised, FT says (23 Dec 2026)](https://www.usnews.com/news/world/articles/2026-12-22/hong-kong-media-tycoon-and-democracy-activst-jimmy-lai-hospitalised-ft-says)
+- [BBC via Yahoo: UK renews calls for release of Jimmy Lai following reports he is in hospital (23 Dec 2026)](https://www.yahoo.com/news/world/articles/uk-calls-release-jimmy-lai-020121339.html)

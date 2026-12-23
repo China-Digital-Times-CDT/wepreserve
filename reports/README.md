@@ -208,6 +208,12 @@ search summaries.
 | Pillar of Shame ruling | #47 | `trig_01FASCqLfqe4YbA3BAMuPxzZ` |
 | Jimmy Lai's health (daily, temporary; since 22 Dec 2026) | #58 | `trig_01REemaTANEKXohDmrqfJzza` |
 
+Since 23 Dec 2026 all four prompts require WebSearch mode `extended` (the
+`standard` mode misses recent reports: the Culture watch missed M+'s 14 Nov
+explanation for five weeks) and a self-check. If the results lack a report
+from a known date, the run must say `SEARCH FAILED, not checked`, never
+"no change".
+
 A finding arrives as a push notification starting "… watch: NEW", and is
 repeated every run until the page on `main` records it. If the notification has
 gone, read the run itself: `RemoteTrigger` → `list_runs`, then `get_run_log`.
