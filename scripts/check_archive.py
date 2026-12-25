@@ -217,6 +217,20 @@ if os.path.exists(SHOTS):
         out.extend(stale_lines + pending_lines + gone_lines)
         out.append("")
 
+# ---- copies of cited sources (issue #60): how many citations still have no
+# complete saved copy. Informational; needs only the committed register. ----
+REGISTER = os.path.normpath(os.path.join(os.path.dirname(__file__), "..",
+                                         "reports", "archived", "register.json"))
+if os.path.exists(REGISTER):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import build_archive_register as register
+    reg = {e["url"]: e for e in register.load(REGISTER, [])}
+    gap = register.missing(register.citations(), reg)
+    out.append("#### 🔑 Saved copies of cited sources (#60)")
+    out.append(f"- listed: **{len(register.listed(reg))}** · cited but not saved: **{len(gap)}**"
+               + (" — run the sweep in reports/README.md" if len(gap) > 40 else ""))
+    out.append("")
+
 print("\n".join(out))
 
 # exit non-zero only on 🔴 issues

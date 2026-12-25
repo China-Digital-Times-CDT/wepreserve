@@ -2,7 +2,7 @@
 id: hkharborprotection
 title: Hong Kong Harbor Protection Society|香港海港保護會
 created: 20250801120000
-updated: 1754084326471
+updated: 1798212705494
 desc: ''
 ---
 
@@ -13,7 +13,7 @@ The Hong Kong Harbor Protection Society (香港海港保護會) was dedicated to
 ![Hong Kong Harbor Protection Society Webpage](/assets/hkharborprotection.png)
 
 ## Website
-- https://www.harbourprotection.org/en/ (offline)
+- `www.harbourprotection.org/en/` (offline; the address has since been taken over by a gambling site, so please use the archive below)
 
 ## Archive
 - [Replay this site (WACZ)](https://replayweb.page/?source=https%3A%2F%2Fpub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev%2Fwacz%2Fhkharborprotection.wacz#view=pages&url=https%3A%2F%2Fwww.harbourprotection.org%2Fen%2F&ts=20250801211817)

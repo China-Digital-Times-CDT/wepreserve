@@ -19,13 +19,14 @@ Scope: public-interest preservation of public, at-risk journalism
 
 Usage:
     .capture-venv/bin/python scripts/fetch_extract.py <url> [--out DIR] [--name N]
-    # also publish the clean capture to the public R2 mirror:
+    # also store the clean capture in the private R2 bucket:
     .capture-venv/bin/python scripts/fetch_extract.py <url> --r2
 
-With --r2, a clean capture's html/txt/json are uploaded to
-r2:shko-public/fulltext/<name>/<ts>.* (served at pub-*.r2.dev) via the
-pre-configured rclone `r2` remote — only on status 'ok' (a blocked/challenge or
-dead page is never stored as the archive), and public pages only.
+With --r2, a clean capture's files are uploaded to the PRIVATE bucket at
+r2:shko/fulltext/<name>/<ts>.* via the pre-configured rclone `r2` remote — only
+on status 'ok' (a blocked/challenge or dead page is never stored as the
+archive), and public pages only. These are other people's copyrighted works, so
+they are never served publicly; scripts/build_archive_register.py lists them.
 """
 import argparse
 import datetime as _dt
@@ -42,6 +43,7 @@ import sys
 # here; authenticated/cookie-bearing captures never do (capture policy / #43).
 R2_PUBLIC_BUCKET = "shko-public"
 R2_PUBLIC_BASE = "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev"
+R2_PRIVATE_BUCKET = "shko"  # full copies of copyrighted sources live here
 R2_PREFIX = "fulltext"
 _CONTENT_TYPES = {
     ".html": "text/html; charset=utf-8",
@@ -50,6 +52,7 @@ _CONTENT_TYPES = {
     ".png": "image/png",
     ".jpg": "image/jpeg",
     ".jpeg": "image/jpeg",
+    ".pdf": "application/pdf",
 }
 
 # STRONG markers only appear on an actual interstitial/challenge page — a hit
@@ -86,10 +89,23 @@ def _sha256(b):
 
 
 def fetch(url, impersonate="chrome", timeout=30):
-    """Fetch HTML via curl_cffi's browser impersonation. Returns (html, status)."""
+    """Fetch via curl_cffi's browser impersonation. Returns (body, status): the
+    decoded text for a page, the untouched bytes for a PDF or Office/zip file."""
     from curl_cffi import requests as cr  # imported lazily (venv dep)
     r = cr.get(url, impersonate=impersonate, timeout=timeout, allow_redirects=True)
+    if binary_ext(r.content, url):
+        return r.content, r.status_code
     return r.text, r.status_code
+
+
+def binary_ext(body, url=""):
+    """'.pdf' / '.docx' / '.zip' if `body` is such a file, else None. Decoding
+    these as text destroys them, so they are kept byte for byte."""
+    if body[:5] == b"%PDF-":
+        return ".pdf"
+    if body[:4] == b"PK\x03\x04":
+        return ".docx" if url.lower().split("?")[0].endswith(".docx") else ".zip"
+    return None
 
 
 def classify(html, status):
@@ -138,6 +154,12 @@ def capture_text(url, impersonate="chrome", timeout=30):
     except Exception as e:
         rec.update(status="error", note=f"{type(e).__name__}: {e}")
         return rec, None
+    if isinstance(html, bytes):
+        ok = status < 400
+        rec.update(status="ok" if ok else "dead", note=f"HTTP {status}, binary file",
+                   http_status=status, file_bytes=len(html), file_sha256=_sha256(html),
+                   file_ext=binary_ext(html, url))
+        return rec, (html, None) if ok else None
     st, note = classify(html, status)
     rec.update(status=st, note=note, http_status=status,
                html_bytes=len(html.encode("utf-8")),
@@ -182,14 +204,19 @@ def upload_r2(local_path, key, bucket=R2_PUBLIC_BUCKET, remote="r2"):
 
 def capture_to_dir(url, out_dir, name, impersonate="chrome", do_r2=False):
     """Capture full text for `url`, write html/txt/json under out_dir, and (on a
-    clean capture, if do_r2) upload them to the public mirror. Returns the
+    clean capture, if do_r2) upload them to the private bucket. Returns the
     provenance record. Shared by this CLI and capture_refs.py's text engine."""
     os.makedirs(out_dir, exist_ok=True)
     rec, payload = capture_text(url, impersonate)
     html_path = txt_path = None
     if payload:
         html, text = payload
-        if html is not None:
+        if isinstance(html, bytes):
+            html_path = os.path.join(out_dir, name + rec["file_ext"])
+            with open(html_path, "wb") as f:
+                f.write(html)
+            rec["file"] = name + rec["file_ext"]
+        elif html is not None:
             html_path = os.path.join(out_dir, name + ".html")
             with open(html_path, "w", encoding="utf-8") as f:
                 f.write(html)
@@ -201,19 +228,18 @@ def capture_to_dir(url, out_dir, name, impersonate="chrome", do_r2=False):
             rec["text"] = name + ".txt"
             rec["text_sha256"] = _sha256(text.encode("utf-8"))
 
-    # Upload to the public mirror only on a clean capture — never store a
+    # Upload to the private bucket only on a clean capture — never store a
     # blocked/challenge or dead page as the archive (same discipline as the
     # screenshot path). Public pages only; see the module docstring / policy.
     if do_r2 and rec["status"] == "ok":
         ts = _dt.datetime.now(_dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
         base_key = f"{R2_PREFIX}/{name}/{ts}"
         try:
-            uploaded = {}
-            if html_path:
-                uploaded["html_url"] = upload_r2(html_path, base_key + ".html")
-            if txt_path:
-                uploaded["text_url"] = upload_r2(txt_path, base_key + ".txt")
-            rec["r2"] = {"bucket": R2_PUBLIC_BUCKET, "key_prefix": base_key, **uploaded}
+            for path in (html_path, txt_path):
+                if path:
+                    upload_r2(path, base_key + os.path.splitext(path)[1],
+                              bucket=R2_PRIVATE_BUCKET)
+            rec["r2"] = {"bucket": R2_PRIVATE_BUCKET, "key_prefix": base_key}
         except Exception as e:
             rec["r2_error"] = f"{type(e).__name__}: {e}"
 
@@ -221,13 +247,11 @@ def capture_to_dir(url, out_dir, name, impersonate="chrome", do_r2=False):
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(rec, f, ensure_ascii=False, indent=2)
     # The provenance record is the index into a capture — upload it last so it
-    # carries the html/txt R2 urls it points at.
+    # exists only once the files it describes do.
     if do_r2 and rec["status"] == "ok" and "r2" in rec:
         try:
-            rec["r2"]["json_url"] = upload_r2(
-                json_path, rec["r2"]["key_prefix"] + ".json")
-            with open(json_path, "w", encoding="utf-8") as f:
-                json.dump(rec, f, ensure_ascii=False, indent=2)
+            upload_r2(json_path, rec["r2"]["key_prefix"] + ".json",
+                      bucket=R2_PRIVATE_BUCKET)
         except Exception as e:
             rec["r2_error"] = f"{type(e).__name__}: {e}"
     rec["_json_path"] = json_path
@@ -242,7 +266,7 @@ def main(argv):
     ap.add_argument("--impersonate", default="chrome")
     ap.add_argument("--r2", action="store_true",
                     help=f"on a clean capture, also upload html/txt/json to "
-                         f"r2:{R2_PUBLIC_BUCKET}/{R2_PREFIX}/<name>/<ts>.*")
+                         f"r2:{R2_PRIVATE_BUCKET}/{R2_PREFIX}/<name>/<ts>.* (private)")
     a = ap.parse_args(argv)
     name = a.name or _name_for(a.url)
 
@@ -257,7 +281,7 @@ def main(argv):
     if rec.get("text_chars"):
         print(f"  full text: {rec['text_chars']} chars -> {rec.get('text')}")
     if rec.get("r2"):
-        print(f"  r2: {rec['r2'].get('text_url') or rec['r2'].get('html_url')}")
+        print(f"  r2 (private): {rec['r2']['bucket']}/{rec['r2']['key_prefix']}.*")
     if rec.get("r2_error"):
         print(f"  r2 upload FAILED: {rec['r2_error']}")
     print(f"  provenance: {json_path}")

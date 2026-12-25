@@ -113,11 +113,14 @@ Capture is **not one happy path**. A liveness probe of real targets on
 
 - `shko` (private): WACZ masters, authenticated/sensitive captures, full-res
   screenshots, provenance manifests.
+  - `fulltext/<name>/<ts>.{html,txt,json,pdf,png}` — full copies of cited
+    sources (`fetch_extract --r2` / `capture_refs --text --r2`). Private since
+    25 Dec 2026: these are other people's copyrighted works. Listed, not
+    served, in `reports/archived/` (#60).
 - `shko-public` → `pub-*.r2.dev` (→ eventually `archive.savehkonline.org`):
   shareable cold copies + cookie-sanitized WACZ only.
   - `screenshots/<name>/<ts>.{png,html,json}` — edge Browser Run captures (#41).
-  - `fulltext/<name>/<ts>.{html,txt,json}` — Tier-1 full-text captures
-    (`fetch_extract --r2` / `capture_refs --text --r2`). Public pages only.
+  - `archived-thumbs/<name>.jpg` — 110-pixel thumbnails for #60.
   - `screenshots/<name>/<ts>.{png,thumb.jpg}` + `screenshots/index.json` — the
     **monthly time-series screenshot archive** (#44).
 

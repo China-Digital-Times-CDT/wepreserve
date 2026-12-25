@@ -148,8 +148,11 @@ def main(argv):
                          "captures clean article text + raw HTML. Run with the "
                          "capture venv's python (curl_cffi/trafilatura).")
     ap.add_argument("--r2", action="store_true",
-                    help="with --text, upload each clean capture to the public "
-                         "mirror (r2:shko-public/fulltext/...). Public pages only.")
+                    help="with --text, upload each clean capture to the private "
+                         "bucket (r2:shko/fulltext/...). Public pages only.")
+    ap.add_argument("--new", action="store_true",
+                    help="only references with no complete copy in the register "
+                         "(reports/archived/register.json)")
     ap.add_argument("--worker", nargs="?", const=DEFAULT_WORKER, default=None,
                     metavar="URL",
                     help="capture via the edge Browser Run worker (Tier-0); "
@@ -181,6 +184,10 @@ def main(argv):
     paths = a.path or glob.glob("vault/*.md")
     refs = collect(paths)
     items = list(refs.items())
+    if a.new:
+        import build_archive_register as register
+        need = set(register.missing(refs))
+        items = [(u, s) for u, s in items if u in need]
     if a.limit:
         items = items[:a.limit]
 

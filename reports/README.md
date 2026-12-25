@@ -270,12 +270,24 @@ For a speech, article or web page whose copyright belongs to someone else:
    ```html
    <a class="shko-archived" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
    ```
-3. Add a row to the table in #60: work, owner, original, date saved,
-   fingerprints, permission, and a 110-pixel JPEG thumbnail of the top of the
-   saved page (`shko-public/archived-thumbs/`), too small to read. Crop or blur
-   news-agency photos, mugshots and private people first.
+3. Register it. The list of copies is **generated, never typed**:
+   [reports/archived/](archived/README.md), one file per month.
+
+   ```sh
+   # one page, captured with the real browser (adds a tiny public thumbnail)
+   xvfb-run -a .capture-venv/bin/python scripts/capture_stealth.py '<url>' --name NAME --wait 60
+   python3 scripts/build_archive_register.py --add NAME --issue
+
+   # everything cited but not yet saved
+   .capture-venv/bin/python scripts/capture_refs.py --text --r2 --new --force --out <temp dir>
+   python3 scripts/build_archive_register.py --sync --write --issue
+   ```
+
+   The weekly check prints how many citations still have no saved copy.
+   Before `--add`, crop or blur news-agency photos, mugshots and private
+   people in the top part of the screenshot: that part becomes the thumbnail.
 4. Publish the full copy only when the owner has agreed. Record the consent
-   in #60 first. "Public to read" is not permission to republish.
+   in #60 and in `reports/archived/permissions.json` first. "Public to read" is not permission to republish.
 
 ## Core topics
 
