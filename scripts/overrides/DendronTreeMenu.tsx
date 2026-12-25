@@ -172,7 +172,10 @@ function MenuView({
       key={String(collapsed)}
       className="dendron-tree-menu"
       mode="inline"
-      defaultOpenKeys={expandKeys}
+      // Collapsed (always the case on phones until the menu is tapped), an "open"
+      // key renders as a floating popup over the page, so open nothing then.
+      // `key` above remounts the menu on toggle, which re-applies this default.
+      defaultOpenKeys={collapsed ? [] : expandKeys}
       selectedKeys={[activeNote]}
       inlineIndent={DENDRON_STYLE_CONSTANTS.SIDER.INDENT}
       // @ts-ignore
