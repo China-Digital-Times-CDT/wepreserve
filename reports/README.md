@@ -267,10 +267,12 @@ For a speech, article or web page whose copyright belongs to someone else:
    its green highlight:
 
    ```html
-   <a class="shko-archived" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">[archived]</a>
+   <a class="shko-archived" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🗝️ [archived]</a>
    ```
 3. Add a row to the table in #60: work, owner, original, date saved,
-   fingerprint, permission.
+   fingerprints, permission, and a 110-pixel JPEG thumbnail of the top of the
+   saved page (`shko-public/archived-thumbs/`), too small to read. Crop or blur
+   news-agency photos, mugshots and private people first.
 4. Publish the full copy only when the owner has agreed. Record the consent
    in #60 first. "Public to read" is not permission to republish.
 
