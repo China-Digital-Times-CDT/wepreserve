@@ -2,7 +2,7 @@
 id: zlweal1kjlpoam4j62c2tmd1
 title: "✊ Faces of the Crackdown|鎮壓面孔"
 desc: The people behind the statistics of Hong Kong's national-security crackdown — the publishers, students, unionists, lawmakers and clergy who were jailed, driven into exile, or put on trial since 2020.
-updated: 1798209919272
+updated: 1798210919935
 created: 1789214400000
 ---
 
@@ -46,10 +46,10 @@ The leaders who kept the [[Tiananmen Vigil|tiananmen-vigil]] alive for thirty ye
 
 What best contributes to social harmony, he wrote, "is not so much external security as the inner peace of people." He also asked why more young people are turning to violence, rather than only raising penalties, and warned that a society that cannot accept human frailty "can only live in pretense and lies." HKFP reported that it was the first time he had raised national security in a Christmas message. The government replied that safeguarding national security is the city's constitutional duty and the basis of everyone's "safety, livelihood and peace of mind."
 
-- **Full message:** [Sunday Examiner](https://www.examiner.org.hk/2026/12/23/christmas-message-2026/news/hongkong/), the diocese's English-language paper · [Internet Archive copy](https://web.archive.org/web/20261225144342/https://www.examiner.org.hk/2026/12/23/christmas-message-2026/news/hongkong/) · [\[archived\]](https://github.com/China-Digital-Times-CDT/wepreserve/issues/60 "We hold a full copy. It is not public until the copyright owner agrees.")
-- **Reports:** [HKFP](https://hongkongfp.com/2026/12/23/emphasis-on-national-security-causes-frustration-and-learned-helplessness-hong-kong-cardinal-says/) [\[archived\]](https://github.com/China-Digital-Times-CDT/wepreserve/issues/60 "We hold a full copy. It is not public until the copyright owner agrees.") · [EWTN News](https://www.ewtnnews.com/world/asia-pacific/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale)
+- **Full message:** [Sunday Examiner](https://www.examiner.org.hk/2026/12/23/christmas-message-2026/news/hongkong/), the diocese's English-language paper · [Internet Archive copy](https://web.archive.org/web/20261225144342/https://www.examiner.org.hk/2026/12/23/christmas-message-2026/news/hongkong/) · <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">[archived]</a>
+- **Reports:** [HKFP](https://hongkongfp.com/2026/12/23/emphasis-on-national-security-causes-frustration-and-learned-helplessness-hong-kong-cardinal-says/) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">[archived]</a> · [EWTN News](https://www.ewtnnews.com/world/asia-pacific/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale)
 
-*[archived] means we have saved a complete copy that we cannot publish yet, because the copyright belongs to someone else. We will share it once the owner agrees. The link explains how to ask.*
+<span class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;">[archived]</span> *means we have saved a complete copy that we cannot publish yet, because the copyright belongs to someone else. We will share it once the owner agrees. The link explains how to ask.*
 
 ## Driven abroad
 

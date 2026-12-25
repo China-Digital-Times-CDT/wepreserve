@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Give every sites.* status pill its look inline.
+"""Give every sites.* status pill, and every [archived] mark, its look inline.
 
 The site's Next.js template rebuilds <head> on hydration and drops the
 <style> injected from header.html, so a pill styled only by class shows as
@@ -10,7 +10,10 @@ machine-readable contract; see reports/README.md "Page status stickers").
     python3 scripts/status_pills.py --write   # restyle all pills in vault/
     python3 scripts/status_pills.py --check   # exit 1 if any pill lacks its inline style
 
-Idempotent: re-run after adding or changing a pill.
+The [archived] mark (class shko-archived; see "Copyrighted sources" in the
+README) is a solid green highlight, so it stands apart from ordinary links.
+
+Idempotent: re-run after adding or changing a pill or mark.
 """
 import argparse
 import glob
@@ -27,11 +30,16 @@ BASE = ("display:inline-block;font-size:.70rem;font-weight:700;line-height:1;let
 FILL = {"live": "#15803d", "atrisk": "#dc2626", "gone": "#4b5563", "blocked": "#b45309"}
 NOTE = "font-size:.82rem;color:#5b616b;margin-left:.55em;font-style:italic;"
 
+ARCHIVED = ("background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;"
+            "white-space:nowrap;font-style:normal;")
+
 PILL = re.compile(r'<span class="shko-status shko-status--(live|atrisk|gone|blocked)"(?: style="[^"]*")?>')
 NOTE_RE = re.compile(r'<span class="shko-status__note"(?: style="[^"]*")?>')
+ARCHIVED_RE = re.compile(r'<(a|span) class="shko-archived"(?: style="[^"]*")?')
 
 
 def restyle(text):
+    text = ARCHIVED_RE.sub(lambda m: '<%s class="shko-archived" style="%s"' % (m.group(1), ARCHIVED), text)
     text = PILL.sub(lambda m: '<span class="shko-status shko-status--%s" style="%sbackground:%s;">'
                     % (m.group(1), BASE, FILL[m.group(1)]), text)
     return NOTE_RE.sub('<span class="shko-status__note" style="%s">' % NOTE, text)
@@ -47,7 +55,7 @@ def main():
     for path in sorted(glob.glob(os.path.join(VAULT, "*.md"))):
         with open(path, encoding="utf-8") as f:
             text = f.read()
-        if "shko-status" not in text:
+        if "shko-status" not in text and "shko-archived" not in text:
             continue
         new = restyle(text)
         if new != text:
