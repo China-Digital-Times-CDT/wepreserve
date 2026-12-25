@@ -1,5 +1,5 @@
 ---
-name: "🗝️ Request a restricted / unpublished archive"
+name: "🔑 Request a restricted / unpublished archive"
 about: Ask about material the project has preserved but not published yet (licence pending, rights-holder permission needed, or sensitive).
 title: "[Access request] "
 labels: ["access-request"]

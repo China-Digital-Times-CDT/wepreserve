@@ -267,7 +267,7 @@ For a speech, article or web page whose copyright belongs to someone else:
    its green highlight:
 
    ```html
-   <a class="shko-archived" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🗝️ [archived]</a>
+   <a class="shko-archived" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
    ```
 3. Add a row to the table in #60: work, owner, original, date saved,
    fingerprints, permission, and a 110-pixel JPEG thumbnail of the top of the

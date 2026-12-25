@@ -2,7 +2,7 @@
 id: vzihkvznemcaaef2br0s1co
 title: Participation
 desc: How to help preserve Hong Kong's disappearing digital heritage — submit materials, flag endangered sites, archive the web, improve the archive, and do it safely.
-updated: 1789214400000
+updated: 1798211225090
 created: 1648539279659
 ---
 
@@ -37,7 +37,7 @@ Pick the right channel — each link opens a ready-made form:
 |---|---|
 | 📸 **Offer material** (photos, documents, oral history) | [Open a submission issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=01-submit-material.md) |
 | 🔗 **Flag a site at risk** | [Open an at-risk-site issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=02-flag-at-risk-site.md) |
-| 🗝️ **Request a restricted / unpublished archive** (licence or permission still pending) | [Open an access-request issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=03-request-restricted-archive.md) |
+| 🔑 **Request a restricted / unpublished archive** (licence or permission still pending) | [Open an access-request issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=03-request-restricted-archive.md) |
 | 🐞 **Report a problem** (dead/rot link, broken image, replay viewer, layout, a factual error) | [Open a bug report](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=04-bug-report.md) |
 | ✍️ **Fix or add content** | [Open a pull request](https://github.com/China-Digital-Times-CDT/wepreserve/pulls) — pages are plain Markdown in `vault/`, images in `vault/assets/` |
 
