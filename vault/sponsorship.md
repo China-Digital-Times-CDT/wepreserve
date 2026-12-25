@@ -2,7 +2,7 @@
 id: brr1zrug1jl02gi80d1dv8c
 title: Sponsorship
 desc: 'How to support SaveHKOnline, including through China Digital Times'
-updated: 1798223825158
+updated: 1798224483342
 created: 1648539430020
 ---
 
@@ -22,15 +22,18 @@ Your payment provider and CDT will be able to see who you are. If that could put
 
 ## Donate with Zcash
 
-Send Zcash (ZEC) to this address:
+Send Zcash (ZEC) to this private (shielded) address:
 
 ```
-t1Rd7sgKm3eVKJaSSvvYbfYyhCwLyduQRt2
+u14v8tvuy03ck8xzmjgqrm96zjjxwynlulsxgpwxznk8nz65dcqvqzcs35rpc43lplku6p9jm9j4zqusxg072ertuggyqeded7h5pf35qz
 ```
 
 - **Send only ZEC.** Other coins sent here may be lost.
 - **Check the whole address** after pasting it. We publish it on this page only.
-- **This is a transparent address, so payments to it are public.** Anyone can see the amount, the time and, if you pay from a transparent address, the address you sent from. If being linked to this project could put you at risk, please don't use it.
+- **For the most privacy, pay from a shielded balance in your own wallet.** The amount, your address and any message are then hidden from the public. If you pay straight from an exchange, the exchange knows who you are and will have a record of the payment.
+- **You can add a message** if your wallet allows it. We can read it, so leave out your name if you want to stay anonymous.
+
+If your wallet or exchange doesn't accept this address, move your ZEC to a wallet that supports shielded Zcash first. The [Zcash website](https://z.cash/ecosystem/?wallets=#tag-wallets) lists wallets.
 
 ## What donations pay for
 
