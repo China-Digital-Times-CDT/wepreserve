@@ -262,7 +262,8 @@ For a speech, article or web page whose copyright belongs to someone else:
 1. Save the text, HTML and screenshot privately in R2, with `SHA256SUMS.txt`.
 2. On the page, give the original link and short quotations only, and add
    **[archived]** linking to **#60**. An Internet Archive link is labelled
-   "Internet Archive copy", so the two are never confused. Write the mark as
+   "Internet Archive copy", so the two are never confused. Do not
+   explain the mark on the page: its hover text and #60 do that. Write it as
    below, then run `python3 scripts/status_pills.py --write`, which gives it
    its green highlight:
 
