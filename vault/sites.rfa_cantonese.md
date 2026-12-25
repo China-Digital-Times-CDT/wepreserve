@@ -2,7 +2,7 @@
 id: daj3thyxdkia5ggqbj2dk0e
 title: RFA Cantonese|自由亞洲電台粵語組
 desc: ''
-updated: 1754088030751
+updated: 1798242438233
 created: 1751376939188
 ---
 
@@ -15,3 +15,4 @@ The Cantonese Service of Radio Free Asia (RFA) was established in May 1998 to pr
 ## Archives
 - [WACZ Replay](https://replayweb.page/?source=https%3A%2F%2Fpub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev%2Fwacz%2Frfa_cantonese.wacz#view=pages&url=https%3A%2F%2Fwww.rfa.org%2Fcantonese&ts=20250801222443) 
 - [Archive of RFA Cantonese](https://web.archive.org/web/*/https://www.rfa.org/cantonese/)
+- [Audio recordings: contribute, or ask to listen | 錄音徵集](https://github.com/China-Digital-Times-CDT/wepreserve/issues/62)
