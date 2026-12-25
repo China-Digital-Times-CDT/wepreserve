@@ -2,7 +2,7 @@
 id: 9tcguk9tktrnjim78w9rhgu
 title: "🗣️ Cantonese Under Pressure"
 desc: How Hong Kong's mother tongue — spoken by nearly everyone, yet official to no one — is squeezed in schools and officialdom, and the effort to keep it alive.
-updated: 1798235850459
+updated: 1798237127806
 created: 1794139892000
 ---
 
@@ -46,7 +46,7 @@ The pressure on Cantonese is rarely a ban; more often it is a quiet reweighting 
 
 When software can't understand a language, that language drops out of subtitles, search and voice tools. In **November 2026** the **Koelony** project released a free [speech-to-text model](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK) tuned for Hong Kong Cantonese, including speech mixed with English. It writes Cantonese as it is spoken (係, 喺, 嘅, 咗) instead of turning it into standard written Chinese. In December, Leo, who runs the Cantonese YouTube channel Leo#講兩句, built it into [Subpapaya](https://github.com/AFewWordsFromLeo/Subpapaya), a free Mac subtitling app that works without uploading recordings.
 
-The model is built on **Qwen**, from the Chinese company Alibaba. We have not tested how accurate it is, or how it handles politically sensitive words.
+The model is built on **Qwen**, from the Chinese company Alibaba, so we checked how it handles politically sensitive speech. In a small test in December 2026, on about five minutes of Radio Free Asia Cantonese reports, it did not censor what it heard: 六四, 反送中 and 「光復香港、時代革命」 all came out intact. But it **got names and dates wrong**. It turned 何俊仁, then chair of the group behind the June 4 vigil, into 何俊賢, and wrote "721", the night of the Yuen Long attack, as a meaningless phrase. Both came out right once we gave it a list of names and terms to expect. Any transcript it makes needs checking against the recording.
 
 > This page is an early, growing hub. Still to be documented: the **Putonghua-medium-of-instruction** debate in schools, Cantonese in broadcasting and government, and the diaspora's preservation efforts. See the tracking issue [#33](https://github.com/China-Digital-Times-CDT/wepreserve/issues/33).
 
