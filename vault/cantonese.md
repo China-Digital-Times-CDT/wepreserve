@@ -2,7 +2,7 @@
 id: 9tcguk9tktrnjim78w9rhgu
 title: "🗣️ Cantonese Under Pressure"
 desc: How Hong Kong's mother tongue — spoken by nearly everyone, yet official to no one — is squeezed in schools and officialdom, and the effort to keep it alive.
-updated: 1794144379000
+updated: 1798235850459
 created: 1794139892000
 ---
 
@@ -42,6 +42,12 @@ The squeeze on Cantonese is one front in a longer contest over what Hong Kong's 
 
 The pressure on Cantonese is rarely a ban; more often it is a quiet reweighting — Mandarin framed as the language of the future, Cantonese as sentiment. But the mother tongue has proved stubborn. It remains the voice of Hong Kong's culture and of its civic life: the protest anthem [[Glory to Hong Kong|glory-to-hong-kong]] was written and sung in Cantonese, and Cantonese-language journalism and film (see [[Hong Kong protest films|films]]) keep the idiom in the public record. Among the diaspora, Cantonese classes, reading groups and recordings have become a form of preservation in themselves.
 
+### 2026 — teaching computers Hong Kong Cantonese
+
+When software can't understand a language, that language drops out of subtitles, search and voice tools. In **November 2026** the **Koelony** project released a free [speech-to-text model](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK) tuned for Hong Kong Cantonese, including speech mixed with English. It writes Cantonese as it is spoken (係, 喺, 嘅, 咗) instead of turning it into standard written Chinese. In December, Leo, who runs the Cantonese YouTube channel Leo#講兩句, built it into [Subpapaya](https://github.com/AFewWordsFromLeo/Subpapaya), a free Mac subtitling app that works without uploading recordings.
+
+The model is built on **Qwen**, from the Chinese company Alibaba. We have not tested how accurate it is, or how it handles politically sensitive words.
+
 > This page is an early, growing hub. Still to be documented: the **Putonghua-medium-of-instruction** debate in schools, Cantonese in broadcasting and government, and the diaspora's preservation efforts. See the tracking issue [#33](https://github.com/China-Digital-Times-CDT/wepreserve/issues/33).
 
 ## Help preserve Cantonese
@@ -50,6 +56,8 @@ Cantonese lives in use. If you have material worth keeping — oral histories, c
 
 ## Sources
 
+- [Koelony: Qwen3-ASR-1.7B-Cantonese-HK, model page (first released 7 Nov 2026)](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK)
+- [Subpapaya: source code and documentation (first released 15 Dec 2026)](https://github.com/AFewWordsFromLeo/Subpapaya)
 - [HKFP: Prestigious Hong Kong school withdraws unapproved Cantonese ban following controversy (22 Sept 2026)](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)
 - [China Digital Times: Is Cantonese a Dialect or a Language? (18 Feb 2014)](https://chinadigitaltimes.net/2014/02/cantonese-dialect-language/)
 - [SCMP: Education Bureau rapped over Cantonese 'not an official language' gaffe (2014)](https://www.scmp.com/news/hong-kong/article/1419237/education-bureau-rapped-over-cantonese-not-official-language-gaffe)
