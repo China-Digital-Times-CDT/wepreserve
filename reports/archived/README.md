@@ -2,7 +2,7 @@
 
 # 🔑 Copies we hold
 
-**408 web pages and documents** from 123 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
+**519 web pages and documents** from 165 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
 
 **To request a copy, or to give permission as the owner,** see [issue #60](https://github.com/China-Digital-Times-CDT/wepreserve/issues/60).
 
@@ -10,40 +10,40 @@
 
 | Saved in | Pages |
 |---|---|
-| [2026-12](2026-12.md) | 2 |
+| [2026-12](2026-12.md) | 113 |
 | [2026-11](2026-11.md) | 406 |
 
 ## By source
 
 | Source | Pages |
 |---|---|
-| hongkongfp.com | 105 |
-| scmp.com | 30 |
-| thewitnesshk.com | 19 |
-| info.gov.hk | 14 |
-| aljazeera.com | 12 |
-| hk01.com | 12 |
-| rfa.org | 10 |
+| hongkongfp.com | 116 |
+| scmp.com | 34 |
+| thewitnesshk.com | 28 |
+| hk01.com | 16 |
+| info.gov.hk | 15 |
+| aljazeera.com | 14 |
+| rfa.org | 13 |
+| thestandard.com.hk | 9 |
 | cnn.com | 9 |
-| thestandard.com.hk | 8 |
+| apnews.com | 6 |
+| gia.info.gov.hk | 6 |
+| dimsumdaily.hk | 6 |
+| pulsehknews.com | 5 |
+| hongkongwatch.org | 5 |
+| abc.net.au | 5 |
+| amnesty.org | 5 |
+| cna.com.tw | 5 |
 | nbcnews.com | 5 |
 | theguardian.com | 5 |
-| apnews.com | 5 |
-| dimsumdaily.hk | 5 |
+| parl.ca | 4 |
 | news.mingpao.com | 4 |
-| hongkongwatch.org | 4 |
 | asia.nikkei.com | 4 |
-| amnesty.org | 4 |
 | hrw.org | 4 |
 | thecollectivehk.com | 4 |
-| abc.net.au | 4 |
 | cpj.org | 4 |
-| news.now.com | 4 |
-| ici.radio-canada.ca | 3 |
-| theinitium.com | 3 |
-| npr.org | 3 |
 
-and 98 more sources.
+and 140 more sources.
 
 ## Reading the list
 

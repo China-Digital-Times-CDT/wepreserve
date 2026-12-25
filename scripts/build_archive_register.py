@@ -117,7 +117,7 @@ def is_mangled(r):
     return not r.get("title") and not r.get("text_chars")
 
 
-def add(reg, name):
+def add(reg, name, with_thumb=True):
     base = os.path.join(ROOT, "captures", name)
     r = load(base + ".json", None)
     if not r or r.get("status") != "ok":
@@ -127,6 +127,7 @@ def add(reg, name):
     if os.path.exists(base + ".png"):
         with open(base + ".png", "rb") as f:
             r["screenshot_sha256"] = hashlib.sha256(f.read()).hexdigest()
+    if with_thumb and os.path.exists(base + ".png"):
         thumb = "%s.jpg" % capture_refs.name_for(r["url"])
         with tempfile.TemporaryDirectory() as d:
             t = os.path.join(d, thumb)
@@ -288,6 +289,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     ap.add_argument("--sync", action="store_true")
     ap.add_argument("--add", action="append", metavar="NAME", default=[])
+    ap.add_argument("--no-thumb", action="store_true",
+                    help="with --add: publish no thumbnail (use when nobody has looked at the page)")
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--issue", action="store_true")
     ap.add_argument("--report", action="store_true")
@@ -296,7 +299,7 @@ def main():
     if a.sync:
         sync(reg)
     for name in a.add:
-        add(reg, name)
+        add(reg, name, not a.no_thumb)
     if a.sync or a.add or a.write:
         write(reg)
     if a.issue:

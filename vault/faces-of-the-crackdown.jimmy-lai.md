@@ -2,7 +2,7 @@
 id: jl8k2mxp4vy7nrt1qw5b3ez
 title: "⚖️ Jimmy Lai|黎智英"
 desc: Founder of Apple Daily, sentenced to 20 years in 2026
-updated: 1798056112281
+updated: 1798215481495
 created: 1739577600000
 ---
 
@@ -338,7 +338,7 @@ Several news organisations, all citing unnamed sources, reported on **22 Decembe
 
 ## Sources
 
-- [HKFP: Hong Kong journalists face 'precarious' future after Jimmy Lai jailed](https://hongkongfp.com/2026/02/10/hong-kong-journalists-face-precarious-future-after-jimmy-lai-jailed/)
+- [AFP via A News: Hong Kong journalists face 'precarious' future after Jimmy Lai jailed](https://www.anews.com.tr/world/2026/02/11/hong-kong-journalists-face-precarious-future-after-jimmy-lai-jailed/amp)
 - [The Guardian: Hong Kong's once-vibrant press stays silent or celebrates Jimmy Lai's 20-year jail sentence](https://www.theguardian.com/world/2026/feb/10/jimmy-lai-jail-sentence-hong-kong-press)
 - [RCI: Jimmy Lai Sentenced to 20 Years: Does China not care about international pressure?](https://ici.radio-canada.ca/rci/en/news/2228798/jimmy-lai-sentenced-to-20-years-does-china-not-care-about-international-pressure)
 - [IBA: Jimmy Lai conviction a symbol of the 'crushing' of democracy](https://www.ibanet.org/Jimmy-Lai-conviction-a-symbol-of-the-crushing-of-democracy)
