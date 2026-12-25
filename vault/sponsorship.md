@@ -2,7 +2,7 @@
 id: brr1zrug1jl02gi80d1dv8c
 title: Sponsorship
 desc: 'How to support SaveHKOnline, including through China Digital Times'
-updated: 1798224483342
+updated: 1798224793670
 created: 1648539430020
 ---
 
@@ -24,9 +24,7 @@ Your payment provider and CDT will be able to see who you are. If that could put
 
 Send Zcash (ZEC) to this private (shielded) address:
 
-```
-u14v8tvuy03ck8xzmjgqrm96zjjxwynlulsxgpwxznk8nz65dcqvqzcs35rpc43lplku6p9jm9j4zqusxg072ertuggyqeded7h5pf35qz
-```
+<div><code id="shko-zec" style="display:block;padding:12px;white-space:normal;word-break:break-all;">u14v8tvuy03ck8xzmjgqrm96zjjxwynlulsxgpwxznk8nz65dcqvqzcs35rpc43lplku6p9jm9j4zqusxg072ertuggyqeded7h5pf35qz</code><button type="button" aria-live="polite" style="margin:10px 0 16px;padding:8px 18px;border:0;border-radius:6px;background:#2b861a;color:#fff;font-size:15px;font-weight:600;cursor:pointer;" onclick="var b=this,e=document.getElementById('shko-zec');function done(t){b.textContent=t;setTimeout(function(){b.textContent='Copy address'},2500)}function pick(){var r=document.createRange();r.selectNodeContents(e);var g=getSelection();g.removeAllRanges();g.addRange(r);done('Selected: now copy it')}if(navigator.clipboard){navigator.clipboard.writeText(e.textContent.trim()).then(function(){done('Copied ✓')},pick)}else{pick()}">Copy address</button></div>
 
 - **Send only ZEC.** Other coins sent here may be lost.
 - **Check the whole address** after pasting it. We publish it on this page only.
