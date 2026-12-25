@@ -2,7 +2,7 @@
 id: zlweal1kjlpoam4j62c2tmd1
 title: "✊ Faces of the Crackdown|鎮壓面孔"
 desc: The people behind the statistics of Hong Kong's national-security crackdown — the publishers, students, unionists, lawmakers and clergy who were jailed, driven into exile, or put on trial since 2020.
-updated: 1792454400000
+updated: 1798209919272
 created: 1789214400000
 ---
 
@@ -39,6 +39,17 @@ The leaders who kept the [[Tiananmen Vigil|tiananmen-vigil]] alive for thirty ye
 ## Faith
 
 - **Cardinal Joseph Zen** (陳日君) — the 90-something retired Catholic bishop of Hong Kong and a trustee of the [[612 Humanitarian Relief Fund|sites.612fund]], **arrested in 2022** under the NSL and convicted of failing to register the fund; fined but not jailed — a signal that not even the Church was beyond reach.
+
+**A voice from the pulpit, Christmas 2026.** Cardinal **Stephen Chow** (周守仁), Bishop of Hong Kong since 2021, is not a defendant and has rarely criticised the authorities. On **23 December 2026** he used his Christmas message to say what the emphasis on national security is doing to people:
+
+> National security is, undoubtedly, a solemn requirement. But when an increasing emphasis is placed on it in a densely populated city like Hong Kong, negative side effects are already being felt in the human psyche here, contributing to anxiety, resentment, frustration, and learned helplessness.
+
+What best contributes to social harmony, he wrote, "is not so much external security as the inner peace of people." He also asked why more young people are turning to violence, rather than only raising penalties, and warned that a society that cannot accept human frailty "can only live in pretense and lies." HKFP reported that it was the first time he had raised national security in a Christmas message. The government replied that safeguarding national security is the city's constitutional duty and the basis of everyone's "safety, livelihood and peace of mind."
+
+- **Full message:** [Sunday Examiner](https://www.examiner.org.hk/2026/12/23/christmas-message-2026/news/hongkong/), the diocese's English-language paper · [Internet Archive copy](https://web.archive.org/web/20261225144342/https://www.examiner.org.hk/2026/12/23/christmas-message-2026/news/hongkong/) · [\[archived\]](https://github.com/China-Digital-Times-CDT/wepreserve/issues/60 "We hold a full copy. It is not public until the copyright owner agrees.")
+- **Reports:** [HKFP](https://hongkongfp.com/2026/12/23/emphasis-on-national-security-causes-frustration-and-learned-helplessness-hong-kong-cardinal-says/) [\[archived\]](https://github.com/China-Digital-Times-CDT/wepreserve/issues/60 "We hold a full copy. It is not public until the copyright owner agrees.") · [EWTN News](https://www.ewtnnews.com/world/asia-pacific/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale)
+
+*[archived] means we have saved a complete copy that we cannot publish yet, because the copyright belongs to someone else. We will share it once the owner agrees. The link explains how to ask.*
 
 ## Driven abroad
 

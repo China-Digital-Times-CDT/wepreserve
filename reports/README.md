@@ -255,6 +255,19 @@ file plus a fingerprint, **not re-hosted**:
 5. Record the R2 key and the hash in the topic's live issue as well, so the
    evidence trail survives outside the vault.
 
+### Copyrighted sources: the [archived] mark
+
+For a speech, article or web page whose copyright belongs to someone else:
+
+1. Save the text, HTML and screenshot privately in R2, with `SHA256SUMS.txt`.
+2. On the page, give the original link and short quotations only, and add
+   **[archived]** linking to **#60**. An Internet Archive link is labelled
+   "Internet Archive copy", so the two are never confused.
+3. Add a row to the table in #60: work, owner, original, date saved,
+   fingerprint, permission.
+4. Publish the full copy only when the owner has agreed. Record the consent
+   in #60 first. "Public to read" is not permission to republish.
+
 ## Core topics
 
 background · book-censorship · faces-of-the-crackdown (+ person pages) ·
