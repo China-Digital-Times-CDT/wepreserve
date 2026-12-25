@@ -2,7 +2,7 @@
 id: brr1zrug1jl02gi80d1dv8c
 title: Sponsorship
 desc: 'How to support SaveHKOnline, including through China Digital Times'
-updated: 1798223568933
+updated: 1798223825158
 created: 1648539430020
 ---
 
@@ -22,7 +22,15 @@ Your payment provider and CDT will be able to see who you are. If that could put
 
 ## Donate with Zcash
 
-We are preparing a Zcash address for people who need more privacy. **It is not open yet.** The address will be published on this page only, so please don't trust one you see elsewhere.
+Send Zcash (ZEC) to this address:
+
+```
+t1Rd7sgKm3eVKJaSSvvYbfYyhCwLyduQRt2
+```
+
+- **Send only ZEC.** Other coins sent here may be lost.
+- **Check the whole address** after pasting it. We publish it on this page only.
+- **This is a transparent address, so payments to it are public.** Anyone can see the amount, the time and, if you pay from a transparent address, the address you sent from. If being linked to this project could put you at risk, please don't use it.
 
 ## What donations pay for
 
