@@ -1,35 +1,33 @@
-# Weekly archive health check
+# How the archive is watched and examined
 
-Automated weekly review of the SHKO archive. A cloud routine runs every
-**Monday 08:00 Hong Kong time** and reports a dated digest as its **run
-output** (plus a push notification) — it publishes nothing, so nothing piles
-up. The digest is pulled into a working session and acted on there (see the
-Delivery note).
+**Scouting** looks for what is new. **Examining** reads what we already
+published. They run on separate days, so neither is rushed. (Until 26 Dec 2026
+one Monday run did both. Its last runs took under a minute and skipped most of
+the source links and live issues.)
 
-**Delivery note.** This is a **read-only reviewer by design**. The cloud
-routine clones and reads `main` but never writes to the repo — it does
-**not** commit, push, or open PRs, and it must not try. Edits to the archive
-are made **here**, in a normal local checkout, and pushed to `main`
-directly (CI rebuilds the live site); the Claude GitHub App is not part of
-that path.
+| When (Hong Kong time) | Type | What | Where it runs |
+|---|---|---|---|
+| Daily 20:37 | Scout | One breaking story at a time (now Jimmy Lai's health); switched off when it settles | cloud |
+| Monday 08:05 | Scout | News and every live issue: steps 5 and 5b | cloud, `trig_012tTw8jyryo5sg4YkryUYew` |
+| Wednesday 10:00 | Examine | A fixed quarter of the pages, read in full: steps 2 to 4 | cloud, `trig_01SruxAY8waqN5qoZCnWrR4z` |
+| First Wednesday of the month | Examine | Also structure (step 3), settled stories, `annual` tickets and anniversaries in the next five weeks | same task |
+| Weekly | Scout | Single-story watches ([table](#watch-routines-report-only)) | cloud |
+| Saturday 10:00 | Both | Next history chapter (#63), and two claims of the newest chapter re-checked | cloud, `trig_01XtsbBcyEWruoQn3fHnFsk5` |
+| 1st of the month | Preserve | Screenshots of at-risk sites (#44) | our server |
 
-**The routine does NOT publish anything** (no Claude Doc, no artifact — an
-earlier version piled a new section into a doc nobody read each week). It
-just **reports**: the full digest is its **final run message**, plus a short
-push notification with the counts. To act on it, pull the latest run's digest
-into a working session (`RemoteTrigger` → `list_runs` then `get_run_log` on
-`trig_012tTw8jyryo5sg4YkryUYew`), evaluate it together, and apply fixes
-locally. Because the check re-scans the live repo each week and greps before
-flagging, **the latest run is always the current truth** — nothing
-accumulates, and fixed items simply stop appearing. (This directory keeps the
-recipe and any manually-saved reports.)
+**This week's pages:** `python3 scripts/examine_batch.py`. Each page has a fixed
+group, so every page is read once every four weeks. Add `--links` to test the
+pages' outside links. That must run on our server, because cloud sessions cannot
+reach outside sites. It separates dead links from sites that refuse automated visits.
 
-## What the weekly check does (v2)
+**Delivery.** Every cloud task **reports and never edits**: no commits, pull
+requests, issues or documents. The report is the run's final message, plus one
+push notification. To act on it, read the run (`RemoteTrigger`, `list_runs`,
+then `get_run_log`), open the sources in full, fix the pages in a local checkout
+and push to `main`. A finding is repeated until the page records it. A report
+must list what it did **not** check; "no change" is only for things really searched.
 
-The check has three parts: an **audit** of the archive as it stands (steps
-2–4), a **scout** for content worth editing in (step 5), and a
-**live-issues review** that walks the continuously-watched topics and
-promotes matured proposals (step 5b — see [Live issues](#live-issues)).
+## The steps
 
 1. **Read latest `main`** (read-only; never push).
 2. **Deterministic checks** — run `python3 scripts/check_archive.py`:
@@ -98,7 +96,7 @@ promotes matured proposals (step 5b — see [Live issues](#live-issues)).
      deepening research pass is due; name the gaps, and for an `active-watch`
      item note its cloud routine can now be disabled), **⏸ no change**
      (nothing material this week), or **✅ mature** (the page is comprehensive
-     and only needs the weekly check — the issue can be closed). Then,
+     and only needs the regular examination — the issue can be closed). Then,
      *separately*, scan the remaining open issues that do **not** carry `live`
      but propose a new hub/page or a long-running collection: if one has now
      accumulated enough material to earn a page (a second case, a landed
@@ -107,21 +105,10 @@ promotes matured proposals (step 5b — see [Live issues](#live-issues)).
      otherwise leave it waiting. Purely mechanical issues (a CI bug, a one-off
      fix) are out of scope. The point is to let topics mature on their own
      cadence and act only when one has earned the work.
-     *Finally*, scan the open **`annual`** issues (`labels=annual`): for each,
-     read its window and flag **📅 due** if it opens within about three weeks
-     of this run (name what to capture and where), else stay silent. See
-     [Annual tickets](#annual-tickets).
-6. **Report the digest as the run's final message** — do NOT publish or
-   update any Claude Doc or artifact. Rank it 🔴 must-fix / 🟡 should-update /
-   🟢 nice-to-have, with lineage items ahead of relevance-only ones inside 🟡,
-   plus a **📋 Live-issues review** section (any 📅 due `annual` tickets first, then one line per `live` issue:
-   `#<n> <title> — 🆕 new / 🔭 retrospectable / ⏸ no change / ✅ mature`, with
-   the one-line reason and any new material; 🆕 and 🔭 first, then any
-   ▶ promote) and a Watchlist-status line. Must-fix items
-   are checklist lines a maintainer applies locally. The digest is read back
-   from the run's output (see the Delivery note).
-7. **Notify** — send one concise push notification with the severity counts
-   and a one-line headline per 🔴/🟡 item (no doc link — there is no doc).
+     The open **`annual`** issues are read on the first Wednesday of the
+     month instead. See [Annual tickets](#annual-tickets).
+6. **Report** as described under Delivery, most serious first, with a coverage
+   table: every issue (Monday) or every page (Wednesday), checked or not.
 
 ## Page status stickers
 
@@ -161,7 +148,7 @@ alone — the word does — so it degrades gracefully if the CSS ever fails to l
 
 A **live issue** is a GitHub issue that tracks a topic the archive is
 *actively watching and growing* — not a task that closes when a unit of work
-is done, but a standing thread the weekly cycle (step 5b) reviews. This is how
+is done, but a standing thread the Monday scout (step 5b) reviews. This is how
 pages improve on a cadence: each live issue asks, every Monday, *what's new?*
 and *is this now settled enough to deepen?*
 
@@ -233,9 +220,8 @@ page, push, and log the outcome on the live issue.
 press-freedom index each December (#54) or the Wang Fuk Court fire anniversary
 each 26 November. The issue stays open between cycles, names its **window**
 (month, and day where fixed), and says what to capture when it opens, with a
-**log of editions** at the bottom. The weekly review raises it only when the
-window is near (step 5b): **📅 due** when the window opens within about three
-weeks. After each capture, append a log bullet and keep the issue open.
+**log of editions** at the bottom. The first Wednesday examination of the month
+raises it when the window opens within five weeks. After each capture, append a log bullet and keep the issue open.
 
 ## Preserved records (document fingerprints)
 
@@ -289,7 +275,7 @@ For a speech, article or web page whose copyright belongs to someone else:
    python3 scripts/build_archive_register.py --sync --write --issue
    ```
 
-   The weekly check prints how many citations still have no saved copy.
+   `check_archive.py` prints how many citations still have no saved copy.
    Before `--add`, crop or blur news-agency photos, mugshots and private
    people in the top part of the screenshot: that part becomes the thumbnail.
 4. Publish the full copy only when the owner has agreed. Record the consent
@@ -317,8 +303,5 @@ Keep these from going stale — update the relevant page when they land:
 
 ## Improving it over time
 
-Candidate upgrades: a persistent watchlist so the scout only surfaces
-genuinely new items; per-topic parallel review agents; and automated
-external-link and image liveness checks (step 4 currently relies on the
-agent spot-checking). Delivery stays as a read-only report to the Claude
-Doc — fixes are applied here in a local checkout, by design.
+Ideas: a persistent watchlist so the scout only surfaces new items, and
+`examine_batch.py --links` on a weekly schedule on our server.
