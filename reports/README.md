@@ -208,6 +208,12 @@ search summaries.
 | Pillar of Shame ruling | #47 | `trig_01FASCqLfqe4YbA3BAMuPxzZ` |
 | Jimmy Lai's health (daily, temporary; since 22 Dec 2026) | #58 | `trig_01REemaTANEKXohDmrqfJzza` |
 
+The **history study** (`trig_01XtsbBcyEWruoQn3fHnFsk5`, Saturdays 10:00 Hong Kong
+time, since 26 Dec 2026) works the same way. Each week it researches the next
+unwritten chapter in #63 from open materials, re-checks two claims on the newest
+chapter, and reports a brief. The page is written locally after opening the
+sources in full.
+
 Since 23 Dec 2026 all four prompts require WebSearch mode `extended` (the
 `standard` mode misses recent reports: the Culture watch missed M+'s 14 Nov
 explanation for five weeks) and a self-check. If the results lack a report

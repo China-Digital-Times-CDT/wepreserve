@@ -2,7 +2,7 @@
 id: jl8k2mxp4vy7nrt1qw5b3ez
 title: "⚖️ Jimmy Lai|黎智英"
 desc: Founder of Apple Daily, sentenced to 20 years in 2026
-updated: 1798215481495
+updated: 1798297578687
 created: 1739577600000
 ---
 
@@ -328,6 +328,8 @@ Several news organisations, all citing unnamed sources, reported on **22 Decembe
 - **Reaction** — **Reporters Without Borders** told AFP it had "serious fears for his life" and called on the UK government to use all means to secure the release of Lai, a British citizen.
 - **The US and UK call for his release (22–23 December)** — A US State Department spokesperson told AFP that "the United States urges the authorities to grant Mr. Lai **humanitarian parole**." Britain's Foreign Office said it continues to call for his "**immediate release**" and is engaging with the Chinese and Hong Kong authorities "including at the highest levels"; a British government source told Reuters that Britain had always called for him to have access to "all necessary treatment and independent medical professionals." Conservative MP **Alicia Kearns** asked the prime minister to secure access for British officials to assess his health, before Chinese Premier Li Qiang's planned visit to the UK in January. The **Committee to Protect Journalists** called for his immediate and unconditional release ([AFP](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/us-calls-for-humanitarian-parole-for-hospitalised-jimmy-lai) · [Reuters](https://www.usnews.com/news/world/articles/2026-12-22/hong-kong-media-tycoon-and-democracy-activst-jimmy-lai-hospitalised-ft-says) · [BBC](https://www.yahoo.com/news/world/articles/uk-calls-release-jimmy-lai-020121339.html)).
 - **Beijing's response (23 December)** — Foreign ministry spokesperson **Guo Jiakun**, without confirming or denying that Lai was in hospital, said the Hong Kong government treats all persons in custody equally and provides "appropriate and timely medical support," and that China "firmly opposes external forces exploiting the case" ([Reuters](https://www.usnews.com/news/world/articles/2026-12-22/hong-kong-media-tycoon-and-democracy-activst-jimmy-lai-hospitalised-ft-says)).
+- **"Signs of liver failure" (24 December)** — **Ming Pao** reported that he was admitted with signs of liver failure (肝衰竭迹象), that his condition was not critical, and that he had not been moved to intensive care. No official or family statement has confirmed this ([Ming Pao](https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/article/20261224/s00002/1798048902045/%E9%BB%8E%E6%99%BA%E8%8B%B1%E8%82%9D%E8%A1%B0%E7%AB%AD%E8%BF%B9%E8%B1%A1%E7%95%99%E9%86%AB%E7%91%AA%E9%BA%97-%E7%BE%8E%E8%8B%B1%E4%BF%83%E4%BA%BA%E9%81%93%E5%81%87%E9%87%8B%E9%BB%8E-%E4%BA%AC%E6%8C%87%E7%82%92%E4%BD%9C)).
+- **Taiwan's response (24 December)** — Taiwan's foreign ministry urged Beijing and the Hong Kong authorities to release him immediately ([Taipei Times](https://taipeitimes.com/News/taiwan/archives/2026/12/25/2003870076)).
 - **Still unconfirmed** — The Financial Times also reported the admission. **Reuters** said it could not independently verify the reports, and that there was no confirmed information on his condition or when he was admitted ([Reuters](https://www.usnews.com/news/world/articles/2026-12-22/hong-kong-media-tycoon-and-democracy-activst-jimmy-lai-hospitalised-ft-says)).
 
 ## Related
@@ -362,3 +364,5 @@ Several news organisations, all citing unnamed sources, reported on **22 Decembe
 - [AFP via The Star: US calls for humanitarian parole for hospitalised Jimmy Lai (23 Dec 2026)](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/us-calls-for-humanitarian-parole-for-hospitalised-jimmy-lai)
 - [Reuters via US News: Hong Kong democracy activist Jimmy Lai hospitalised, FT says (23 Dec 2026)](https://www.usnews.com/news/world/articles/2026-12-22/hong-kong-media-tycoon-and-democracy-activst-jimmy-lai-hospitalised-ft-says)
 - [BBC via Yahoo: UK renews calls for release of Jimmy Lai following reports he is in hospital (23 Dec 2026)](https://www.yahoo.com/news/world/articles/uk-calls-release-jimmy-lai-020121339.html)
+- [Ming Pao (明報): 黎智英肝衰竭迹象留醫瑪麗 美英促人道假釋黎 京指炒作 (24 Dec 2026)](https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/article/20261224/s00002/1798048902045/%E9%BB%8E%E6%99%BA%E8%8B%B1%E8%82%9D%E8%A1%B0%E7%AB%AD%E8%BF%B9%E8%B1%A1%E7%95%99%E9%86%AB%E7%91%AA%E9%BA%97-%E7%BE%8E%E8%8B%B1%E4%BF%83%E4%BA%BA%E9%81%93%E5%81%87%E9%87%8B%E9%BB%8E-%E4%BA%AC%E6%8C%87%E7%82%92%E4%BD%9C)
+- [Taipei Times: Foreign ministry calls for release of Jimmy Lai (25 Dec 2026)](https://taipeitimes.com/News/taiwan/archives/2026/12/25/2003870076)
