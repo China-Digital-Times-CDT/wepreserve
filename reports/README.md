@@ -295,8 +295,10 @@ preserved-sites index.
 Keep these from going stale — update the relevant page when they land:
 
 - **Pillar of Shame** confiscation ruling (separate routine already watches `statues.md`).
-- **Wang Fuk Court fire** — the Independent Committee's **redacted** report was published **29 Oct 2026** (recorded on `hong-kong-fire-2025.report`); now watch for any **further release / de-redaction** of the full report after the criminal prosecutions, the yearly **26 Nov anniversary** (calendar ticket #57; the 2026 routine is disabled, its window recorded on `hong-kong-fire-2025.anniversary`), the **criminal case** (next hearing 14 Jan 2027, issue #46), and the government's reform/accountability follow-through.
+- **Wang Fuk Court fire** — the Independent Committee's **redacted** report was published **29 Oct 2026** (recorded on `hong-kong-fire-2025.report`); now watch for any **further release / de-redaction** of the full report after the criminal prosecutions, the yearly **26 Nov anniversary** (calendar ticket #57; the 2026 routine is disabled, its window recorded on `hong-kong-fire-2025.anniversary`), the **criminal case** (next hearing 14 Jan 2027, issue #46), the **China Status director's case** (West Kowloon, 21 Jan 2027), and the government's reform/accountability follow-through.
+- **Wong On-yin (王岸然)**: verdict **13 Jan 2027** (`hong-kong-fire-2025.activism`).
 - **Jason Kong** (fire petition organiser) fraud trial.
+- **Pinyin typing in primary schools**: final curriculum, planned for 2028/29 (`cantonese`, issue #33).
 - **Jimmy Lai confiscation judgment**: hearing 30 Nov–1 Dec 2026, judgment reserved, due by about **1 Jun 2027** (issue #58; recorded on `faces-of-the-crackdown.jimmy-lai`).
 - ***Dark Flame* (污雲密埔)**: PTS+ streaming (Taiwan only) ends **17 Mar 2027**. After that, change "streams free … until" on `films` to past tense, and note any new screening or release route. The programme page is preserved (`r2:shko/films/dark-flame/`).
 - **Margaret Ng / Bar Association** — High Court judgment on the Bar ExCo's judicial review (HCAL1407/2026) seeking to overturn the tribunal that cleared her; heard 9 Nov 2026, reserved (within 6 months). See issue #39.

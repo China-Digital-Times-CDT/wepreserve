@@ -2,7 +2,7 @@
 id: 9tcguk9tktrnjim78w9rhgu
 title: "🗣️ Cantonese Under Pressure"
 desc: How Hong Kong's mother tongue — spoken by nearly everyone, yet official to no one — is squeezed in schools and officialdom, and the effort to keep it alive.
-updated: 1798290798181
+updated: 1798300635907
 created: 1794139892000
 ---
 
@@ -34,6 +34,14 @@ On **22 September 2026**, the prestigious girls' school **Good Hope School** (�
 
 Reversing course, the school said it bore "**full responsibility**," that language "carries our memories, emotions, affections and is the living soul of our heritage," and that it had "never been our ethos to constrain the mother tongue of any child entrusted to our care." Principal **Gary Harfitt** apologised, calling the slide an unrevised draft that did not reflect school policy — though the statement did not explain why the guideline had been issued. The **Education Bureau** said it had urged the school to review its event arrangements but **declined to comment on the school's language policy** ([HKFP](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)).
 
+### 2026 — typing Chinese by Mandarin sounds
+
+A draft primary-school technology curriculum, published on **30 October 2026**, says Primary 2 pupils should learn to type Chinese with **Hanyu Pinyin**, which spells words by their Mandarin sounds ([draft framework, Chinese PDF](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/primary-iit/IIT_Curriculum_Framework.pdf)). It does not mention **Cangjie** or **Quick** (倉頡、速成), the methods Hong Kong has long used, which work from the shape of the character and need no Mandarin.
+
+The Education Bureau said pupils already learn Pinyin in Putonghua lessons, that the topic takes about three lessons, and that pupils can learn other methods later. It said Cantonese romanisation is **not consistent enough** to teach easily, and that its language policy is unchanged ([am730](https://www.am730.com.hk/article/1062874) · [i-CABLE](https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/521899/%E6%A3%84%E5%80%89%E9%A0%A1-%E7%94%A8%E6%BC%A2%E8%AA%9E%E6%8B%BC%E9%9F%B3%E8%BC%B8%E5%85%A5%E6%B3%95-%E6%95%99%E8%82%B2%E5%B1%80-%E5%AD%B8%E7%94%9F%E6%9C%89%E5%88%9D)). The draft is still open to change.
+
+*Preserved copy of the draft:* SHA-256 `e375145065b8895475bab81a7cf4691ef86dc061d486c77f64f476a329ce2904`.
+
 ## A fight over the classroom — in tongue and in content
 
 The squeeze on Cantonese is one front in a longer contest over what Hong Kong's children learn, and in whose language. The other front is content. In **2012**, the student group **Scholarism**, led by a 15-year-old [[Joshua Wong|faces-of-the-crackdown.joshua-wong]], drove the movement that forced the government to **shelve** a compulsory "**Moral and National Education**" curriculum critics condemned as "brainwashing"; the protests drew **more than 100,000** people and launched a generation of student activism ([CNN](https://www.cnn.com/2012/07/30/world/asia/hong-kong-national-education-controversy)). Scholarism did not campaign on Cantonese as such — but defending the mother tongue and resisting a Beijing-centred syllabus spring from the same anxiety, the mainlandisation of Hong Kong's schools, which is why the Education Bureau's 2014 "not an official language" remark landed so hard in that already-charged period.
@@ -56,6 +64,9 @@ Cantonese lives in use. If you have material worth keeping — oral histories, c
 
 ## Sources
 
+- [Education Bureau: Primary Information and Innovative Technology curriculum framework, draft (30 Oct 2026, Chinese)](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/primary-iit/IIT_Curriculum_Framework.pdf)
+- [am730: Education Bureau explains Pinyin typing for Primary 2 (Nov 2026, Chinese)](https://www.am730.com.hk/article/1062874)
+- [i-CABLE: Pinyin instead of Cangjie? (Nov 2026, Chinese)](https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/521899/%E6%A3%84%E5%80%89%E9%A0%A1-%E7%94%A8%E6%BC%A2%E8%AA%9E%E6%8B%BC%E9%9F%B3%E8%BC%B8%E5%85%A5%E6%B3%95-%E6%95%99%E8%82%B2%E5%B1%80-%E5%AD%B8%E7%94%9F%E6%9C%89%E5%88%9D)
 - [Koelony: Qwen3-ASR-1.7B-Cantonese-HK, model page (first released 7 Nov 2026)](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK)
 - [Subpapaya: source code and documentation (first released 15 Dec 2026)](https://github.com/AFewWordsFromLeo/Subpapaya)
 - [HKFP: Prestigious Hong Kong school withdraws unapproved Cantonese ban following controversy (22 Sept 2026)](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)
