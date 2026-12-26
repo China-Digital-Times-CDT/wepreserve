@@ -2,7 +2,7 @@
 
 # 🔑 Copies we hold
 
-**576 web pages and documents** from 184 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
+**577 web pages and documents** from 184 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
 
 **To request a copy, or to give permission as the owner,** see [issue #60](https://github.com/China-Digital-Times-CDT/wepreserve/issues/60).
 
@@ -10,14 +10,14 @@
 
 | Saved in | Pages |
 |---|---|
-| [2026-12](2026-12.md) | 173 |
+| [2026-12](2026-12.md) | 174 |
 | [2026-11](2026-11.md) | 403 |
 
 ## By source
 
 | Source | Pages |
 |---|---|
-| hongkongfp.com | 118 |
+| hongkongfp.com | 119 |
 | scmp.com | 34 |
 | thewitnesshk.com | 28 |
 | rfa.org | 21 |

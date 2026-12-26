@@ -6,6 +6,7 @@ REPORT-ONLY: never edit files, commit, push, open PRs, write to GitHub issues, o
 
 2. SEARCH. ALWAYS call WebSearch with mode "extended": the "standard" mode misses the last few weeks, which is what matters here. Put the current month and year in the query. Search in English and Traditional Chinese.
    a. Live issues: first write a checklist of every open live issue number. Then at least one extended search for EACH, EXCEPT stories that have their own watch (the routine table in the README: Hong Kong 47 #52, Culture #45, Pillar #47, Jimmy Lai #58) and the history study #63. For those write 'covered by its own task'. Before reporting, compare with the checklist and search any issue you missed.
+      Issue #49 always gets a second search, for the song "Glory to Hong Kong" (願榮光歸香港): new arrests, trials or sentences where it was played or posted, changes to the 2024 injunction, removals from platforms, and wrong-anthem incidents at sports events. Compare with vault/glory-to-hong-kong.md and give it its own line in the report, 'Glory to Hong Kong: new / no change / NOT CHECKED'.
    b. Pending events: one search for each item under 'Known pending events to watch' that step (a) did not already cover.
    c. Open sweep: three to five searches for Hong Kong news of the last 10 days that no issue covers: arrests, rulings, closures of media or civil groups, censorship of books, films or art, new archives, films or reports.
    Run searches in parallel batches of about five.
