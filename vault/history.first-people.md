@@ -2,7 +2,7 @@
 id: fp6000bchkhistsub02k9w3
 title: "🪨 The First People|最早的居民"
 desc: "People lived on Hong Kong's shores more than 6,000 years ago. What they left behind, and how the official account of where they came from has changed."
-updated: 1798292745549
+updated: 1798292973879
 created: 1798292745549
 ---
 
@@ -82,5 +82,5 @@ Do you have older museum leaflets, school books or photos that describe Hong Kon
 
 - [Hsiao-chun Hung: Prosperity and complexity without farming, Antiquity (2019, abstract)](https://doi.org/10.15184/aqy.2018.188)
 - [Vin Davis and Rob Ixer: The Petrology of the Wong Tei Tung Stone Tool Manufacturing Site, Internet Archaeology 26 (2009, open access)](https://intarch.ac.uk/journal/issue26/8/index.html)
-- [HKFP: History chapter missing from Hong Kong's latest yearbook (22 Nov 2023)](https://hongkongfp.com/2023/11/22/history-chapter-missing-from-hong-kongs-latest-yearbook/)
-- [Green Bean Media: Missing 'history' section in HK Yearbook (2023)](https://greenbean.media/missing-history-section-in-hk-yearbook/)
+- [HKFP: History chapter missing from Hong Kong's latest yearbook (22 Nov 2023)](https://hongkongfp.com/2023/11/22/history-chapter-missing-from-hong-kongs-latest-yearbook/) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
+- [Green Bean Media: Missing 'history' section in HK Yearbook (2023)](https://greenbean.media/missing-history-section-in-hk-yearbook/) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
