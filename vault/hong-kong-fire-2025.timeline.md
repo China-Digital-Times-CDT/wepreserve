@@ -2,7 +2,7 @@
 id: wm9v6z1k5rx4nqlu8g03b2t
 title: Timeline
 desc: Sequence of reported events and follow-on actions for the Wang Fuk Court fire.
-updated: 1793625306000
+updated: 1798300060385
 created: 1764698071435
 ---
 
@@ -27,7 +27,7 @@ Parent: [[hong-kong-fire-2025]]
 - **2025-09** Competition Commission raids offices of 9 contractors in connection with alleged bid-rigging involving 25 projects worth HK$600 million; describes two syndicates as "sizable" with "cohesive organizational structures" that had been "operating for some time" ([Bloomberg](https://www.bloomberg.com/news/features/2025-12-30/hong-kong-fire-reveals-corruption-in-city-s-renovation-industry)).
 
 ### Wang Fuk Court Background
-- **2017** FactWire publishes a building-maintenance bidding database (~3,000 bids across 220 estates) showing widespread bid-rigging patterns—context for later Wang Fuk Court tender concerns [FactWire](https://www.dotdotnews.com/a/202512/01/AP692d69ede4b0c32d4f618e05.html).
+- **2017** FactWire publishes a building-maintenance bidding database (2,997 tender prices across 223 estates and buildings) showing widespread bid-rigging patterns—context for later Wang Fuk Court tender concerns [FactWire](https://www.factwire.org/en/investigation/open-information-database-suggests-widespread-signs-of-bid-rigging-factwire-reveals/langen/).
 - **2023** After the MBIS tender is set, projected costs rise from ~HK$140m to HK$330m; residents allege bid-rigging and report suspected triad-linked figures blocking dissenting owners from meetings. A new owners' corporation replaces the old one in Sep 2024 but the contract is already signed (RFI).
 - **2024-05-17** Contractor and whistleblower Jason Poon (Pan Zhuohong) reports use of non-compliant scaffolding netting at Wang Fuk Court, recording videos and sending multiple emails to the Fire Services Director; concerns reportedly not acted on.
 - **2024-07** Owners' briefing on the HK$330m repair: residents object to rushed scope and lack of consultation; a lawyer warns that stopping the contract after a committee change could trigger owner liability. Residents say they tipped ICAC before contract signing but were told to supply evidence and saw no probe ([i-Cable](https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/415811/%E4%B8%80%E7%B7%9A%E6%90%9C%E6%9F%A5-%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%A4%A7%E7%81%AB%E8%83%8C%E5%BE%8C-%E4%B8%89%E7%96%91%E9%BB%9E%E6%83%B9%E9%97%9C%E6%B3%A8-%E5%B1%85%E6%B0%91)).

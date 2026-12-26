@@ -1,8 +1,8 @@
 ---
 id: 5884svv1q5r49n21h201xgt
 title: Boom News|爆炸頭
-desc: Boom News (爆炸頭), the independent Hong Kong outlet run by Tang Ho-wing — arrested for "sedition" in October 2026 — preserved here as a browsable web archive of its Facebook presence.
-updated: 1792540800000
+desc: Boom News (爆炸頭), the independent Hong Kong outlet run by Tang Ho-wing — arrested for "sedition" on 30 September 2026 — preserved here as a browsable web archive of its Facebook presence.
+updated: 1798299578308
 created: 1791676800000
 ---
 

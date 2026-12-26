@@ -1,8 +1,8 @@
 ---
 id: k96jbfw1qtqp2c3ip7njw988
 title: "⚖️ Joshua Wong|黃之鋒"
-desc: The teenage face of Hong Kong's 2014 Umbrella Movement turned serial national-security defendant — jailed in the Hong Kong 47 case and, in 2026, pleading guilty to a second charge that could mean life.
-updated: 1797762714537
+desc: The teenage face of Hong Kong's 2014 Umbrella Movement turned serial national-security defendant — jailed in the Hong Kong 47 case and, in November 2026, sentenced to 10 more years on a second charge.
+updated: 1798299578308
 created: 1789128000000
 ---
 
@@ -40,6 +40,8 @@ On **2 September 2026** Wong **pleaded guilty** to the charge at the High Court.
 On **5 November 2026**, at the High Court before NSL-designated judge **William Tam Yiu-ho** (譚耀豪), Wong — who had turned **30** in October and been **remanded over 2,100 days** — was sentenced to **10 years' imprisonment**. In mitigation his senior counsel **Chan Ching-lung** (陳政龍) had argued the case was **less grave than Jimmy Lai's** and belonged in the ordinary **3-to-10-year** band, with a one-third discount for the guilty plea and a further reduction for the prosecution's delay (the probe opened only in late 2023). The judge **rejected** that framing: he ruled the offence **"of a grave nature" (罪行重大)** — the finding that opens the **10-years-to-life** band — holding that Wong and **Nathan Law** had **continued** their sanctions campaign after the NSL took effect, gravely endangering national security. Tam took a **starting point of 13 years** and, crediting the early plea, came down to the **10-year statutory minimum** that a grave offence cannot fall below. Only **2 months and 2 days** of the term runs **concurrently** with Wong's [[Hong Kong 47|hong-kong-47]] sentence; the remainder is **consecutive**. Having been due for release in **January 2027**, he is now expected to remain imprisoned until **November 2036**, when he will be 40 ([HKFP](https://hongkongfp.com/2026/11/05/breaking-jailed-hong-kong-activist-joshua-wong-sentenced-to-10-years-over-foreign-collusion/) · [CNN](https://www.cnn.com/2026/11/04/china/hong-kong-china-joshua-wong-sentence-hnk-intl) · [The Witness](https://thewitnesshk.com/%E9%BB%83%E4%B9%8B%E9%8B%92%E8%AA%8D%E4%B8%B2%E8%AC%80%E5%8B%BE%E7%B5%90%E5%A4%96%E5%9C%8B%E5%8B%A2%E5%8A%9B-11%E6%9C%885%E6%97%A5%E6%97%A9%E4%B8%8A9%E6%99%82%E5%8D%8A%E5%88%A45/) · [HK01](https://www.hk01.com/%E6%94%BF%E6%83%85/60385666/%E9%BB%83%E4%B9%8B%E9%8B%92%E6%89%BF%E8%AA%8D%E4%B8%B2%E8%AC%80%E5%8B%BE%E7%B5%90%E5%A4%96%E5%9C%8B%E5%8B%A2%E5%8A%9B-%E8%A2%AB%E5%88%A4%E5%9B%9A10%E5%B9%B4-%E5%AE%98%E6%8C%87%E5%B1%AC%E7%BD%AA%E8%A1%8C%E9%87%8D%E5%A4%A7)).
 
 In the public gallery, consular officials from **Sweden, Italy, the Netherlands and the EU** looked on; veteran activist **Lei Yuk-lin** (雷玉蓮), who had queued for a seat since the Tuesday, carried a gold heart-shaped candle for Wong, and the **102-year-old "Uncle Wong" (大黃伯)** was again among those lining up before dawn ([The Witness](https://thewitnesshk.com/%E5%AF%A6%E6%99%82%E6%9B%B4%E6%96%B0-%E9%BB%83%E4%B9%8B%E9%8B%92%E8%AA%8D%E4%B8%B2%E8%AC%80%E5%8B%BE%E7%B5%90%E4%BB%8A%E5%88%A4%E5%88%91-%E9%9B%B7%E7%8E%89%E8%93%AE%E5%B8%B6%E9%87%91%E5%BF%83%E5%88%B0/)).
+
+**The appeal (3 December 2026).** Wong lodged an appeal against the 10-year sentence. The filing did not say which part of the sentence he wants reviewed. As it stands, he is expected to be released in **November 2036** ([AP](https://sg.news.yahoo.com/hong-kong-activist-joshua-wong-051832162.html) · [SCMP](https://www.scmp.com/news/hong-kong/law-and-crime/article/3376845/hong-kong-activist-joshua-wong-appeals-against-10-year-collusion-sentence)).
 
 ### The reaction
 
@@ -100,6 +102,8 @@ Wong's activism made him one of the movement's most decorated figures abroad —
 - [HKFP: Benny Tai, Joshua Wong among 45 jailed in the Hong Kong 47 case (19 Nov 2024)](https://hongkongfp.com/2024/11/19/breaking-hong-kong-pro-democracy-activist-benny-tai-jailed-10-years-over-subversion-in-landmark-national-security-case/)
 - [Dim Sum Daily: Security Bureau reviewing Netflix film on Joshua Wong (15 Sept 2026)](https://www.dimsumdaily.hk/security-bureau-reviewing-netflix-film-on-joshua-wong/)
 - [HKFP: Netflix will not 'proactively' remove Joshua Wong documentary (10 July 2020)](https://hongkongfp.com/2020/07/10/security-law-netflix-will-not-proactively-remove-joshua-wong-documentary-source/)
+- [AP via Yahoo News: Hong Kong activist Joshua Wong appeals prison term in national security case (Dec 2026)](https://sg.news.yahoo.com/hong-kong-activist-joshua-wong-051832162.html)
+- [SCMP: Hong Kong activist Joshua Wong appeals against 10-year sentence for collusion (Dec 2026)](https://www.scmp.com/news/hong-kong/law-and-crime/article/3376845/hong-kong-activist-joshua-wong-appeals-against-10-year-collusion-sentence)
 
 **香港中文報道 (Chinese-language HK coverage):**
 

@@ -2,7 +2,7 @@
 id: 9e5b0uhf2vl7gk4rj1tzp3x
 title: "🔥 Hong Kong Fire 2025"
 desc: ''
-updated: 1793413426000
+updated: 1798299578308
 created: 1764696585495
 ---
 
@@ -31,7 +31,7 @@ A catastrophic fire at Wang Fuk Court in Tai Po, Hong Kong, engulfed seven of ei
 | **One year on** | The **first anniversary** — 26 Nov 2026: memorials and the pressure on them, survivors a year later. → [[hong-kong-fire-2025.anniversary]] |
 
 ## Key Facts
-- **Impact and scale**: Fire began ~2:52 p.m. on Nov 26, 2025 at Wang Fuk Court, Tai Po (~2,000 flats/~4,600 residents; ~40% aged 65+). Seven of eight towers burned; 200 fire trucks, 100 ambulances, and >800 firefighters/paramedics deployed. Building fatalities: Wang Tai 82, Wang Cheong 70, Wang Sun 3, Wang Do 2, Wang Shing 1; none in Wang Yan/Wang Kin/Wang Chi; one victim not yet tied to a block (UDN/Ming Pao/TVBS/DotDotNews). SPCA estimates >537 animals affected; 364 found (294 survived, 70 died, 173 missing) ([RTHK](https://news.rthk.hk/rthk/ch/component/k2/1834467-20251203.htm)).
+- **Impact and scale**: Fire began ~2:52 p.m. on Nov 26, 2025 at Wang Fuk Court, Tai Po (~2,000 flats/~4,600 residents; ~40% aged 65+). Seven of eight towers burned; 200 fire trucks, 100 ambulances, and >800 firefighters/paramedics deployed. The final toll is **168**. The only breakdown by building we have found is from 3 December 2025, when the count stood at 159: Wang Tai 82, Wang Cheong 70, Wang Sun 3, Wang Tao 2, Wang Shing 1, one person not yet linked to a building, and none in Wang Yan, Wang Kin or Wang Chi ([Dim Sum Daily](https://www.dimsumdaily.hk/wang-fuk-court-fire-death-toll-rises-to-159-as-police-complete-block-searches/)). SPCA estimates >537 animals affected; 364 found (294 survived, 70 died, 173 missing) ([RTHK](https://news.rthk.hk/rthk/ch/component/k2/1834467-20251203.htm)).
 - **Materials and systems**: Highly flammable polystyrene and foam panels blocked windows and escape routes; alarms found non-functional across all towers (some residents say alarms were switched off during works). Officials say 7 of 20 scaffold-net samples failed fire-resistance tests; allegations of mesh swapping to evade inspections ([AP](https://apnews.com/article/hong-wang-china-dissent-fire-construction-ff953aec2bc0201b0e3255805a241fc1)). Elevator-lobby windows reportedly sealed with foam boards; residents complained in 2024 about flammable netting/foam ([NYT](https://www.nytimes.com/2025/11/28/world/asia/hong-kong-fire-officials-warned.html)). PolyU’s Xinyan Huang later clarified remarks on bamboo’s role and urged caution pending a full technical study.
 
 ## Explore the collection

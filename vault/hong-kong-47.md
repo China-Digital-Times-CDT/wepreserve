@@ -2,7 +2,7 @@
 id: gvw1ox7itfk6rrbvvp082bey
 title: "⚖️ The Hong Kong 47|民主派初選案"
 desc: The largest case ever brought under Hong Kong's National Security Law — 47 pro-democracy figures prosecuted for conspiracy to subvert state power over a 2020 opposition primary election.
-updated: 1798085972581
+updated: 1798300060385
 created: 1789128000000
 ---
 
@@ -26,7 +26,7 @@ Prosecutors cast this plan not as ordinary politics but as a plot to **paralyse 
 
 The 47 were charged on **28 February 2021** and most were **denied bail**, held on remand for years before and during their trial. Of the 47, **31 pleaded guilty** and **16 pleaded not guilty**, contesting a case heard from early 2023 by **three designated national-security judges** rather than a jury.
 
-On **30 May 2024**, the court **convicted 14** of the 16 who had fought the charge and **acquitted two** — barrister **Lawrence Lau Wai-chung** (勞偉聰) and district councillor **Lee Yue-shun** (李予信). Together with the 31 who pleaded guilty, **45 of the 47 stood convicted**. The Department of Justice, unhappy with the two acquittals, **appealed** them.
+On **30 May 2024**, the court **convicted 14** of the 16 who had fought the charge and **acquitted two** — barrister **Lawrence Lau Wai-chung** (勞偉聰) and district councillor **Lee Yue-shun** (李予信). Together with the 31 who pleaded guilty, **45 of the 47 stood convicted**. The Department of Justice first said it would appeal both acquittals, then **appealed only Lau's** ([HKFP](https://hongkongfp.com/2024/06/14/hong-kong-justice-dept-will-not-appeal-acquittal-of-democrat-cleared-in-citys-largest-national-security-case/)).
 
 ## The sentences (November 2024)
 
@@ -46,7 +46,7 @@ On **19 November 2024** the court handed down sentences ranging from **4 years 2
 | **Joshua Wong** 黃之鋒 | Demosistō co-founder, global protest face | **4 years 8 months** |
 | **Claudia Mo** 毛孟靜 | Former lawmaker and journalist | 4 years 2 months |
 
-In September 2026, **[[Joshua Wong|faces-of-the-crackdown.joshua-wong]]** — still in prison — **pleaded guilty to a separate national-security charge** of colluding with foreign forces, exposing him to further years behind bars beyond his primary-case term ([CNN](https://www.cnn.com/2026/09/01/china/hong-kong-joshua-wong-second-national-security-charge-intl-hnk)).
+In September 2026, **[[Joshua Wong|faces-of-the-crackdown.joshua-wong]]** — still in prison — **pleaded guilty to a separate national-security charge** of colluding with foreign forces. On **5 November 2026** he was sentenced to **10 years**; he appealed on 3 December ([CNN](https://www.cnn.com/2026/09/01/china/hong-kong-joshua-wong-second-national-security-charge-intl-hnk) · [AP](https://sg.news.yahoo.com/hong-kong-activist-joshua-wong-051832162.html)).
 
 ## The appeals
 
