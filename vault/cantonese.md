@@ -2,11 +2,11 @@
 id: 9tcguk9tktrnjim78w9rhgu
 title: "🗣️ Cantonese Under Pressure"
 desc: How Hong Kong's mother tongue — spoken by nearly everyone, yet official to no one — is squeezed in schools and officialdom, and the effort to keep it alive.
-updated: 1798237127806
+updated: 1798290798181
 created: 1794139892000
 ---
 
-Related: [[Home|root]] | [[Glory to Hong Kong|glory-to-hong-kong]] | [[Book Censorship under the NSL|book-censorship]] | [[Press Freedom under Siege|press-freedom]]
+Related: [[Home|root]] | [[Glory to Hong Kong|glory-to-hong-kong]] | [[Book Censorship under the NSL|book-censorship]] | [[Press Freedom under Siege|press-freedom]] | [[🏛️ Hong Kong History|history]]
 
 **Cantonese** (粵語 / 廣東話) is the everyday tongue of the overwhelming majority of Hongkongers — the language of its streets and wet markets, its cinema and Canto-pop, its courtrooms, its classrooms and its protests. By the **2021 census, over 88%** of residents speak Cantonese as their usual language and **close to 94%** can speak it ([HKFP](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)). And yet, again and again, the institutions that govern the city have treated it as negotiable — a "dialect," a thing to be set aside as Mandarin rises. This collection tracks that slow squeeze, and the people who refuse to let the mother tongue go quiet.
 

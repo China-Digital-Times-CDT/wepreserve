@@ -54,6 +54,8 @@ HUBS = [
      "How M+ and the cultural institutions police their own programmes."),
     ("cantonese", "M4 5h16v11H9l-5 4V5z M8 9h8 M8 12h5", "粵語",
      "Hong Kong's mother tongue, spoken by nearly all, official to no one."),
+    ("history", "M3 21h18 M5 21V10 M9 21V10 M15 21V10 M19 21V10 M3 10h18L12 4z", "香港歷史",
+     "How the city's past is retold, sold and kept, and where to explore it."),
     ("sites", "M3 4h18v4H3z M5 8v12h14V8 M10 12h4", "網站典藏",
      "The newsrooms, unions and civil-society sites we have preserved.", "Preserved Sites"),
 ]

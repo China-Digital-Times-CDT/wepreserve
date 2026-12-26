@@ -2,11 +2,11 @@
 id: mcinhplp2561j8cd3ggwbyy5
 title: "🎬 Films & Documentaries|紀錄片與電影"
 desc: The Hong Kong protest movement on film — a decade of documentaries and features, many banned or unshowable at home, gathered here with their trailers and where they can still be watched.
-updated: 1797766839024
+updated: 1798290798181
 created: 1789732800000
 ---
 
-Related: [[✊ Faces of the Crackdown|faces-of-the-crackdown]] | [[📕 Book Censorship under the NSL|book-censorship]] | [[🎵 Glory to Hong Kong|glory-to-hong-kong]] | [[🕯️ Tiananmen Vigil|tiananmen-vigil]]
+Related: [[✊ Faces of the Crackdown|faces-of-the-crackdown]] | [[📕 Book Censorship under the NSL|book-censorship]] | [[🎵 Glory to Hong Kong|glory-to-hong-kong]] | [[🕯️ Tiananmen Vigil|tiananmen-vigil]] | [[🏛️ Hong Kong History|history]]
 
 Some of the fullest records of Hong Kong's decade of dissent are not documents but **films** — shot on the front lines of 2019, dramatised from its memories, or imagined a decade ahead. Many of them can no longer be shown in the city they portray. A **2021 amendment to the Film Censorship Ordinance** empowered censors to **ban any film "contrary to the interests of national security,"** and to revoke the approval of films already passed — the moving-image counterpart to the [[criminalisation of books|book-censorship]]. The result is a body of work preserved and screened everywhere except home. This page gathers it, with each film's trailer and, where possible, where it can still be seen.
 

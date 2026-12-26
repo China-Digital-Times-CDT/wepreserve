@@ -2,11 +2,11 @@
 id: f897b6a610c4479c8f62690
 title: "🖼️ Culture Under Control|文化審查"
 desc: "How Hong Kong's flagship cultural institutions — above all the M+ museum and the West Kowloon Cultural District — have quietly policed their own programmes under the National Security Law: works pulled, films renamed, screenings cancelled for \"technical reasons\" that turn out to be the censor."
-updated: 1798056112300
+updated: 1798290798181
 created: 1794573605019
 ---
 
-Related: [[🎬 Films & Documentaries|films]] | [[📕 Book Censorship under the NSL|book-censorship]] | [[📰 Press Freedom under Siege|press-freedom]] | [[🕯️ Tiananmen Vigil|tiananmen-vigil]]
+Related: [[🎬 Films & Documentaries|films]] | [[📕 Book Censorship under the NSL|book-censorship]] | [[📰 Press Freedom under Siege|press-freedom]] | [[🕯️ Tiananmen Vigil|tiananmen-vigil]] | [[🏛️ Hong Kong History|history]]
 
 Hong Kong built **M+** and the **West Kowloon Cultural District** to crown itself as Asia's world city of art — a US$3-billion museum of visual culture meant to stand beside Tate Modern and the Pompidou. It opened in **November 2021**, eighteen months into the National Security Law. Since then the censorship that closed the city's newsrooms and emptied its library shelves has reached its galleries and cinemas too — rarely by public ban, more often by a quiet edit: a work withdrawn before anyone can ask to see it, a title changed to satisfy a censor, a screening cancelled for "**technical reasons**." This page gathers those cases as they surface, and keeps the institutions' own notices before they can be edited away.
 
