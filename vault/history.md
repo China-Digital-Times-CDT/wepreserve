@@ -2,7 +2,7 @@
 id: h7qk3vwz9m2xhk1997story05
 title: "🏛️ Hong Kong History|香港歷史"
 desc: "Who tells Hong Kong's story: a rebuilt museum, rewritten textbooks, a booming trade in nostalgia, and the people and archives that keep the record."
-updated: 1798290939183
+updated: 1798291685411
 created: 1798290798181
 ---
 
@@ -14,7 +14,7 @@ Hong Kong's past is popular again. It fills cinemas, film sets and tourist route
 
 ## Explore by period | 按年代探索
 
-This is a way into what we hold, not a full history of the city.
+This is a way into what we hold, not a full history of the city. We add sections one at a time, starting with open records.
 
 | Period | What happened | Explore |
 |---|---|---|
@@ -22,6 +22,7 @@ This is a way into what we hold, not a full history of the city.
 | **1967** | Leftist riots against colonial rule | [Blue Island, a film linking 1967, 1989 and 2019](/notes/mcinhplp2561j8cd3ggwbyy5/) |
 | **1989–2020** | Hong Kong marches for the students in Beijing, then holds a candlelight vigil in Victoria Park for thirty years | [Tiananmen Vigil](/notes/82f12j06kndkno9ujbxvau2g/) · [8964 Museum](/notes/9p6m8bb6dis5fr37njzdlji/) · [Statues & Monuments](/notes/aqgv6hy8557vuejq41qf8o49q/) |
 | **1997** | Britain hands Hong Kong to China under "one country, two systems" | [The museum, before and after](#the-museum-before-and-after) |
+| **2014** | The Umbrella Movement: 79 days on the streets for an open election | [The Umbrella Movement](/notes/um79d2014hkhistsub01x7q4/) · [Raise the Umbrellas, a documentary](/notes/mcinhplp2561j8cd3ggwbyy5/) |
 | **2019** | Mass protests against an extradition bill | [Glory to Hong Kong](/notes/mox9iceolv8vwqnait2j2ga/) · [Films & Documentaries](/notes/mcinhplp2561j8cd3ggwbyy5/) · [RFA Cantonese recordings, June–October 2019](https://github.com/China-Digital-Times-CDT/wepreserve/issues/62) |
 | **2020 onward** | The National Security Law | [The Hong Kong 47](/notes/gvw1ox7itfk6rrbvvp082bey/) · [Press Freedom](/notes/ebwvkii7n5nl76w21b65gm5/) · [Faces of the Crackdown](/notes/zlweal1kjlpoam4j62c2tmd1/) · [Pursued Abroad](/notes/1okuqbht1w0wek2u6wu3a4k/) |
 | **2025** | The Wang Fuk Court fire | [Hong Kong Fire 2025](/notes/9e5b0uhf2vl7gk4rj1tzp3x/) |
