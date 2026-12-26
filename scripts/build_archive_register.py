@@ -49,6 +49,12 @@ SITE = "https://savehkonline.org/notes/"
 ISSUE = "60"
 MIN_TEXT = 300  # shorter than this and the page was a shell, a teaser or a login wall
 
+# A browser check saved instead of the page, and sites that show only an opening
+# paragraph or two without a subscription: neither is a copy of the article.
+CHECK_PAGE = re.compile(r"^(verify your browser|just a moment|attention required|access denied|are you a robot)", re.I)
+PREVIEW = ("bloomberg.com",)
+MIN_PREVIEW = 2500
+
 # Not article copies: licences, tools, catalogues and files under open licences.
 SKIP = ("creativecommons.org", "commons.wikimedia.org", "imdb.com", "webrecorder",
         "drive.google.com", "thingiverse.com", "t.me")
@@ -88,6 +94,10 @@ def entry(r):
 
 
 def complete(e):
+    if CHECK_PAGE.match(e.get("title") or ""):
+        return False
+    if on(e["url"], PREVIEW) and e["text_chars"] < MIN_PREVIEW:
+        return False
     return bool(e.get("file") or e.get("screenshot_sha256")) or e["text_chars"] >= MIN_TEXT
 
 

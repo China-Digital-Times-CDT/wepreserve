@@ -2,7 +2,7 @@
 id: h7qk3vwz9m2xhk1997story05
 title: "🏛️ Hong Kong History|香港歷史"
 desc: "Who tells Hong Kong's story: a rebuilt museum, rewritten textbooks, a booming trade in nostalgia, and the people and archives that keep the record."
-updated: 1798290816922
+updated: 1798290939183
 created: 1798290798181
 ---
 
@@ -81,15 +81,15 @@ Do you have photos of the old *Hong Kong Story* exhibition, school textbooks fro
 
 ## Sources
 
-- [Bloomberg: Hong Kong Is Selling the City It Used to Be (25 Nov 2026)](https://www.bloomberg.com/news/features/2026-11-25/why-hong-kong-nostalgia-is-driving-movies-tourism-and-culture) · [full text in Vietnamese, Bloomberg Businessweek Việt Nam (27 Nov 2026)](https://bbw.vn/hong-kong-dang-rao-ban-ca-mot-thoi-da-qua-61798.html)
-- [HKFP: Museum of History opens revamped 'Hong Kong Story' exhibition (2 Apr 2026)](https://hongkongfp.com/2026/04/02/hkfp-lens-museum-of-history-opens-revamped-hong-kong-story-exhibition-with-new-focus-on-china-roots/)
+- [Bloomberg: Hong Kong Is Selling the City It Used to Be (25 Nov 2026)](https://www.bloomberg.com/news/features/2026-11-25/why-hong-kong-nostalgia-is-driving-movies-tourism-and-culture) · [full text in Vietnamese, Bloomberg Businessweek Việt Nam (27 Nov 2026)](https://bbw.vn/hong-kong-dang-rao-ban-ca-mot-thoi-da-qua-61798.html) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
+- [HKFP: Museum of History opens revamped 'Hong Kong Story' exhibition (2 Apr 2026)](https://hongkongfp.com/2026/04/02/hkfp-lens-museum-of-history-opens-revamped-hong-kong-story-exhibition-with-new-focus-on-china-roots/) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
 - [Hong Kong government: "Hong Kong Story" permanent exhibition (31 Mar 2026)](https://www.info.gov.hk/gia/general/202603/31/P2026033100465.htm)
-- [New York Times: A History Museum Shows How China Wants to Remake Hong Kong (23 Aug 2024), reposted by the MCLC Resource Center](https://u.osu.edu/mclc/?p=49615)
+- [New York Times: A History Museum Shows How China Wants to Remake Hong Kong (23 Aug 2024), reposted by the MCLC Resource Center](https://u.osu.edu/mclc/?p=49615) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
 - [Hong Kong government: reply to the New York Times (23 Aug 2024)](https://www.news.gov.hk/eng/2024/08/20240823/20240823_223251_297.html)
 - [Hong Kong government: National Security Exhibition Gallery opens (6 Aug 2024)](https://www.info.gov.hk/gia/general/202408/06/P2024080600691.htm)
-- [NPR: Was Hong Kong a colony? Not according to new textbooks (15 June 2022)](https://www.npr.org/2022/06/15/1105162914/was-hong-kong-a-colony-not-according-to-new-textbooks-a-newspaper-says)
+- [NPR: Was Hong Kong a colony? Not according to new textbooks (15 June 2022)](https://www.npr.org/2022/06/15/1105162914/was-hong-kong-a-colony-not-according-to-new-textbooks-a-newspaper-says) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
 - [Education Bureau: statement on Hong Kong's historical status (2 Aug 2022)](https://www.edb.gov.hk/en/about-edb/press/cleartheair/20220802.html)
 - [Legislative Council: official record, 7–9 Oct 2026, question 7 and its written reply (PDF)](https://www.legco.gov.hk/yr2026/english/counmtg/hansard/cm20261007-translate-e.pdf)
-- [New York Times: Where Bruce Lee Practiced on the Roof, a Shrine to Old Hong Kong Rises (25 Apr 2025), reposted by the MCLC Resource Center](https://u.osu.edu/mclc/2025/04/25/a-shrine-to-old-hk)
+- [New York Times: Where Bruce Lee Practiced on the Roof, a Shrine to Old Hong Kong Rises (25 Apr 2025), reposted by the MCLC Resource Center](https://u.osu.edu/mclc/2025/04/25/a-shrine-to-old-hk) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
 - [Law Reform Commission: Archives Law consultation paper (6 Dec 2018)](https://www.hkreform.gov.hk/en/publications/archiveslaw.htm)
 - [Hong Kong government: reply on public records management (29 Nov 2023)](https://www.info.gov.hk/gia/general/202311/29/P2023112900500.htm)
