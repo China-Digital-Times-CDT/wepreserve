@@ -1,0 +1,68 @@
+
+Related: [[Home|root]] | [[Glory to Hong Kong|glory-to-hong-kong]] | [[Book Censorship under the NSL|book-censorship]] | [[Press Freedom under Siege|press-freedom]] | [[🏛️ Hong Kong History|history]]
+
+**Cantonese** (粵語 / 廣東話) is the everyday tongue of the overwhelming majority of Hongkongers — the language of its streets and wet markets, its cinema and Canto-pop, its courtrooms, its classrooms and its protests. By the **2021 census, over 88%** of residents speak Cantonese as their usual language and **close to 94%** can speak it ([HKFP](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)). And yet, again and again, the institutions that govern the city have treated it as negotiable — a "dialect," a thing to be set aside as Mandarin rises. This collection tracks that slow squeeze, and the people who refuse to let the mother tongue go quiet.
+
+![Neon shop and nightclub signs in Chinese crowd the air over Nathan Road, Kowloon — the written face of the city’s spoken tongue.](/assets/cantonese/nathan-road-neon-commons-danielcase.jpg)
+
+_Nathan Road, Kowloon. Photo: Daniel Case, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons._
+
+## A language, not a "dialect"
+
+Whether Cantonese is a "language" or a mere "dialect" of Chinese is, for Hongkongers, a question of identity as much as linguistics — and the answer carries political weight. If Cantonese is "just" a dialect, its exclusion from education and officialdom might be waved through; if it is a language in its own right, favouring Putonghua at its expense "smacks of politics."
+
+By the linguists' test — mutual comprehensibility — Cantonese is **not** a dialect of Mandarin: the two are about as different as two Romance languages, and Cantonese is spoken by roughly as many people as Italian. As the oft-quoted line attributed to linguist Max Weinreich has it, "a language is a dialect with an army and a navy." Cantonese also carries a longer literary lineage than Putonghua — the SCMP columnist **Alex Lo** notes it may trace to Tang-dynasty speech, citing the scholar Nan Huai-chin that "Hakka and Cantonese were the Tang dynasty's national languages… Putonghua is a [recent] national language" ([China Digital Times](https://chinadigitaltimes.net/2014/02/cantonese-dialect-language/)).
+
+## When institutions treat the mother tongue as optional
+
+### 2014 — "a Chinese dialect that is not an official language"
+
+In **January 2014**, the **Education Bureau** posted an article on its *Language Learning Support* page that, while promoting bilingualism and trilingualism as the city "develops alongside the rapidly growing China," stated: "Although the Basic Law stipulates that Chinese and English are the two official languages in Hong Kong, nearly 97 per cent of the local population learn Cantonese (**a Chinese dialect that is not an official language**) as their commonly used daily language."
+
+The line drew a storm of criticism. The Basic Law names "Chinese" and English as official languages but defines no spoken standard; as **Eric Cheung Tat-ming**, principal law lecturer at the University of Hong Kong, pointed out, "there have never been attempts to define what official languages mean in the oral context," and in Hong Kong's courts and official settings "the choice of the spoken language has been one based on commonality, so Cantonese is preferred." Within days the Education Bureau **deleted the article** ([China Digital Times](https://chinadigitaltimes.net/2014/02/cantonese-dialect-language/) · [SCMP](https://www.scmp.com/news/hong-kong/article/1419237/education-bureau-rapped-over-cantonese-not-official-language-gaffe)).
+
+### 2026 — a school brands Cantonese "strictly forbidden"
+
+On **22 September 2026**, the prestigious girls' school **Good Hope School** (德望學校) issued a full withdrawal of a graduation-video production guideline that had declared **Cantonese "STRICTLY FORBIDDEN"** for speech, dialogue and voiceovers — students "must use English or Mandarin." Screenshots of the guideline had gone viral on Threads over the weekend.
+
+Reversing course, the school said it bore "**full responsibility**," that language "carries our memories, emotions, affections and is the living soul of our heritage," and that it had "never been our ethos to constrain the mother tongue of any child entrusted to our care." Principal **Gary Harfitt** apologised, calling the slide an unrevised draft that did not reflect school policy — though the statement did not explain why the guideline had been issued. The **Education Bureau** said it had urged the school to review its event arrangements but **declined to comment on the school's language policy** ([HKFP](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)).
+
+### 2026 — typing Chinese by Mandarin sounds
+
+A draft primary-school technology curriculum, published on **30 October 2026**, says Primary 2 pupils should learn to type Chinese with **Hanyu Pinyin**, which spells words by their Mandarin sounds ([draft framework, Chinese PDF](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/primary-iit/IIT_Curriculum_Framework.pdf)). It does not mention **Cangjie** or **Quick** (倉頡、速成), the methods Hong Kong has long used, which work from the shape of the character and need no Mandarin.
+
+The Education Bureau said pupils already learn Pinyin in Putonghua lessons, that the topic takes about three lessons, and that pupils can learn other methods later. It said Cantonese romanisation is **not consistent enough** to teach easily, and that its language policy is unchanged ([am730](https://www.am730.com.hk/article/1062874) · [i-CABLE](https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/521899/%E6%A3%84%E5%80%89%E9%A0%A1-%E7%94%A8%E6%BC%A2%E8%AA%9E%E6%8B%BC%E9%9F%B3%E8%BC%B8%E5%85%A5%E6%B3%95-%E6%95%99%E8%82%B2%E5%B1%80-%E5%AD%B8%E7%94%9F%E6%9C%89%E5%88%9D)). The draft is still open to change.
+
+*Preserved copy of the draft:* SHA-256 `e375145065b8895475bab81a7cf4691ef86dc061d486c77f64f476a329ce2904`.
+
+## A fight over the classroom — in tongue and in content
+
+The squeeze on Cantonese is one front in a longer contest over what Hong Kong's children learn, and in whose language. The other front is content. In **2012**, the student group **Scholarism**, led by a 15-year-old [[Joshua Wong|faces-of-the-crackdown.joshua-wong]], drove the movement that forced the government to **shelve** a compulsory "**Moral and National Education**" curriculum critics condemned as "brainwashing"; the protests drew **more than 100,000** people and launched a generation of student activism ([CNN](https://www.cnn.com/2012/07/30/world/asia/hong-kong-national-education-controversy)). Scholarism did not campaign on Cantonese as such — but defending the mother tongue and resisting a Beijing-centred syllabus spring from the same anxiety, the mainlandisation of Hong Kong's schools, which is why the Education Bureau's 2014 "not an official language" remark landed so hard in that already-charged period.
+
+## Keeping Cantonese alive
+
+The pressure on Cantonese is rarely a ban; more often it is a quiet reweighting — Mandarin framed as the language of the future, Cantonese as sentiment. But the mother tongue has proved stubborn. It remains the voice of Hong Kong's culture and of its civic life: the protest anthem [[Glory to Hong Kong|glory-to-hong-kong]] was written and sung in Cantonese, and Cantonese-language journalism and film (see [[Hong Kong protest films|films]]) keep the idiom in the public record. Among the diaspora, Cantonese classes, reading groups and recordings have become a form of preservation in themselves.
+
+### 2026 — teaching computers Hong Kong Cantonese
+
+When software can't understand a language, that language drops out of subtitles, search and voice tools. In **November 2026** the **Koelony** project released a free [speech-to-text model](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK) tuned for Hong Kong Cantonese, including speech mixed with English. It writes Cantonese as it is spoken (係, 喺, 嘅, 咗) instead of turning it into standard written Chinese. In December, Leo, who runs the Cantonese YouTube channel Leo#講兩句, built it into [Subpapaya](https://github.com/AFewWordsFromLeo/Subpapaya), a free Mac subtitling app that works without uploading recordings.
+
+The model is built on **Qwen**, from the Chinese company Alibaba, so we checked how it handles politically sensitive speech. In a small test in December 2026, on about five minutes of Radio Free Asia Cantonese reports, it did not censor what it heard: 六四, 反送中 and 「光復香港、時代革命」 all came out intact. But it **got names and dates wrong**. It turned 何俊仁, then chair of the group behind the June 4 vigil, into 何俊賢, and wrote "721", the night of the Yuen Long attack, as a meaningless phrase. Both came out right once we gave it a list of names and terms to expect. Any transcript it makes needs checking against the recording.
+
+> This page is an early, growing hub. Still to be documented: the **Putonghua-medium-of-instruction** debate in schools, Cantonese in broadcasting and government, and the diaspora's preservation efforts. See the tracking issue [#33](https://github.com/China-Digital-Times-CDT/wepreserve/issues/33).
+
+## Help preserve Cantonese
+
+Cantonese lives in use. If you have material worth keeping — oral histories, classroom or teaching materials, recordings, screenshots of language policies, or your own account of where Cantonese has been pushed out or defended — you can contribute through our [submission channels](https://github.com/China-Digital-Times-CDT/wepreserve/issues). Small, specific records are welcome.
+
+## Sources
+
+- [Education Bureau: Primary Information and Innovative Technology curriculum framework, draft (30 Oct 2026, Chinese)](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/primary-iit/IIT_Curriculum_Framework.pdf)
+- [am730: Education Bureau explains Pinyin typing for Primary 2 (Nov 2026, Chinese)](https://www.am730.com.hk/article/1062874)
+- [i-CABLE: Pinyin instead of Cangjie? (Nov 2026, Chinese)](https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/521899/%E6%A3%84%E5%80%89%E9%A0%A1-%E7%94%A8%E6%BC%A2%E8%AA%9E%E6%8B%BC%E9%9F%B3%E8%BC%B8%E5%85%A5%E6%B3%95-%E6%95%99%E8%82%B2%E5%B1%80-%E5%AD%B8%E7%94%9F%E6%9C%89%E5%88%9D)
+- [Koelony: Qwen3-ASR-1.7B-Cantonese-HK, model page (first released 7 Nov 2026)](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK)
+- [Subpapaya: source code and documentation (first released 15 Dec 2026)](https://github.com/AFewWordsFromLeo/Subpapaya)
+- [HKFP: Prestigious Hong Kong school withdraws unapproved Cantonese ban following controversy (22 Sept 2026)](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)
+- [China Digital Times: Is Cantonese a Dialect or a Language? (18 Feb 2014)](https://chinadigitaltimes.net/2014/02/cantonese-dialect-language/)
+- [SCMP: Education Bureau rapped over Cantonese 'not an official language' gaffe (2014)](https://www.scmp.com/news/hong-kong/article/1419237/education-bureau-rapped-over-cantonese-not-official-language-gaffe)
+- [CNN: 'National education' raises furor in Hong Kong (30 July 2012)](https://www.cnn.com/2012/07/30/world/asia/hong-kong-national-education-controversy)
