@@ -2,7 +2,7 @@
 
 # 🔑 Copies we hold
 
-**555 web pages and documents** from 178 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
+**576 web pages and documents** from 184 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
 
 **To request a copy, or to give permission as the owner,** see [issue #60](https://github.com/China-Digital-Times-CDT/wepreserve/issues/60).
 
@@ -10,7 +10,7 @@
 
 | Saved in | Pages |
 |---|---|
-| [2026-12](2026-12.md) | 152 |
+| [2026-12](2026-12.md) | 173 |
 | [2026-11](2026-11.md) | 403 |
 
 ## By source
@@ -22,11 +22,12 @@
 | thewitnesshk.com | 28 |
 | rfa.org | 21 |
 | info.gov.hk | 19 |
-| hk01.com | 16 |
+| hk01.com | 17 |
 | aljazeera.com | 14 |
+| zh.wikisource.org | 10 |
+| yearbook.gov.hk | 9 |
 | thestandard.com.hk | 9 |
 | cnn.com | 9 |
-| yearbook.gov.hk | 6 |
 | apnews.com | 6 |
 | gia.info.gov.hk | 6 |
 | dimsumdaily.hk | 6 |
@@ -41,9 +42,8 @@
 | u.osu.edu | 4 |
 | npr.org | 4 |
 | parl.ca | 4 |
-| news.mingpao.com | 4 |
 
-and 153 more sources.
+and 159 more sources.
 
 ## Reading the list
 
