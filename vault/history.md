@@ -2,7 +2,7 @@
 id: h7qk3vwz9m2xhk1997story05
 title: "🏛️ Hong Kong History|香港歷史"
 desc: "Who tells Hong Kong's story: a rebuilt museum, rewritten textbooks, a booming trade in nostalgia, and the people and archives that keep the record."
-updated: 1798291685411
+updated: 1798292771913
 created: 1798290798181
 ---
 
@@ -14,10 +14,11 @@ Hong Kong's past is popular again. It fills cinemas, film sets and tourist route
 
 ## Explore by period | 按年代探索
 
-This is a way into what we hold, not a full history of the city. We add sections one at a time, starting with open records.
+This is a way into what we hold, not a full history of the city. We are now studying it chapter by chapter from the earliest days, using open records. The [list of chapters](https://github.com/China-Digital-Times-CDT/wepreserve/issues/63) is public.
 
 | Period | What happened | Explore |
 |---|---|---|
+| **About 4000 BC – AD 220** | The first people: fishers, stone workers, bronze casters, and a Han tomb | [The First People](/notes/fp6000bchkhistsub02k9w3/) |
 | **1842–1898** | Three treaties bring Hong Kong Island, Kowloon and the New Territories under British rule. China calls them "unequal treaties" | [How this is taught now](#the-textbooks-never-a-colony) |
 | **1967** | Leftist riots against colonial rule | [Blue Island, a film linking 1967, 1989 and 2019](/notes/mcinhplp2561j8cd3ggwbyy5/) |
 | **1989–2020** | Hong Kong marches for the students in Beijing, then holds a candlelight vigil in Victoria Park for thirty years | [Tiananmen Vigil](/notes/82f12j06kndkno9ujbxvau2g/) · [8964 Museum](/notes/9p6m8bb6dis5fr37njzdlji/) · [Statues & Monuments](/notes/aqgv6hy8557vuejq41qf8o49q/) |
