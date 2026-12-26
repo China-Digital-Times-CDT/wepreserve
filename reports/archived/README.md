@@ -2,7 +2,7 @@
 
 # 🔑 Copies we hold
 
-**530 web pages and documents** from 170 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
+**544 web pages and documents** from 174 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
 
 **To request a copy, or to give permission as the owner,** see [issue #60](https://github.com/China-Digital-Times-CDT/wepreserve/issues/60).
 
@@ -10,7 +10,7 @@
 
 | Saved in | Pages |
 |---|---|
-| [2026-12](2026-12.md) | 127 |
+| [2026-12](2026-12.md) | 141 |
 | [2026-11](2026-11.md) | 403 |
 
 ## By source
@@ -20,10 +20,10 @@
 | hongkongfp.com | 117 |
 | scmp.com | 34 |
 | thewitnesshk.com | 28 |
+| rfa.org | 21 |
 | info.gov.hk | 18 |
 | hk01.com | 16 |
 | aljazeera.com | 14 |
-| rfa.org | 13 |
 | thestandard.com.hk | 9 |
 | cnn.com | 9 |
 | apnews.com | 6 |
@@ -36,14 +36,14 @@
 | cna.com.tw | 5 |
 | nbcnews.com | 5 |
 | theguardian.com | 5 |
+| news.gov.hk | 4 |
 | u.osu.edu | 4 |
 | npr.org | 4 |
 | parl.ca | 4 |
 | news.mingpao.com | 4 |
 | asia.nikkei.com | 4 |
-| hrw.org | 4 |
 
-and 145 more sources.
+and 149 more sources.
 
 ## Reading the list
 

@@ -2,7 +2,7 @@
 id: um79d2014hkhistsub01x7q4
 title: "☂️ The Umbrella Movement, 2014|雨傘運動"
 desc: "Seventy-nine days in 2014 when Hongkongers occupied their own streets for the right to choose their leader: what happened, what the courts decided, and where the record went."
-updated: 1798291685411
+updated: 1798291914149
 created: 1798291685411
 ---
 
@@ -102,7 +102,7 @@ Do you have photos, leaflets, notes or recordings from the 79 days, or know wher
 **Research and reporting**
 
 - [Kin-Long Tong: Archiving social movement memories amidst autocratization, International Journal of Heritage Studies (2022, open access)](https://doi.org/10.1080/13527258.2022.2070774)
-- [HKFP via Global Voices: Where are the leaders of Hong Kong's 2014 Umbrella Movement now? (2024)](https://globalvoices.org/2024/10/13/where-are-the-leaders-of-hong-kongs-2014-umbrella-movement-now/)
-- [AFP via The Nation: Pictures from a movement (2018)](https://www.nationthailand.com/life/30355424)
-- [RFA Cantonese: 佔中九子定罪上訴被駁回 (30 Apr 2021)](https://www.rfa.org/cantonese/news/htm/hk-appeal-04302021084936.html)
-- [V&A: Umbrella Movement (2014)](https://www.vam.ac.uk/blog/disobedient-objects/umbrella-movement)
+- [HKFP via Global Voices: Where are the leaders of Hong Kong's 2014 Umbrella Movement now? (2024)](https://globalvoices.org/2024/10/13/where-are-the-leaders-of-hong-kongs-2014-umbrella-movement-now/) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
+- [AFP via The Nation: Pictures from a movement (2018)](https://www.nationthailand.com/life/30355424) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
+- [RFA Cantonese: 佔中九子定罪上訴被駁回 (30 Apr 2021)](https://www.rfa.org/cantonese/news/htm/hk-appeal-04302021084936.html) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
+- [V&A: Umbrella Movement (2014)](https://www.vam.ac.uk/blog/disobedient-objects/umbrella-movement) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>
