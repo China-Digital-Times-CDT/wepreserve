@@ -15,6 +15,8 @@ the source links and live issues.)
 | Saturday 10:00 | Both | Next history chapter (#63), and two claims of the newest chapter re-checked | cloud, `trig_01XtsbBcyEWruoQn3fHnFsk5` |
 | 1st of the month | Preserve | Screenshots of at-risk sites (#44) | our server |
 
+**Task instructions** are in [`tasks/`](tasks/): `scout.md` (Monday), `examine.md` (Wednesday), `history.md` (Saturday). The scheduled tasks read them from `main`, so edit them there. The run log shows only the last message of a run, about 1,900 characters, so each task ends with a compact list of findings.
+
 **This week's pages:** `python3 scripts/examine_batch.py`. Each page has a fixed
 group, so every page is read once every four weeks. Add `--links` to test the
 pages' outside links. That must run on our server, because cloud sessions cannot
