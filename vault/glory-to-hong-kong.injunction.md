@@ -2,11 +2,16 @@
 id: 7p8ndickrosdd7s98makc68
 title: The Court Ban — Judgments & Arguments
 desc: The s.21L injunction case over "Glory to Hong Kong" — the High Court refusal (2023) and the Court of Appeal reversal (2024), with the arguments on both sides and the judgments preserved.
-updated: 1793378486000
+updated: 1798374531415
 created: 1793378486000
 ---
 
 Parent: [[Glory to Hong Kong|glory-to-hong-kong]]
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/glory/new-town-plaza-2019-09-11.jpg" alt="Thousands of people fill the floor and every balcony of a shopping mall, many with an arm raised" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">Crowds sing "Glory to Hong Kong" in New Town Plaza, Sha Tin, 11 September 2019. Photo: <a href="https://commons.wikimedia.org/wiki/File:Glory_to_Hong_Kong_in_New_Town_Plaza_20190911.jpg">Studio Incendo</a>, CC BY 2.0</figcaption>
+</figure>
 
 The ban on "Glory to Hong Kong" was not a statute but a **civil injunction** — and it was won only on appeal, after the High Court had refused it. Because the two judgments turn on the same question (can a court use a sweeping civil order to enforce the criminal law protecting national security, and at what cost to free expression?) and reach opposite answers, they are among the most important free-expression documents of the post-2020 period. This page sets out the arguments on both sides and preserves the judgments themselves.
 
@@ -23,6 +28,11 @@ while **exempting lawful academic and news/journalistic activity**. On 8 July 20
 The government's real aim was disclosed in its own case: criminal prosecution alone had not stopped the Song spreading, and it wanted a court order it could hand to **internet platform operators**. **Google had refused** the HKSAR's requests (since November 2022) to remove videos — including ones mislabelled "Hong Kong National Anthem" — **without "a valid court order demonstrating the relevant contents' violation of Hong Kong law."** The injunction was designed to be that order.
 
 ## Round 1 — the High Court refuses (28 July 2023)
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/glory/high-court-2017.jpg" alt="The entrance of a tall white-tiled building marked The High Court, with a fountain in front" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The High Court, Admiralty, 2017. It is made up of the Court of First Instance and the Court of Appeal, which gave the two opposite rulings. Photo: <a href="https://commons.wikimedia.org/wiki/File:High_Court_HK2017.jpg">CCP2017</a>, CC BY-SA 4.0, cropped</figcaption>
+</figure>
 
 **[2023] HKCFI 1950** (HCA 855/2023), **Anthony Chan J** — application **dismissed**. The defendants did not appear; **Abraham Chan SC and Martin Ho served as amici curiae**. The core reasoning:
 

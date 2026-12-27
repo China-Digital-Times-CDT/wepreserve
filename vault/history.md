@@ -2,7 +2,7 @@
 id: h7qk3vwz9m2xhk1997story05
 title: "🏛️ Hong Kong History|香港歷史"
 desc: "Who tells Hong Kong's story: a rebuilt museum, rewritten textbooks, a booming trade in nostalgia, and the people and archives that keep the record."
-updated: 1798374192961
+updated: 1798374531468
 created: 1798290798181
 ---
 
@@ -65,7 +65,7 @@ The Hong Kong Museum of History closed its permanent exhibition, *The Hong Kong 
 | **1989** | Photos of Hongkongers marching in support of the students in Beijing | "Political turmoil in the spring and summer of 1989", with no mention of 4 June |
 | **Colonial governors** | Portraits on display | Not shown |
 
-<figure style="margin:0 0 1.2rem 0;">
+<figure style="margin:1.2rem 0 1.2rem 0;">
   <img src="/assets/history/museum-opium-wars-gallery-2020.jpg" alt="A dim gallery with an iron cannon, stone columns and display cases" loading="lazy" style="width:100%;border-radius:6px;">
   <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The old gallery on the Opium Wars and the cession of Hong Kong, September 2020. Photo: <a href="https://commons.wikimedia.org/wiki/File:HK_Museum_of_History_The_Opium_Wars_%26_the_Cession_of_Hong_Kong_2020.jpg">Wpcpey</a>, CC BY 4.0</figcaption>
 </figure>
