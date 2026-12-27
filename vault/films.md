@@ -86,7 +86,7 @@ The film's eight chapters follow two families from the estate. **Ms Ho** refused
 
 It streams free on PTS+ until **17 March 2027**, but only inside Taiwan. No Hong Kong broadcaster has shown it, so the people it records cannot watch it at home.
 
-We keep a copy of the [PTS programme page](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693) <a class="shko-preserved" style="background:#475569;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/blob/main/reports/preserved-records.md#dark-flame-programme-page" title="We keep a dated copy. Click for its fingerprint, which shows whether a file has changed.">📄 [preserved]</a>, so the listing survives after the stream ends. The film itself is not archived here.
+We keep a copy of the [PTS programme page](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693) <a class="shko-preserved" style="background:#1d6fb8;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/blob/main/reports/preserved-records.md#dark-flame-programme-page" title="We keep a dated copy. Click for its fingerprint, which shows whether a file has changed.">📄 [preserved]</a>, so the listing survives after the stream ends. The film itself is not archived here.
 
 ## Portraits
 

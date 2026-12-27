@@ -12,7 +12,7 @@ machine-readable contract; see reports/README.md "Page status stickers").
 
 The [archived] mark (class shko-archived; see "Copyrighted sources" in the
 README) is a solid green highlight, so it stands apart from ordinary links.
-The [preserved] mark (class shko-preserved) is the same shape in slate.
+The [preserved] mark (class shko-preserved) is the same shape in blue.
 
 Idempotent: re-run after adding or changing a pill or mark.
 """
@@ -33,8 +33,8 @@ NOTE = "font-size:.82rem;color:#5b616b;margin-left:.55em;font-style:italic;"
 
 ARCHIVED = ("background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;"
             "white-space:nowrap;font-style:normal;")
-# Same shape as [archived], slate instead of green: an open document with a fingerprint.
-PRESERVED = ARCHIVED.replace("#2b861a", "#475569")
+# Same shape as [archived], blue instead of green: an open document with a fingerprint.
+PRESERVED = ARCHIVED.replace("#2b861a", "#1d6fb8")
 
 PILL = re.compile(r'<span class="shko-status shko-status--(live|atrisk|gone|blocked)"(?: style="[^"]*")?>')
 NOTE_RE = re.compile(r'<span class="shko-status__note"(?: style="[^"]*")?>')
