@@ -2,7 +2,7 @@
 
 # 🔑 Copies we hold
 
-**577 web pages and documents** from 184 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
+**592 web pages and documents** from 188 sources, saved in case the originals disappear. The copyright belongs to the people who published them, so the copies are **not public**: each entry links to the original. We will share a copy here once its owner agrees.
 
 **To request a copy, or to give permission as the owner,** see [issue #60](https://github.com/China-Digital-Times-CDT/wepreserve/issues/60).
 
@@ -10,21 +10,21 @@
 
 | Saved in | Pages |
 |---|---|
-| [2026-12](2026-12.md) | 174 |
+| [2026-12](2026-12.md) | 189 |
 | [2026-11](2026-11.md) | 403 |
 
 ## By source
 
 | Source | Pages |
 |---|---|
-| hongkongfp.com | 119 |
+| hongkongfp.com | 120 |
 | scmp.com | 34 |
 | thewitnesshk.com | 28 |
 | rfa.org | 21 |
-| info.gov.hk | 19 |
+| info.gov.hk | 20 |
 | hk01.com | 17 |
+| zh.wikisource.org | 15 |
 | aljazeera.com | 14 |
-| zh.wikisource.org | 10 |
 | yearbook.gov.hk | 9 |
 | thestandard.com.hk | 9 |
 | cnn.com | 9 |
@@ -38,12 +38,12 @@
 | cna.com.tw | 5 |
 | nbcnews.com | 5 |
 | theguardian.com | 5 |
+| hkchronicles.org.hk | 4 |
 | news.gov.hk | 4 |
 | u.osu.edu | 4 |
 | npr.org | 4 |
-| parl.ca | 4 |
 
-and 159 more sources.
+and 163 more sources.
 
 ## Reading the list
 
