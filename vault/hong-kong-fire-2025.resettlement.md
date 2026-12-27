@@ -2,7 +2,7 @@
 id: ha47wz1uu1gti2sfu9pui1e
 title: Resettlement & Owners
 desc: The buyback scheme, the 17 holdouts, rehousing, the fight for a homeowners' meeting with administrator Hop On, belongings retrieval, and relief payments.
-updated: 1794142103000
+updated: 1798383240370
 created: 1793404949000
 ---
 
@@ -57,7 +57,15 @@ Separate from the buyback, a government-led **Wang Fuk Court Assistance Fund** (
 
 ## The home they can't return to
 
-The buyout cleared not just flats but a neighbourhood pulled up by the roots. On the eve of the first anniversary, **法庭線 The Witness** asked former residents to send in their own photographs and help rebuild Wang Fuk Court as it was before the fire — an interactive, growing memorial, **[記宏福—回不去的家](https://thewitnesshk.com/wfremembrance/)** ("Remembering Wang Fuk — the home we can't return to"), reconstructing the estate floor by floor from the memories of **99 former residents** and counting (first version, 27 Nov 2026; photos used with residents' permission). As its makers ask: *"when we say we want to remember Wang Fuk, what is it we want to remember?"*
+The buyout cleared not just flats but a neighbourhood pulled up by the roots. On the eve of the first anniversary, **法庭線 The Witness** asked former residents to send in their own photographs and help rebuild Wang Fuk Court as it was before the fire — an interactive, growing memorial, **[記宏福—回不去的家](https://thewitnesshk.com/wfremembrance/)** ("Remembering Wang Fuk — the home we can't return to"), reconstructing the estate floor by floor from residents' own memories. The first version (27 Nov 2026) drew on **99 former residents**; the second (25 Dec 2026) on **121**, and it is still collecting. Photos are used with residents' permission. As its makers ask: *"when we say we want to remember Wang Fuk, what is it we want to remember?"*
+
+### Watch: 《記宏福——回不去的家》 (The Witness, 4 min)
+
+<iframe width="100%" height="420" loading="lazy" style="border:0;border-radius:6px;aspect-ratio:16/9;" src="https://www.youtube-nocookie.com/embed/49X0THTfrLA" title="記宏福——回不去的家 (2026) — memorial film, The Witness" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+On **26 December 2026**, a year and a month after the fire, The Witness released a short film made from the photographs of **118 residents**, set to **Terence Lam** (林家謙)'s song 《記得》 ("Remember"): family dinners, children in the playground, pets, sunsets over Tolo Harbour, and a few of the burnt-out flats. One resident's note, from 1983: *「剛剛搬入宏福苑新的家，買了新單車和乖仔一齊踩去吐露港玩，十分開心！」* ("Just moved into our new home at Wang Fuk Court, bought a new bicycle and rode out to Tolo Harbour with my good boy. So happy!"). It carries no advertising income, and viewers' "Super Thanks" gifts go to **Forget Thee Not** (毋忘愛), which supports the survivors. ([YouTube](https://www.youtube.com/watch?v=49X0THTfrLA))
+
+**中文：** 法庭線以118位宏福街坊的相片，配上林家謙《記得》，製成紀念短片，「獻給所有宏福苑居民」。
 
 ## See also
 - [[hong-kong-fire-2025.people]] — displaced-resident profiles (Pearl Chow, Kit Chan, Isaac Tam and others).

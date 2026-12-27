@@ -2,7 +2,7 @@
 id: mcinhplp2561j8cd3ggwbyy5
 title: "🎬 Films & Documentaries|紀錄片與電影"
 desc: The Hong Kong protest movement on film — a decade of documentaries and features, many banned or unshowable at home, gathered here with their trailers and where they can still be watched.
-updated: 1798335526877
+updated: 1798383240370
 created: 1789732800000
 ---
 
@@ -116,6 +116,7 @@ Each title links to its IMDb page.
 | [Three Little Pigs 三隻小豬](https://www.goldenhorse.org.tw/film/programme/films/detail/4577) | 2026 | 仲錦妮 Chung Kam-nei | Protest aftermath; the jailed "little pigs" (short) | Int'l festival (Golden Horse) |
 | [Inside Hong Kong's Deadly Fire](https://www.youtube.com/watch?v=kVsceHZkgBA) | 2026 | Bloomberg Investigates | The Wang Fuk Court fire and the inquiry | Free online |
 | [Dark Flame 污雲密埔](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693) | 2026 | HK production team (uncredited), with 集誌社 | The Wang Fuk Court fire, one year on | Taiwan only (PTS TV + PTS+) |
+| [記宏福——回不去的家](https://www.youtube.com/watch?v=49X0THTfrLA) | 2026 | 法庭線 The Witness | Wang Fuk Court before the fire, in 118 residents' photographs (4-min short) | Free online; [watch here](/notes/ha47wz1uu1gti2sfu9pui1e/) |
 
 ## Preserve the record
 

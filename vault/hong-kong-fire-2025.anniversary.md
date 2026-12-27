@@ -2,7 +2,7 @@
 id: anv1y0fire2026hktaipo7q
 title: One Year On
 desc: The first anniversary of the Wang Fuk Court fire — commemoration, its policing, and survivors a year later.
-updated: 1798335526855
+updated: 1798383240370
 created: 1795900000000
 ---
 
@@ -43,6 +43,7 @@ Residents and bereaved families tell the story of the fire, the inquiry and the 
 - **Phyllis Lo, who lost her mother (AP):** **Phyllis Lo** (49) spent the year mourning, sitting through the judge-led inquiry’s hearings and following the fight over long-term housing — "I lost part of my youth … I had to put my own work aside." The government’s buyback, which most owners have accepted and which rules out rebuilding on the original site, leaves her unconvinced: "I lost a root. This is my family home. I have lived here for 40 years; it was a place I could fall back on when something happened." ([AP](https://apnews.com/article/hong-kong-fire-survivors-wang-fuk-court-e03b2043f2c8efe9aada0845b6b1db53)).
 - **Christine, a student who lost her mother — "true death is being forgotten":** At the anniversary gathering, **Christine** (a pseudonym), a **Form 5 student** whose mother died in the fire, said the crowd of mourners made her feel that people still cared and that Wang Fuk Court was not forgotten: "Someone said true death is when you are forgotten — so as long as someone still remembers this, it means they have not left. They are still in our hearts." (端傳媒 Initium)
 - **2026-12-17 — A documentary Hong Kong cannot watch at home (PTS · Pulse HK News):** *Dark Flame* (污雲密埔), a year-long Cantonese documentary following two Wang Fuk Court families through the buyback and the pressure to stay silent, premiered on Taiwan's public broadcaster PTS. Its free stream is limited to Taiwan, until 17 Mar 2027. See [[Hong Kong protest films|films]] ([PTS](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693); [Pulse HK News](https://pulsehknews.com/ptswanfuk/)).
+- **2026-12-26 — Residents' photographs become a film (The Witness):** 《記宏福——回不去的家》, four minutes of family pictures lent by **118 residents**, is dedicated to everyone who lived at Wang Fuk Court. Watch it on [[Resettlement & Owners|hong-kong-fire-2025.resettlement]]. In the essay closing its anniversary series, the newsroom recalls a colleague asking what use there was in going on recording grief; its answer was to try to understand it ([The Witness](https://thewitnesshk.com/%E5%AE%8F%E7%A6%8F%E5%A4%A7%E7%81%AB%E4%B8%80%E5%B9%B4%E5%B0%88%E9%A1%8C-%E7%B5%90%E8%AA%9E-%E6%80%8E%E6%A8%A3%E9%9D%A2%E5%B0%8D%E5%93%80%E5%82%B7/) <a class="shko-archived" style="background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/issues/60" title="We hold a full copy. It is not public until the copyright owner agrees.">🔑 [archived]</a>).
 
 ## Where things stand (one year on)
 
