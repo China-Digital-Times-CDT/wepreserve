@@ -2,7 +2,7 @@
 id: f897b6a610c4479c8f62690
 title: "🖼️ Culture Under Control|文化審查"
 desc: "How Hong Kong's flagship cultural institutions — above all the M+ museum and the West Kowloon Cultural District — have quietly policed their own programmes under the National Security Law: works pulled, films renamed, stage shows dropped, screenings cancelled for \"technical reasons\" that turn out to be the censor."
-updated: 1798373272231
+updated: 1798374192960
 created: 1794573605019
 ---
 
@@ -11,6 +11,11 @@ Related: [[🎬 Films & Documentaries|films]] | [[📕 Book Censorship under the
 Hong Kong built **M+** and the **West Kowloon Cultural District** to crown itself as Asia's world city of art — a US$3-billion museum of visual culture meant to stand beside Tate Modern and the Pompidou. It opened in **November 2021**, eighteen months into the National Security Law. Since then the censorship that closed the city's newsrooms and emptied its library shelves has reached its galleries, cinemas and stages too — rarely by public ban, more often by a quiet edit: a work withdrawn before anyone can ask to see it, a title changed to satisfy a censor, a screening cancelled for "**technical reasons**." This page gathers those cases as they surface, and keeps the institutions' own notices before they can be edited away.
 
 ## *Hamilton* loses its Hong Kong run (Dec 2026)
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/culture/hamilton-miranda-2016.jpg" alt="A performer in an eighteenth-century black coat and white lace cuffs gestures on a wooden stage set" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">Lin-Manuel Miranda, who wrote <em>Hamilton</em>, in the title role in New York, 2016. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lin-Manuel_Miranda_in_Hamilton.jpg">Steve Jurvetson</a>, CC BY 2.0</figcaption>
+</figure>
 
 The Broadway musical ***Hamilton*** 《咸美頓》, about the American Revolution, was to play the **WestK Performing Arts Centre** (西九演藝中心) from **8 to 29 November 2027**. On **26 December 2026** its producer, **Jeffrey Seller**, said the run was off, along with Shanghai and Beijing.
 
@@ -37,6 +42,17 @@ The Hong Kong account comes from the producers. The venue did not reply to the *
 ## M+ cancels Hou Hsiao-hsien's *The Time to Live and the Time to Die* (Nov 2026)
 
 **[Watch: active — this story is developing.](#watch)**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:0 0 1.2rem 0;">
+<figure style="margin:0;">
+  <img src="/assets/culture/hou-hsiao-hsien-1989.jpg" alt="Portrait of a man in a dark jacket and pale shirt sitting by a curtained window" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">Director Hou Hsiao-hsien, 1989. Photo: <a href="https://commons.wikimedia.org/wiki/File:1989_Hou_Hsiao-hsien.jpg">Gorup de Besanez</a>, CC BY-SA 4.0, cropped</figcaption>
+</figure>
+<figure style="margin:0;">
+  <img src="/assets/culture/m-plus-cinema-2025.jpg" alt="Glass doors under a glowing sign that reads Cinema in Chinese and English, with people queuing inside" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The M+ cinema, March 2025. Photo: <a href="https://commons.wikimedia.org/wiki/File:HK_Kln_West_Museum_Drive_West_Kowloon_Cultural_District_M%2B_Plus_Art_Museum_Cinema_March_2025_R12S.jpg">BAMAA Nai Kamiao</a>, CC0, cropped</figcaption>
+</figure>
+</div>
 
 On **13 November 2026**, with no advance warning, M+ posted a notice on its website cancelling **both** scheduled screenings of **《童年往事》 *The Time to Live and the Time to Die*** (1985) — the semi-autobiographical masterpiece by Taiwanese director **Hou Hsiao-hsien** (侯孝賢), photographed by **Mark Lee Ping-bing** (李屏賓). The notice, in English only, reads in full:
 
@@ -65,6 +81,11 @@ What made the "technical reasons" hard to credit from the start:
 
 ### West Kowloon cancels the play *We Are Gay* (2025)
 
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/culture/xiqu-centre-2026.jpg" alt="A large curved building with a silver lattice front and a tall arched entrance, a bus passing in front" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The Xiqu Centre, where the play was to run. April 2026. Photo: <a href="https://commons.wikimedia.org/wiki/File:Xiqu_Centre_25-04-2026.jpg">LN9267</a>, CC BY-SA 4.0</figcaption>
+</figure>
+
 On **18 October 2025**, about two hours before tickets went on sale, the West Kowloon Cultural District Authority cancelled **《我們最快樂》 *We Are Gay***, by the award-winning playwright **Candace Chong** (莊梅岩). It was to run at the **Xiqu Centre** from 28 November to 4 December. The Hong Kong Arts Festival had staged it in 2022.
 
 The notice to the production team gave no reason. The authority later told reporters it had received many complaints that the play "promotes confrontation and defames Hong Kong." The **Culture, Sports and Tourism Bureau** said it had been consulted and **supported and consented to** the decision. Lead actor **Anthony Wong** said the script contained no depiction of the government or its policies. ([HKFP](https://hongkongfp.com/2025/10/20/west-kowloon-cultural-district-axes-lgbtq-play-after-complaints-it-defames-hong-kong/) · [HK01](https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60286498/%E8%88%9E%E5%8F%B0%E5%8A%87-%E6%88%91%E5%80%91%E6%9C%80%E5%BF%AB%E6%A8%82-%E8%A2%AB%E6%8A%95%E8%A8%B4%E6%8C%87%E5%AE%A3%E6%8F%9A%E5%B0%8D%E6%8A%97-%E8%A5%BF%E4%B9%9D%E7%AE%A1%E7%90%86%E5%B1%80%E5%8F%96%E6%B6%88%E5%A0%B4%E5%9C%B0%E7%A7%9F%E8%B3%83))
@@ -74,6 +95,11 @@ The notice to the production team gave no reason. The authority later told repor
 To show the Chinese independent film **《北京雜種》 *Beijing Bastards*** (1993) by **Zhang Yuan**, M+ screened it under the neutral title **"A Film by Zhang Yuan,"** a change made to obtain a licence from Hong Kong's film censors shortly before the public screening. The retitling — stripping a work of the name its own maker gave it in order to let an audience see it at all — became a widely-cited example of how the museum navigates the censorship regime. ([SCMP](https://www.scmp.com/lifestyle/arts-culture/article/3249078/hong-kong-museum-has-rename-banned-chinese-film-order-screen-it) · [Artnet](https://news.artnet.com/art-world/m-museum-censored-zhang-yuan-film-title-2421708))
 
 ### M+ opens without Ai Weiwei's Tiananmen photograph (2021)
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/culture/m-plus-lobby-2025.jpg" alt="Visitors at a long wooden counter under rows of hanging lamps in a museum hall" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The entrance hall of M+, May 2025. Photo: <a href="https://commons.wikimedia.org/wiki/File:HK_Kln_West_Austin_Road_West_%E8%A5%BF%E4%B9%9D%E9%BE%8D_West_Kowloon_Cultural_District_M%2B_Art_Museum_May_2025_R12S_02.jpg">BGOOLAEDI Hailwimu</a>, CC0</figcaption>
+</figure>
 
 As M+ prepared to open in 2021, pro-Beijing politicians claimed that **Ai Weiwei**'s photograph **"Study of Perspective: Tiananmen Square"** — the artist raising his middle finger at the square — could breach the National Security Law. The museum, which had earlier said showing such works would be "no problem," announced it had **no plans to display the work**, and **removed its image from the museum's online collection hub**. **Henry Tang**, chairman of the **West Kowloon Cultural District Authority** board, said the opening “does not mean that artistic expression is above the law,” and that all exhibits had to comply with the security law; **Ai Weiwei**, by then based in Cambridge, called it plainly — “the museum is clearly under censorship.” The institution opened in November 2021 under open accusations of self-censorship. ([AP via Smithsonian](https://www.smithsonianmag.com/smart-news/m-plus-museum-debuts-in-hong-kong-amid-censorship-concerns-180979070/) · [Fortune](https://fortune.com/2021/11/12/hong-kong-china-m-plus-museum-contemporary-art-covid-travel-restrictions-nsl-freedom-expression/) · [SCMP: Storm over M+](https://www.scmp.com/news/hong-kong/politics/article/3128350/storm-over-m-museum-beijing-targeting-hong-kong-art-scene) · [DW](https://www.dw.com/en/hong-kongs-new-m-museum-accused-of-censorship/a-59790506))
 

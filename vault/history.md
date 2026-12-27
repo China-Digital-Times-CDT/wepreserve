@@ -2,7 +2,7 @@
 id: h7qk3vwz9m2xhk1997story05
 title: "🏛️ Hong Kong History|香港歷史"
 desc: "Who tells Hong Kong's story: a rebuilt museum, rewritten textbooks, a booming trade in nostalgia, and the people and archives that keep the record."
-updated: 1798336155203
+updated: 1798374192961
 created: 1798290798181
 ---
 
@@ -15,6 +15,25 @@ Hong Kong's past is popular again. It fills cinemas, film sets and tourist route
 ## Explore by period | 按年代探索
 
 This is a way into what we hold, not a full history of the city. We are now studying it chapter by chapter from the earliest days, using open records. The [list of chapters](https://github.com/China-Digital-Times-CDT/wepreserve/issues/63) is public.
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:0 0 1.4rem 0;">
+<figure style="margin:0;">
+  <a href="/notes/fp6000bchkhistsub02k9w3/"><img src="/assets/history/big-wave-bay-rock-carving.jpg" alt="A spiral pattern carved into yellow rock" style="width:100%;height:170px;object-fit:cover;border-radius:6px;"></a>
+  <figcaption style="margin-top:0.3rem;"><a href="/notes/fp6000bchkhistsub02k9w3/"><strong>🪨 The First People</strong></a> 最早的居民<br><span style="font-size:0.75em;color:#666;">Photo: <a href="https://commons.wikimedia.org/wiki/File:Big_Wave_Bay_Rock_Carving_1.jpg">Minghong, CC BY-SA 4.0</a></span></figcaption>
+</figure>
+<figure style="margin:0;">
+  <a href="/notes/sp0963tshkhistsub03r5v2/"><img src="/assets/history/sung-wong-toi-1930s.jpg" alt="A low hill by the sea with a large boulder on top" style="width:100%;height:170px;object-fit:cover;border-radius:6px;"></a>
+  <figcaption style="margin-top:0.3rem;"><a href="/notes/sp0963tshkhistsub03r5v2/"><strong>🧂 Salt, Pearls and a Fleeing Court</strong></a> 鹽、珍珠與南宋末帝<br><span style="font-size:0.75em;color:#666;">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sung_Wong_Toi_in_1930s.jpg">public domain</a></span></figcaption>
+</figure>
+<figure style="margin:0;">
+  <a href="/notes/ec1662xinanhkhistsub04q7/"><img src="/assets/history/kam-tin-tree-house-2022.jpg" alt="Banyan roots growing over the ruins of a stone house" style="width:100%;height:170px;object-fit:cover;border-radius:6px;"></a>
+  <figcaption style="margin-top:0.3rem;"><a href="/notes/ec1662xinanhkhistsub04q7/"><strong>🏯 Walled Villages and an Emptied Coast</strong></a> 圍村與遷界<br><span style="font-size:0.75em;color:#666;">Photo: <a href="https://commons.wikimedia.org/wiki/File:Kam_Tin_Tree_House_2022.jpg">1841Hongkong, CC BY-SA 4.0</a></span></figcaption>
+</figure>
+<figure style="margin:0;">
+  <a href="/notes/um79d2014hkhistsub01x7q4/"><img src="/assets/history/lennon-wall-admiralty-2014-10-21.jpg" alt="A staircase wall covered in thousands of coloured notes at night" style="width:100%;height:170px;object-fit:cover;border-radius:6px;"></a>
+  <figcaption style="margin-top:0.3rem;"><a href="/notes/um79d2014hkhistsub01x7q4/"><strong>☂️ The Umbrella Movement, 2014</strong></a> 雨傘運動<br><span style="font-size:0.75em;color:#666;">Photo: <a href="https://commons.wikimedia.org/wiki/File:2014_Hong_Kong_protests_October_21_-_Lennon_Wall_from_afar.JPG">Underbar dk, CC BY-SA 4.0</a></span></figcaption>
+</figure>
+</div>
 
 | Period | What happened | Explore |
 |---|---|---|
@@ -32,6 +51,11 @@ This is a way into what we hold, not a full history of the city. We are now stud
 
 ## The museum, before and after
 
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/history/museum-last-day-2020-10-18.jpg" alt="A crowd in the dark holds up phones to photograph an exhibit showing Jiang Zemin and a line of calligraphy" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The last day of the old exhibition, 18 October 2020. Visitors photograph a display with Jiang Zemin's words "Hong Kong's tomorrow will be better" (香港明天更好). Photo: <a href="https://commons.wikimedia.org/wiki/File:Hong_Kong_Story_last_day_20201018.png">Stand News 立場新聞</a>, free use</figcaption>
+</figure>
+
 The Hong Kong Museum of History closed its permanent exhibition, *The Hong Kong Story*, in **October 2020**. Hundreds of people came on the last day, some of them worried about political censorship. The rebuilt exhibition opened in full on **1 April 2026**. HKFP compared the two:
 
 | | Old exhibition | New exhibition |
@@ -40,6 +64,11 @@ The Hong Kong Museum of History closed its permanent exhibition, *The Hong Kong 
 | **Hong Kong Island, 1841** | "Ceded" to the British | A "forcible seizure" |
 | **1989** | Photos of Hongkongers marching in support of the students in Beijing | "Political turmoil in the spring and summer of 1989", with no mention of 4 June |
 | **Colonial governors** | Portraits on display | Not shown |
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/history/museum-opium-wars-gallery-2020.jpg" alt="A dim gallery with an iron cannon, stone columns and display cases" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The old gallery on the Opium Wars and the cession of Hong Kong, September 2020. Photo: <a href="https://commons.wikimedia.org/wiki/File:HK_Museum_of_History_The_Opium_Wars_%26_the_Cession_of_Hong_Kong_2020.jpg">Wpcpey</a>, CC BY 4.0</figcaption>
+</figure>
 
 The government says the new version still tells the local story, while "highlighting its shared roots with the motherland" and the city's links with the world.
 
@@ -52,6 +81,11 @@ In **June 2022**, the *South China Morning Post* reported that new textbooks the
 The **Education Bureau** set out its position that August. It said Britain exercised "colonial rule" but never held sovereignty, so "colony" is the wrong word, and that saying so "does not mean the denial of the history of the British occupation of Hong Kong".
 
 ## Selling the city it used to be
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/history/nathan-road-neon-1987.jpg" alt="A wet road at night reflecting rows of bright neon signs" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">Nathan Road, 1987. Photo: <a href="https://commons.wikimedia.org/wiki/File:Nathan_Road%2C_Hong_Kong%2C_at_night.jpg">Jan Kranendonk</a>, CC BY-SA 4.0</figcaption>
+</figure>
 
 In **November 2026** Bloomberg described how nostalgia became a business in Hong Kong:
 
