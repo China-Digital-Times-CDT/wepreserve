@@ -13,9 +13,10 @@ the source links and live issues.)
 | First Wednesday of the month | Examine | Also structure (step 3), settled stories, `annual` tickets and anniversaries in the next five weeks | same task |
 | Weekly | Scout | Single-story watches ([table](#watch-routines-report-only)) | cloud |
 | Saturday 10:00 | Both | Next history chapter (#63), and two claims of the newest chapter re-checked | cloud, `trig_01XtsbBcyEWruoQn3fHnFsk5` |
+| Thursday 10:00 | In depth | One open question from the published history chapters (#63), traced to primary records | cloud, `trig_0119pq9H6KJd3pPzvGh5YcbQ` |
 | 1st of the month | Preserve | Screenshots of at-risk sites (#44) | our server |
 
-**Task instructions** are in [`tasks/`](tasks/): `scout.md` (Monday), `examine.md` (Wednesday), `history.md` (Saturday). The scheduled tasks read them from `main`, so edit them there. The run log shows only the last message of a run, about 1,900 characters, so each task ends with a compact list of findings.
+**Task instructions** are in [`tasks/`](tasks/): `scout.md` (Monday), `examine.md` (Wednesday), `history.md` (Saturday), `history-deep.md` (Thursday). The scheduled tasks read them from `main`, so edit them there. The run log shows only the last message of a run, about 1,900 characters, so each task ends with a compact list of findings.
 
 **This week's pages:** `python3 scripts/examine_batch.py`. Each page has a fixed
 group, so every page is read once every four weeks. Add `--links` to test the
@@ -202,6 +203,12 @@ time, since 26 Dec 2026) works the same way. Each week it researches the next
 unwritten chapter in #63 from open materials, re-checks two claims on the newest
 chapter, and reports a brief. The page is written locally after opening the
 sources in full.
+
+The **in-depth history study** (`trig_0119pq9H6KJd3pPzvGh5YcbQ`, Thursdays 10:00 Hong Kong
+time) goes back over published chapters. Each run takes the first unticked item
+under "Questions for in-depth study" in #63 and follows it to the primary records
+and to historians who disagree. Tick the question once the page is updated, or once
+we have recorded that the evidence does not settle it.
 
 Since 23 Dec 2026 all four prompts require WebSearch mode `extended` (the
 `standard` mode misses recent reports: the Culture watch missed M+'s 14 Nov
