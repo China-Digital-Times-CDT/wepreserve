@@ -36,11 +36,9 @@ Reversing course, the school said it bore "**full responsibility**," that langua
 
 ### 2026 — typing Chinese by Mandarin sounds
 
-A draft primary-school technology curriculum, published on **30 October 2026**, says Primary 2 pupils should learn to type Chinese with **Hanyu Pinyin**, which spells words by their Mandarin sounds ([draft framework, Chinese PDF](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/primary-iit/IIT_Curriculum_Framework.pdf)). It does not mention **Cangjie** or **Quick** (倉頡、速成), the methods Hong Kong has long used, which work from the shape of the character and need no Mandarin.
+A draft primary-school technology curriculum, published on **30 October 2026**, says Primary 2 pupils should learn to type Chinese with **Hanyu Pinyin**, which spells words by their Mandarin sounds ([draft framework, Chinese PDF](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/primary-iit/IIT_Curriculum_Framework.pdf) <a class="shko-preserved" style="background:#475569;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;white-space:nowrap;font-style:normal;" href="https://github.com/China-Digital-Times-CDT/wepreserve/blob/main/reports/preserved-records.md#draft-technology-curriculum" title="We keep a dated copy. Click for its fingerprint, which shows whether a file has changed.">📄 [preserved]</a>). It does not mention **Cangjie** or **Quick** (倉頡、速成), the methods Hong Kong has long used, which work from the shape of the character and need no Mandarin.
 
 The Education Bureau said pupils already learn Pinyin in Putonghua lessons, that the topic takes about three lessons, and that pupils can learn other methods later. It said Cantonese romanisation is **not consistent enough** to teach easily, and that its language policy is unchanged ([am730](https://www.am730.com.hk/article/1062874) · [i-CABLE](https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/521899/%E6%A3%84%E5%80%89%E9%A0%A1-%E7%94%A8%E6%BC%A2%E8%AA%9E%E6%8B%BC%E9%9F%B3%E8%BC%B8%E5%85%A5%E6%B3%95-%E6%95%99%E8%82%B2%E5%B1%80-%E5%AD%B8%E7%94%9F%E6%9C%89%E5%88%9D)). The draft is still open to change.
-
-*Preserved copy of the draft:* SHA-256 `e375145065b8895475bab81a7cf4691ef86dc061d486c77f64f476a329ce2904`.
 
 ## A fight over the classroom — in tongue and in content
 

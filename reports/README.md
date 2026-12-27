@@ -245,10 +245,18 @@ file plus a fingerprint, **not re-hosted**:
 2. **Fingerprint it.** Run `sha256sum` locally, upload, then check the
    remote copy with `rclone cat r2:shko/<key> | sha256sum`. Append the
    line to that folder's `SHA256SUMS.txt` (one per folder).
-3. **Publish only the source URL and the full SHA-256** on the page, in a
-   "Preserved records, and how to verify them" block. Describe the
-   fingerprint as a **tamper-evidence seal** and tell readers how to check it
-   (`sha256sum` / `shasum -a 256` / `Get-FileHash`).
+3. **Mark it on the page, and list the code elsewhere.** Never print a
+   SHA-256 on a page: it gets in the way of reading. Put this straight after
+   the source link, then run `python3 scripts/status_pills.py --write`:
+
+   ```html
+   <a class="shko-preserved" href="https://github.com/China-Digital-Times-CDT/wepreserve/blob/main/reports/preserved-records.md#SECTION" title="We keep a dated copy. Click for its fingerprint, which shows whether a file has changed.">📄 [preserved]</a>
+   ```
+
+   Add the date, source link and **full** SHA-256 to
+   [preserved-records.md](preserved-records.md), under the section the mark
+   links to. **[preserved]** is for open or official documents;
+   **[archived]** (below) is for copyrighted ones we can't share yet.
 4. **No mugshots or wanted notices.** Preserve text annexes and filings.
    Never republish police notice imagery. Where an official item has no PDF
    (an inline press release), capture the page as a WACZ or screenshot and

@@ -133,7 +133,10 @@ out.append(f"- Broken wikilinks: **{len(broken)}**")
 out.append(f"- Frontmatter issues: **{len(fm_issues)}**")
 out.append(f"- Stale pending-date lines: **{len(stale)}**")
 out.append(f"- Orphan pages: **{len(orphans)}**")
-out.append(f"- Convention gaps: **{len(convention)}**\n")
+out.append(f"- Convention gaps: **{len(convention)}**")
+raw_hashes = [os.path.basename(f) for f in files if re.search(r"\b[0-9a-f]{64}\b", open(f, encoding="utf-8").read())]
+out.append(f"- Pages printing a raw SHA-256: **{len(raw_hashes)}**"
+           + (" (move it to reports/preserved-records.md): " + ", ".join(raw_hashes) if raw_hashes else "") + "\n")
 
 if broken:
     out.append("#### 🔴 Broken wikilinks (must fix)")

@@ -12,6 +12,7 @@ machine-readable contract; see reports/README.md "Page status stickers").
 
 The [archived] mark (class shko-archived; see "Copyrighted sources" in the
 README) is a solid green highlight, so it stands apart from ordinary links.
+The [preserved] mark (class shko-preserved) is the same shape in slate.
 
 Idempotent: re-run after adding or changing a pill or mark.
 """
@@ -32,13 +33,18 @@ NOTE = "font-size:.82rem;color:#5b616b;margin-left:.55em;font-style:italic;"
 
 ARCHIVED = ("background:#2b861a;color:#fff;padding:.08em .3em;text-decoration:none;border-bottom:0;"
             "white-space:nowrap;font-style:normal;")
+# Same shape as [archived], slate instead of green: an open document with a fingerprint.
+PRESERVED = ARCHIVED.replace("#2b861a", "#475569")
 
 PILL = re.compile(r'<span class="shko-status shko-status--(live|atrisk|gone|blocked)"(?: style="[^"]*")?>')
 NOTE_RE = re.compile(r'<span class="shko-status__note"(?: style="[^"]*")?>')
 ARCHIVED_RE = re.compile(r'<(a|span) class="shko-archived"(?: style="[^"]*")?')
 
+PRESERVED_RE = re.compile(r'<a class="shko-preserved"(?: style="[^"]*")?')
+
 
 def restyle(text):
+    text = PRESERVED_RE.sub('<a class="shko-preserved" style="%s"' % PRESERVED, text)
     text = ARCHIVED_RE.sub(lambda m: '<%s class="shko-archived" style="%s"' % (m.group(1), ARCHIVED), text)
     text = PILL.sub(lambda m: '<span class="shko-status shko-status--%s" style="%sbackground:%s;">'
                     % (m.group(1), BASE, FILL[m.group(1)]), text)
@@ -55,7 +61,7 @@ def main():
     for path in sorted(glob.glob(os.path.join(VAULT, "*.md"))):
         with open(path, encoding="utf-8") as f:
             text = f.read()
-        if "shko-status" not in text and "shko-archived" not in text:
+        if not any(c in text for c in ("shko-status", "shko-archived", "shko-preserved")):
             continue
         new = restyle(text)
         if new != text:
