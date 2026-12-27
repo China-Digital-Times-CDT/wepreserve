@@ -2,9 +2,14 @@
 id: 9p6m8bb6dis5fr37njzdlji
 title: '8964museum | 六四記憶'
 desc: ''
-updated: 1789128000000
+updated: 1798374924335
 created: 1654504481071
 ---
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/sites/8964museum-front-2026.jpg" alt="A simple drawing of a white building against blue, yellow and red stripes, with the museum's name in Chinese and an Enter button" style="width:100%;border-radius:6px;border:1px solid #ddd;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The museum's front page, 27 December 2026.</figcaption>
+</figure>
 
 The **8964 Museum** (六四記憶‧人權博物館) is an online museum dedicated to preserving the memory of the 1989 Tiananmen Square protests and massacre. Launched on August 4, 2021, the museum was created in response to increasing political repression in Hong Kong, aiming to safeguard historical artifacts, archives, images, and oral histories related to June 4th. After the passing of the Hong Kong National Security Law, the museum became an independent overseas project, continuing its mission to connect and preserve the history of the Chinese democracy movement for future generations.
 
@@ -13,6 +18,11 @@ The **8964 Museum** (六四記憶‧人權博物館) is an online museum dedicat
 
 ## The Alliance on trial (2026)
 
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/vigil/2019.jpg" alt="A crowd filling Victoria Park at night, holding candles" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The Alliance's last vigil in Victoria Park, 4 June 2019. Photo: <a href="https://commons.wikimedia.org/wiki/File:30th_Anniversary_Memorial_of_Tinanmen_Square_Protests_1.jpg">だ＊ぜ</a>, CC BY-SA 4.0</figcaption>
+</figure>
+
 The [[Hong Kong Alliance|sites.hka]] (香港市民支援愛國民主運動聯合會 / 支聯會), which founded and funded this museum, was itself prosecuted under the National Security Law. On **21 August 2026**, three national-security judges at the **West Kowloon Law Courts** convicted the Alliance as an organisation together with its **chair Lee Cheuk-yan** (李卓人, 69) and **barrister vice-chair [[Chow Hang-tung|faces-of-the-crackdown.chow-hang-tung]]** (鄒幸彤, 41) of **incitement to subversion** — finding they had spread the call to "**end one-party dictatorship**" (結束一黨專政) and likened the 2019 protests to the 1989 Tiananmen crackdown to stir hostility toward the Communist Party. For three decades the Alliance's **[[Victoria Park candlelight vigil|tiananmen-vigil]]** was the only large-scale public commemoration of June 4th on Chinese soil, drawing tens of thousands each year until it was banned in 2020. Founding member and former lawmaker **Albert Ho** (何俊仁) had pleaded guilty when the trial opened in January.
 
 Lee and Chow had been behind bars since **September 2021**; at her **28 August** mitigation hearing Chow declined to plead for leniency, saying the conviction showed that "**pursuing democracy is a crime**." On **11 September 2026** the court jailed **Chow Hang-tung for 7 years 3 months**, **Lee Cheuk-yan for 7 years**, and **Albert Ho for 5 years 2 months** (reduced for his guilty plea), and fined the dissolved Alliance **HK$1.5 million**. The judges placed the case in the higher "**serious nature**" band — citing the defendants' "**mobilising power and influence**" — even while acknowledging it involved "**no violence or the threat of violence**." The verdict drew condemnation from **Human Rights Watch**, the **UN**, and the governments of **France and Germany** (which said they "deeply regret" it and urged the pair's release), while the Hong Kong government welcomed it and hit back at "external forces."
@@ -20,6 +30,11 @@ Lee and Chow had been behind bars since **September 2021**; at her **28 August**
 Coverage: [HKFP: conviction](https://hongkongfp.com/2026/08/21/breaking-hong-kong-tiananmen-vigil-activists-convicted-under-nat-security-law-face-up-to-10-years-prison/) · [HKFP: sentencing](https://hongkongfp.com/2026/09/11/hong-kong-tiananmen-vigil-activists-sentenced-up-to-7-years-3-months-for-inciting-subversion/) · [CNN](https://www.cnn.com/2026/09/10/china/hong-kong-tiananmen-organizers-prison-hnk-intl) · [Al Jazeera](https://www.aljazeera.com/news/2026/9/11/hong-kong-court-hands-stiff-jail-sentences-to-tiananmen-vigil-activists) · [Human Rights Watch](https://www.hrw.org/news/2026/08/21/hong-kong-activists-convicted-for-tiananmen-vigils) · [HKFP: mitigation](https://hongkongfp.com/2026/08/28/national-security-conviction-shows-pursuing-democracy-is-a-crime-tiananmen-vigil-activist-says-in-mitigation-hearing/).
 
 ## 館藏簡介｜「六四記憶‧人權博物館」
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/sites/8964museum-hongkong-hall-2026.jpg" alt="A dark purple page with Chinese text on the left and a grid of exhibits with old photographs on the right" loading="lazy" style="width:100%;border-radius:6px;border:1px solid #ddd;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The museum's Hong Kong hall (香港館), 27 December 2026.</figcaption>
+</figure>
 
 2021年8月4日零點，眾籌一週年之際，「六四記憶‧人權博物館」開幕。
 

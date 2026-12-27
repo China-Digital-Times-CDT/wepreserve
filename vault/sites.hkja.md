@@ -2,17 +2,27 @@
 id: egsgjuufo34m4r1084rstob
 title: HKJA|記協
 desc: ''
-updated: 1794023907000
+updated: 1798374924336
 created: 1648712055894
 ---
 
 Related: [[📰 Press Freedom under Siege|press-freedom]] | [[FCC|sites.fcchk]] | [[Stand News|sites.standnews]] | [[The Witness|sites.thewitness]]
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/sites/hkja-about-2026.jpg" alt="The association's About page, with its green logo and a short history" style="width:100%;border-radius:6px;border:1px solid #ddd;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">The association's website, 13 November 2026.</figcaption>
+</figure>
 
 The **Hong Kong Journalists Association** (香港記者協會, "記協"; HKJA) is the city's principal trade union for working journalists. Founded in **1968**, it is an affiliate of the **International Federation of Journalists** (IFJ) and a member of the global free-expression network **IFEX**, and for more than half a century it was the main independent voice defending Hong Kong's press — its stated purpose being "to enhance press freedom and the integrity of news coverage" and to improve journalists' working conditions.
 
 Through the decades the HKJA became the institution that *measured* the freedom it defended. It ran an annual **Press Freedom Index** survey of journalists and the public, co-organised the regional **Human Rights Press Awards** (with the [[Foreign Correspondents' Club|sites.fcchk]] and Amnesty International), published yearly reports on the state of the media, and provided legal and practical support to reporters facing arrest, assault or intimidation while covering the news.
 
 ## A union under siege
+
+<figure style="margin:0 0 1.2rem 0;">
+  <img src="/assets/press-freedom/journalists-silent-march-2019-voa.jpg" alt="Reporters holding banners outside a police building" loading="lazy" style="width:100%;border-radius:6px;">
+  <figcaption style="font-size:0.85em;color:#666;margin-top:0.3rem;">Reporters and press-freedom groups deliver a petition at Police Headquarters after a silent march against police violence toward the press, July 2019. Photo: <a href="https://commons.wikimedia.org/wiki/File:190714_Journalists%27_silent_march.jpg">VOA Chinese</a>, public domain</figcaption>
+</figure>
 
 Since the 2019 protests and the 2020 National Security Law, the HKJA has itself become a target of the crackdown it documents — part of the wider story told on the [[Press Freedom under Siege|press-freedom]] hub.
 
