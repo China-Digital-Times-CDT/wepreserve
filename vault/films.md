@@ -2,7 +2,7 @@
 id: mcinhplp2561j8cd3ggwbyy5
 title: "🎬 Films & Documentaries|紀錄片與電影"
 desc: The Hong Kong protest movement on film — a decade of documentaries and features, many banned or unshowable at home, gathered here with their trailers and where they can still be watched.
-updated: 1798290798181
+updated: 1798335526877
 created: 1789732800000
 ---
 
@@ -14,7 +14,7 @@ Some of the fullest records of Hong Kong's decade of dissent are not documents b
 
 _The State Theatre (皇都戲院), North Point. Photo: Wpcpey, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons._
 
-> A note on the clips below: these are the films' **official trailers** (and, for *Do Not Split*, the full film) as published by their makers and distributors. Where a film was released free by its creators, we point to that; otherwise we link where it can be bought or streamed.
+> A note on the clips below: these are the films' **official trailers** (and, for *Do Not Split* and *Inside Hong Kong's Deadly Fire*, the full film) as published by their makers and distributors. Where a film was released free by its creators, we point to that; otherwise we link where it can be bought or streamed.
 
 ## Ten Years (十年, 2015) — the warning
 
@@ -72,6 +72,12 @@ Hong Kong director **仲錦妮 (Chung Kam-nei)**'s short film won **Best Live Ac
 
 At the same ceremony Hong Kong cinema swept the major prizes, even as much of it cannot screen at home: *We Are Born Good* took **Best Film** and Best Original Screenplay, and **Chan Kam-hei**'s *Scenes from Departure* (離開即景) — a personal documentary set against the 2019 pro-democracy movement — won **Best Documentary Feature**. Beijing has kept mainland films and stars away from Golden Horse since 2019, leaving the awards a haven for the Hong Kong and Taiwanese work that Chinese censorship pushes out ([HKFP/AFP](https://hongkongfp.com/2026/11/23/hong-kong-cinema-takes-spotlight-at-taiwans-golden-horse-film-awards/)).
 
+### Inside Hong Kong's Deadly Fire (2026)
+
+A **59-minute** *Bloomberg Investigates* documentary on the [[Wang Fuk Court fire|hong-kong-fire-2025]], told by residents and bereaved families and following the inquiry through to the October 2026 report. Bloomberg published it on **25 November 2026**, the day before the first anniversary, and put the full film **free on YouTube** on 3 December, with Chinese and English subtitles. It includes distressing footage. ([Bloomberg](https://www.bloomberg.com/news/videos/2026-11-25/inside-hong-kong-s-deadly-fire-video) · [YouTube](https://www.youtube.com/watch?v=kVsceHZkgBA))
+
+<iframe width="100%" height="420" loading="lazy" style="border:0;border-radius:6px;aspect-ratio:16/9;" src="https://www.youtube-nocookie.com/embed/kVsceHZkgBA" title="Inside Hong Kong's Deadly Fire (2026) — full film, Bloomberg Investigates" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### Dark Flame (污雲密埔, 2026)
 
 A 63-minute Cantonese documentary on the [[Wang Fuk Court fire|hong-kong-fire-2025]], filmed over the year after the blaze that killed 168 people. It was made by an uncredited Hong Kong production team, with the independent outlet **集誌社 The Collective** as co-producer. It premiered on **17 December 2026** on Taiwan's public broadcaster **PTS**, in its *Viewpoint* (紀錄觀點) documentary strand ([PTS](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693)).
@@ -108,6 +114,7 @@ Each title links to its IMDb page.
 | [Blue Island 憂鬱之島](https://www.imdb.com/title/tt15282802/) | 2022 | Chan Tze-woon | Generations of HK dissent | International only |
 | [The Hongkonger](https://www.imdb.com/title/tt25669916/) | 2022 | Acton Institute | Jimmy Lai | International only |
 | [Three Little Pigs 三隻小豬](https://www.goldenhorse.org.tw/film/programme/films/detail/4577) | 2026 | 仲錦妮 Chung Kam-nei | Protest aftermath; the jailed "little pigs" (short) | Int'l festival (Golden Horse) |
+| [Inside Hong Kong's Deadly Fire](https://www.youtube.com/watch?v=kVsceHZkgBA) | 2026 | Bloomberg Investigates | The Wang Fuk Court fire and the inquiry | Free online |
 | [Dark Flame 污雲密埔](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693) | 2026 | HK production team (uncredited), with 集誌社 | The Wang Fuk Court fire, one year on | Taiwan only (PTS TV + PTS+) |
 
 ## Preserve the record
