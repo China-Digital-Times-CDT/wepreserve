@@ -2,7 +2,7 @@
 id: vzihkvznemcaaef2br0s1co
 title: Participation
 desc: How to help preserve Hong Kong's disappearing digital heritage — submit materials, flag endangered sites, archive the web, improve the archive, and do it safely.
-updated: 1798211225090
+updated: 1798384961175
 created: 1648539279659
 ---
 
@@ -12,40 +12,30 @@ This project is **anonymous, open source, and global**. Everything lives in a pu
 
 > ⚠️ **Before anything else, read [Protect yourself](#protect-yourself) below.** Preserving this material can carry real risk. Please take a moment to understand it and to shield your identity first.
 
-## Ways to help
+## Start here
 
-| | How you can contribute |
+| I want to… | Go to |
 |---|---|
-| 📸 **Submit materials** | Photos, video, screenshots, documents, oral histories, and ephemera from Hong Kong's civil society and protest years — vigil images, programmes and banners, or captures of a site about to go dark. |
-| 🔗 **Flag sites at risk** | Know a Hong Kong website, page, forum or account that may soon disappear? Tell us so it can be archived while it's still up. |
-| 🗄️ **Archive the web yourself** | Save endangered pages with the Wayback Machine, or crawl a whole site into a self-contained file. |
-| ✍️ **Improve the archive** | Corrections, added context, translations (Chinese ⇄ English), research, and new topic pages. The whole site is Markdown — edits are welcome. |
-| 📣 **Spread & mirror** | Share the archive, and — because it's open source — clone or mirror the repository so no single takedown can erase it. |
-| 💛 **Sponsor** | Help cover hosting and preservation costs. |
+| 🔗 Flag a site at risk | [[participation.flag-site]] |
+| 🗄️ Save a page or site myself | [[participation.archive-yourself]] |
+| 📸 Send photos, video, documents or oral histories | [Submit material](#submit-material) |
+| 🔑 Ask for an archive that isn't public yet | [[participation.restricted-access]] |
+| ✍️ Fix, translate, add pages or mirror the repo | [[participation.improve]] |
+| 💛 Help cover costs | [[sponsorship]] |
 
-**Guides & links:** see [[How to archive and replay|howto]] for the archiving tools · [[Sponsorship|sponsorship]] to help with running costs · the [[Tiananmen Vigil|tiananmen-vigil]] page shows the kind of submissions we're gathering · the [[Design Log|participation.design-log]] records how the archive's pages are restructured over time.
+Not sure where something fits? [Open a blank issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new) and ask.
 
-## How to contribute via GitHub
+## Submit material
 
-The archive is kept in a public, open-source repository on GitHub:
+We collect photos, video, screenshots, documents, oral histories and ephemera from Hong Kong's civil society and protest years. The [[Tiananmen Vigil|tiananmen-vigil]] page shows the kind of material we're gathering.
 
-**→ [github.com/China-Digital-Times-CDT/wepreserve](https://github.com/China-Digital-Times-CDT/wepreserve)**
+**→ [Open a submission issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=01-submit-material.md)**
 
-Pick the right channel — each link opens a ready-made form:
+- **Issues are public.** Anyone can read what you post, straight away. Read [Protect yourself](#protect-yourself) first, and use an anonymous GitHub account.
+- **Sensitive files?** Don't attach them. Describe the material and we'll arrange a private channel.
+- **Large files?** Long video, audio and whole-site captures (WACZ) don't fit in an issue. Describe it and we will arrange the transfer.
 
-| To… | Use |
-|---|---|
-| 📸 **Offer material** (photos, documents, oral history) | [Open a submission issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=01-submit-material.md) |
-| 🔗 **Flag a site at risk** | [Open an at-risk-site issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=02-flag-at-risk-site.md) |
-| 🔑 **Request a restricted / unpublished archive** (licence or permission still pending) | [Open an access-request issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=03-request-restricted-archive.md) |
-| 🐞 **Report a problem** (dead/rot link, broken image, replay viewer, layout, a factual error) | [Open a bug report](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new?template=04-bug-report.md) |
-| ✍️ **Fix or add content** | [Open a pull request](https://github.com/China-Digital-Times-CDT/wepreserve/pulls) — pages are plain Markdown in `vault/`, images in `vault/assets/` |
-
-- **Why "request a restricted archive"?** Some material is **preserved but not yet publicly served** — the licence or a rights-holder's permission is still pending, or publishing it could expose people. Ask via the access-request form and we'll tell you what's possible.
-- **Attaching sensitive files?** You can attach images and files to an issue, but if you'd rather not do so in public, just describe the material and we'll arrange a private channel.
-- **No GitHub account?** Creating one takes a minute — see the safety notes below on doing so anonymously.
-
-Not sure where something fits? [Open a blank issue](https://github.com/China-Digital-Times-CDT/wepreserve/issues/new) and ask. Every contribution is reviewed before it goes live, so nothing you send publishes automatically.
+Every contribution is reviewed before it goes live on this site.
 
 ## Protect yourself
 

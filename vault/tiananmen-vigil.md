@@ -123,7 +123,7 @@ The physical vigil is gone, and inside Hong Kong even remembering it now carries
 - **Ephemera** — programmes, leaflets, candle holders, badges, banners, songbooks, tickets, photographs of the annual booths.
 - **Diaspora records** — footage, posters and accounts from vigils held abroad since 2020.
 
-If you have material to share, or can help preserve it, please see **[[Participation|participation]]** and **[[How to archive|howto]]** — and take care to protect your identity when you do (Signal, Tor, anonymised files). Even a single photograph helps keep the candlelight from going dark.
+If you have material to share, or can help preserve it, please see **[[Participation|participation]]** and **[[Archive it yourself|participation.archive-yourself]]** — and take care to protect your identity when you do (Signal, Tor, anonymised files). Even a single photograph helps keep the candlelight from going dark.
 
 ## Sources
 

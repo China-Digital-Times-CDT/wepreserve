@@ -10,7 +10,7 @@ Related: [[📕 Book Censorship under the NSL|book-censorship]] | [[🐑 Sheep V
 
 The Hong Kong government has repeatedly **refused to publish a list of banned books** — in July 2026 the Secretary for Security said it never would. So there is no official catalogue of what the city has tried to make vanish. This page is an unofficial one: a growing registry of the titles that have been declared **seditious**, **pulled from library shelves**, **seized in bookshop raids** or **stopped at customs**, assembled from the court cases and news reports that actually named them. Where a cover can be shown, it is — to help readers recognise a book and look it up. For the cases themselves, see [[📕 Book Censorship under the NSL|book-censorship]].
 
-> **This list is partial and ongoing.** It grows as new titles are seized, and much is never named publicly — the 60-plus Taiwan books taken from the [[Waiting Bird / As One group|book-censorship]] in 2026, for instance, were never itemised. If you can add a title, a cover or the case it belongs to, please **[contribute](https://github.com/China-Digital-Times-CDT/wepreserve/issues)**.
+> **This list is partial and ongoing.** It grows as new titles are seized, and much is never named publicly — the 60-plus Taiwan books taken from the [[Waiting Bird / As One group|book-censorship]] in 2026, for instance, were never itemised. If you can add a title, a cover or the case it belongs to, please **[[contribute|participation#submit-material]]**.
 
 ## The landmark: the Sheep Village trilogy
 

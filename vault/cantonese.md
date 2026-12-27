@@ -60,7 +60,7 @@ The model is built on **Qwen**, from the Chinese company Alibaba, so we checked 
 
 ## Help preserve Cantonese
 
-Cantonese lives in use. If you have material worth keeping — oral histories, classroom or teaching materials, recordings, screenshots of language policies, or your own account of where Cantonese has been pushed out or defended — you can contribute through our [submission channels](https://github.com/China-Digital-Times-CDT/wepreserve/issues). Small, specific records are welcome.
+Cantonese lives in use. If you have material worth keeping — oral histories, classroom or teaching materials, recordings, screenshots of language policies, or your own account of where Cantonese has been pushed out or defended — you can [[share it with us|participation#submit-material]]. Small, specific records are welcome.
 
 ## Sources
 
