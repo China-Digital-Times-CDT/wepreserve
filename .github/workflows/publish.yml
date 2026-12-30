@@ -51,10 +51,8 @@ jobs:
         // SHKO override: deep-linkable headings. The Dendron template renders
         // an <a.anchor-heading href="#id"> on every heading, but its icon is a
         // broken svg sprite (#svg-link is not shipped) — so we hide the svg and
-        // draw our own "#" glyph. Kept hidden by default (touch devices can't
-        // hover, and an always-present gutter element could cause horizontal
-        // scroll); shown only on real-pointer devices, where the template
-        // already fades it in when the heading is hovered.
+        // draw our own glyph: "#" in the gutter on hover for real-pointer
+        // devices, a link button inside the heading for touch devices.
         .main-content .anchor-heading {
           display: none !important;
         }
@@ -97,6 +95,40 @@ jobs:
             color: #1890ff;
           }
         }
+        // Touch screens cannot hover, so section headings carry a small link
+        // button at the right edge. Tapping it copies the section's address
+        // (scripts/overrides/section-links.js); a long press offers the browser's own
+        // "copy link". The float keeps it inside the page width.
+        @media (hover: none), (pointer: coarse) {
+          .main-content h2 > .anchor-heading,
+          .main-content h3 > .anchor-heading,
+          .main-content h4 > .anchor-heading {
+            display: inline-block !important;
+            float: right;
+            min-width: 36px;
+            margin-left: 0.4em;
+            text-align: right;
+            text-decoration: none;
+            line-height: inherit;
+            opacity: 0.55 !important;
+          }
+          .main-content .anchor-heading svg {
+            display: none;
+          }
+          .main-content .anchor-heading::before {
+            content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23555' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7'/%3E%3Cpath d='M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7'/%3E%3C/svg%3E");
+          }
+        }
+        // Heading link was just copied (class set by section-links.js).
+        .main-content .anchor-heading.shko-copied {
+          opacity: 1 !important;
+        }
+        .main-content .anchor-heading.shko-copied::before {
+          content: "✓ Link copied";
+          font-size: 0.8rem;
+          font-weight: 600;
+          color: #15803d;
+        }
         // SHKO override: wide markdown tables scroll inside themselves on
         // mobile instead of pushing the whole page sideways (the template's
         // .table-responsive wrapper is never applied to markdown tables).
@@ -118,6 +150,14 @@ jobs:
       
     - name: Auto-expand sidebar (post-export patch)
       run: yarn run patch:sidebar
+
+    # Loaded from the finished pages, not header.html: the template re-renders
+    # the custom head in the browser and does not keep what is put there.
+    - name: Copy a section's address from its heading (post-export patch)
+      run: |
+        cp scripts/overrides/section-links.js docs/section-links.js
+        find docs -name '*.html' -exec sed -i 's#</body>#<script src="/section-links.js" defer></script></body>#' {} +
+        grep -q 'section-links.js' docs/index.html
 
     # SHKO fix: Dendron publishes the root/index note only as docs/index.html
     # (served at "/"), but the auto-generated Backlinks on every page it links
