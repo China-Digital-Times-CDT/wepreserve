@@ -129,6 +129,12 @@ jobs:
           font-weight: 600;
           color: #15803d;
         }
+        // The desktop gutter is narrow: a tick alone, clear of the sidebar.
+        @media (hover: hover) and (pointer: fine) {
+          .main-content .anchor-heading.shko-copied::before {
+            content: "✓";
+          }
+        }
         // SHKO override: wide markdown tables scroll inside themselves on
         // mobile instead of pushing the whole page sideways (the template's
         // .table-responsive wrapper is never applied to markdown tables).
