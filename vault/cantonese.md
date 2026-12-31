@@ -2,7 +2,7 @@
 id: 9tcguk9tktrnjim78w9rhgu
 title: "🗣️ Cantonese Under Pressure"
 desc: How Hong Kong's mother tongue — spoken by nearly everyone, yet official to no one — is squeezed in schools and officialdom, and the effort to keep it alive.
-updated: 1798692514336
+updated: 1798730399310
 created: 1794139892000
 ---
 
@@ -58,6 +58,8 @@ A much smaller tool followed. On **17 December 2026** the messaging company **Te
 
 We ran it on the same Radio Free Asia recordings. It was about ten times faster than Koelony's model, also showed no censorship, and got 何俊仁 right without help. But it misheard more everyday words, writing 教會 (church) for 集會 (rally), and it returned nothing for two noisy protest clips. It looks useful for searching long recordings, not for quoting them.
 
+The other direction, text into speech, is harder: a voice can say every word and still sound wrong. On **31 December 2026** Leo released [Cantonese-TTS-Skill](https://github.com/AFewWordsFromLeo/Cantonese-TTS-Skill), a free tool that has an AI assistant narrate a script in Hong Kong Cantonese and write the subtitles. It carries rules for everyday Hong Kong pronunciation, such as the changed tone of 話 in 廣東話, and keeps the spoken wording apart from the written subtitles. It runs on the user's own computer. We have not tested it.
+
 > This page is an early, growing hub. Still to be documented: the **Putonghua-medium-of-instruction** debate in schools, Cantonese in broadcasting and government, and the diaspora's preservation efforts. See the tracking issue [#33](https://github.com/China-Digital-Times-CDT/wepreserve/issues/33).
 
 ## Help preserve Cantonese
@@ -72,6 +74,7 @@ Cantonese lives in use. If you have material worth keeping — oral histories, c
 - [Koelony: Qwen3-ASR-1.7B-Cantonese-HK, model page (first released 7 Nov 2026)](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK)
 - [Subpapaya: source code and documentation (first released 15 Dec 2026)](https://github.com/AFewWordsFromLeo/Subpapaya)
 - [Telegram: TinyASR, model page (first released 17 Dec 2026)](https://huggingface.co/TelegramMessenger/TinyASR) · [source code and documentation](https://github.com/dkaraush/tinyasr)
+- [Cantonese-TTS-Skill: source code and documentation (first released 31 Dec 2026)](https://github.com/AFewWordsFromLeo/Cantonese-TTS-Skill)
 - [HKFP: Prestigious Hong Kong school withdraws unapproved Cantonese ban following controversy (22 Sept 2026)](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)
 - [China Digital Times: Is Cantonese a Dialect or a Language? (18 Feb 2014)](https://chinadigitaltimes.net/2014/02/cantonese-dialect-language/)
 - [SCMP: Education Bureau rapped over Cantonese 'not an official language' gaffe (2014)](https://www.scmp.com/news/hong-kong/article/1419237/education-bureau-rapped-over-cantonese-not-official-language-gaffe)
