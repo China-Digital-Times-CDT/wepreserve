@@ -2,7 +2,7 @@
 id: 9tcguk9tktrnjim78w9rhgu
 title: "🗣️ Cantonese Under Pressure"
 desc: How Hong Kong's mother tongue — spoken by nearly everyone, yet official to no one — is squeezed in schools and officialdom, and the effort to keep it alive.
-updated: 1798692224732
+updated: 1798692514336
 created: 1794139892000
 ---
 
@@ -54,7 +54,9 @@ When software can't understand a language, that language drops out of subtitles,
 
 The model is built on **Qwen**, from the Chinese company Alibaba, so we checked how it handles politically sensitive speech. In a small test in December 2026, on about five minutes of Radio Free Asia Cantonese reports, it did not censor what it heard: 六四, 反送中 and 「光復香港、時代革命」 all came out intact. But it **got names and dates wrong**. It turned 何俊仁, then chair of the group behind the June 4 vigil, into 何俊賢, and wrote "721", the night of the Yuen Long attack, as a meaningless phrase. Both came out right once we gave it a list of names and terms to expect. Any transcript it makes needs checking against the recording.
 
-A much smaller tool followed. On **17 December 2026** the messaging company **Telegram** published [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), speech-to-text models for 75 languages, with one made for Cantonese. The Cantonese download is about 38 MB, small enough to run on a phone or [in a web browser](https://dkaraush.github.io/tinyasr/web/), and it works offline. Since 29 December it has been free for anyone to build into an app. We have not yet tested how accurate it is on Hong Kong speech.
+A much smaller tool followed. On **17 December 2026** the messaging company **Telegram** published [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), speech-to-text models for 75 languages, with one made for Cantonese. The Cantonese download is about 38 MB, small enough to run on a phone or [in a web browser](https://dkaraush.github.io/tinyasr/web/), and it works offline. Since 29 December it has been free for anyone to build into an app.
+
+We ran it on the same Radio Free Asia recordings. It was about ten times faster than Koelony's model, also showed no censorship, and got 何俊仁 right without help. But it misheard more everyday words, writing 教會 (church) for 集會 (rally), and it returned nothing for two noisy protest clips. It looks useful for searching long recordings, not for quoting them.
 
 > This page is an early, growing hub. Still to be documented: the **Putonghua-medium-of-instruction** debate in schools, Cantonese in broadcasting and government, and the diaspora's preservation efforts. See the tracking issue [#33](https://github.com/China-Digital-Times-CDT/wepreserve/issues/33).
 
