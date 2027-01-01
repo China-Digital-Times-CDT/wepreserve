@@ -2,7 +2,7 @@
 id: 9tcguk9tktrnjim78w9rhgu
 title: "🗣️ Cantonese Under Pressure"
 desc: How Hong Kong's mother tongue — spoken by nearly everyone, yet official to no one — is squeezed in schools and officialdom, and the effort to keep it alive.
-updated: 1798730399310
+updated: 1798817716170
 created: 1794139892000
 ---
 
@@ -50,7 +50,18 @@ The pressure on Cantonese is rarely a ban; more often it is a quiet reweighting 
 
 ### 2026 — teaching computers Hong Kong Cantonese
 
-When software can't understand a language, that language drops out of subtitles, search and voice tools. In **November 2026** the **Koelony** project released a free [speech-to-text model](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK) tuned for Hong Kong Cantonese, including speech mixed with English. It writes Cantonese as it is spoken (係, 喺, 嘅, 咗) instead of turning it into standard written Chinese. In December, Leo, who runs the Cantonese YouTube channel Leo#講兩句, built it into [Subpapaya](https://github.com/AFewWordsFromLeo/Subpapaya), a free Mac subtitling app that works without uploading recordings.
+When software can't understand a language, that language drops out of subtitles, search and voice tools. Hong Kong Cantonese starts behind. **Whisper**, OpenAI's free speech-to-text model, is widely used for automatic subtitles. In [OpenAI's own results](https://github.com/openai/whisper/discussions/1762) from November 2023, it got almost twice as many characters wrong in Hong Kong Cantonese as in Taiwan Mandarin:
+
+| Speech tested | Characters wrong, per 100 |
+|---|---|
+| Mandarin, Taiwan | 8.2 |
+| Cantonese, mainland China | 10.9 |
+| Mandarin, mainland China | 12.8 |
+| **Cantonese, Hong Kong** | **15.9** |
+
+Each row uses different recordings, so the gaps are a guide, not an exact ranking. Everyday conversation is harder still: in a [2025 study](https://arxiv.org/abs/2509.03959), the same model had an error rate of about 45% on Cantonese dialogue. But the gap can be closed. When the researchers trained a smaller Whisper model on more Cantonese, its error rate on a Hong Kong test fell from 62.5% to 11%.
+
+Volunteers and small teams are working on it. In **November 2026** the **Koelony** project released a free [speech-to-text model](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK) tuned for Hong Kong Cantonese, including speech mixed with English. It writes Cantonese as it is spoken (係, 喺, 嘅, 咗) instead of turning it into standard written Chinese. In December, Leo, who runs the Cantonese YouTube channel Leo#講兩句, built it into [Subpapaya](https://github.com/AFewWordsFromLeo/Subpapaya), a free Mac subtitling app that works without uploading recordings.
 
 The model is built on **Qwen**, from the Chinese company Alibaba, so we checked how it handles politically sensitive speech. In a small test in December 2026, on about five minutes of Radio Free Asia Cantonese reports, it did not censor what it heard: 六四, 反送中 and 「光復香港、時代革命」 all came out intact. But it **got names and dates wrong**. It turned 何俊仁, then chair of the group behind the June 4 vigil, into 何俊賢, and wrote "721", the night of the Yuen Long attack, as a meaningless phrase. Both came out right once we gave it a list of names and terms to expect. Any transcript it makes needs checking against the recording.
 
@@ -71,6 +82,8 @@ Cantonese lives in use. If you have material worth keeping — oral histories, c
 - [Education Bureau: Primary Information and Innovative Technology curriculum framework, draft (30 Oct 2026, Chinese)](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/primary-iit/IIT_Curriculum_Framework.pdf)
 - [am730: Education Bureau explains Pinyin typing for Primary 2 (Nov 2026, Chinese)](https://www.am730.com.hk/article/1062874)
 - [i-CABLE: Pinyin instead of Cangjie? (Nov 2026, Chinese)](https://www.i-cable.com/%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A/521899/%E6%A3%84%E5%80%89%E9%A0%A1-%E7%94%A8%E6%BC%A2%E8%AA%9E%E6%8B%BC%E9%9F%B3%E8%BC%B8%E5%85%A5%E6%B3%95-%E6%95%99%E8%82%B2%E5%B1%80-%E5%AD%B8%E7%94%9F%E6%9C%89%E5%88%9D)
+- [OpenAI: Whisper large-v3 release notes, with error rates by language (6 Nov 2023)](https://github.com/openai/whisper/discussions/1762)
+- [Li et al.: WenetSpeech-Yue, a large Cantonese speech collection, with test results in Table 3 (Sept 2025)](https://arxiv.org/abs/2509.03959)
 - [Koelony: Qwen3-ASR-1.7B-Cantonese-HK, model page (first released 7 Nov 2026)](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK)
 - [Subpapaya: source code and documentation (first released 15 Dec 2026)](https://github.com/AFewWordsFromLeo/Subpapaya)
 - [Telegram: TinyASR, model page (first released 17 Dec 2026)](https://huggingface.co/TelegramMessenger/TinyASR) · [source code and documentation](https://github.com/dkaraush/tinyasr)
