@@ -2,7 +2,7 @@
 id: 9tcguk9tktrnjim78w9rhgu
 title: "🗣️ Cantonese Under Pressure"
 desc: How Hong Kong's mother tongue — spoken by nearly everyone, yet official to no one — is squeezed in schools and officialdom, and the effort to keep it alive.
-updated: 1798817716170
+updated: 1798842809119
 created: 1794139892000
 ---
 
@@ -68,6 +68,8 @@ The model is built on **Qwen**, from the Chinese company Alibaba, so we checked 
 A much smaller tool followed. On **17 December 2026** the messaging company **Telegram** published [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), speech-to-text models for 75 languages, with one made for Cantonese. The Cantonese download is about 38 MB, small enough to run on a phone or [in a web browser](https://dkaraush.github.io/tinyasr/web/), and it works offline. Since 29 December it has been free for anyone to build into an app.
 
 We ran it on the same Radio Free Asia recordings. It was about ten times faster than Koelony's model, also showed no censorship, and got 何俊仁 right without help. But it misheard more everyday words, writing 教會 (church) for 集會 (rally), and it returned nothing for two noisy protest clips. It looks useful for searching long recordings, not for quoting them.
+
+In January 2027 we ran Whisper on the same recordings. It censored nothing we could find, and it was the only one of the three to get "721" right without help. But it **rewrote most of the Cantonese as standard written Chinese**: speakers said 佢哋 and 喺, and it wrote 他們 and 在. It also left out long stretches without any warning, including a passage from a speech at the June 4 vigil. Where protesters sang "Sing Hallelujah to the Lord", it made up a line about Covid (新冠旺季慶祝). For keeping a record of how Hong Kong people speak, the tools made for Cantonese did better.
 
 The other direction, text into speech, is harder: a voice can say every word and still sound wrong. On **31 December 2026** Leo released [Cantonese-TTS-Skill](https://github.com/AFewWordsFromLeo/Cantonese-TTS-Skill), a free tool that has an AI assistant narrate a script in Hong Kong Cantonese and write the subtitles. It carries rules for everyday Hong Kong pronunciation, such as the changed tone of 話 in 廣東話, and keeps the spoken wording apart from the written subtitles. It runs on the user's own computer. We have not tested it.
 
