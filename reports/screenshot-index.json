@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:00:55.703884+00:00",
+  "generated_at": "2027-01-01T14:01:41.878700+00:00",
   "base": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev",
   "targets": [
     {
@@ -10,7 +10,7 @@
       "tier": 0,
       "residential_only": false,
       "retired": false,
-      "count": 3,
+      "count": 4,
       "captures": [
         {
           "ts": "20261110T234004Z",
@@ -32,14 +32,21 @@
           "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/hkfp/20261201T140010Z.png",
           "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/hkfp/20261201T140010Z.thumb.jpg",
           "bytes": 1161938
+        },
+        {
+          "ts": "20270101T140032Z",
+          "iso": "2027-01-01T14:00:32Z",
+          "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/hkfp/20270101T140032Z.png",
+          "thumb_url": null,
+          "bytes": 2287049
         }
       ],
       "latest": {
-        "ts": "20261201T140010Z",
-        "iso": "2026-12-01T14:00:10Z",
-        "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/hkfp/20261201T140010Z.png",
-        "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/hkfp/20261201T140010Z.thumb.jpg",
-        "bytes": 1161938
+        "ts": "20270101T140032Z",
+        "iso": "2027-01-01T14:00:32Z",
+        "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/hkfp/20270101T140032Z.png",
+        "thumb_url": null,
+        "bytes": 2287049
       }
     },
     {
@@ -50,7 +57,7 @@
       "tier": 1,
       "residential_only": false,
       "retired": false,
-      "count": 3,
+      "count": 4,
       "captures": [
         {
           "ts": "20261110T234043Z",
@@ -72,14 +79,21 @@
           "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/thewitness/20261201T140023Z.png",
           "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/thewitness/20261201T140023Z.thumb.jpg",
           "bytes": 2043584
+        },
+        {
+          "ts": "20270101T140106Z",
+          "iso": "2027-01-01T14:01:06Z",
+          "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/thewitness/20270101T140106Z.png",
+          "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/thewitness/20270101T140106Z.thumb.jpg",
+          "bytes": 1827922
         }
       ],
       "latest": {
-        "ts": "20261201T140023Z",
-        "iso": "2026-12-01T14:00:23Z",
-        "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/thewitness/20261201T140023Z.png",
-        "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/thewitness/20261201T140023Z.thumb.jpg",
-        "bytes": 2043584
+        "ts": "20270101T140106Z",
+        "iso": "2027-01-01T14:01:06Z",
+        "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/thewitness/20270101T140106Z.png",
+        "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/thewitness/20270101T140106Z.thumb.jpg",
+        "bytes": 1827922
       }
     },
     {
@@ -90,7 +104,7 @@
       "tier": 0,
       "residential_only": false,
       "retired": false,
-      "count": 3,
+      "count": 4,
       "captures": [
         {
           "ts": "20261110T234100Z",
@@ -112,14 +126,21 @@
           "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/photonmedia/20261201T140036Z.png",
           "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/photonmedia/20261201T140036Z.thumb.jpg",
           "bytes": 1810814
+        },
+        {
+          "ts": "20270101T140115Z",
+          "iso": "2027-01-01T14:01:15Z",
+          "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/photonmedia/20270101T140115Z.png",
+          "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/photonmedia/20270101T140115Z.thumb.jpg",
+          "bytes": 76623
         }
       ],
       "latest": {
-        "ts": "20261201T140036Z",
-        "iso": "2026-12-01T14:00:36Z",
-        "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/photonmedia/20261201T140036Z.png",
-        "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/photonmedia/20261201T140036Z.thumb.jpg",
-        "bytes": 1810814
+        "ts": "20270101T140115Z",
+        "iso": "2027-01-01T14:01:15Z",
+        "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/photonmedia/20270101T140115Z.png",
+        "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/photonmedia/20270101T140115Z.thumb.jpg",
+        "bytes": 76623
       }
     },
     {
@@ -170,7 +191,7 @@
       "tier": 0,
       "residential_only": false,
       "retired": false,
-      "count": 3,
+      "count": 4,
       "captures": [
         {
           "ts": "20261110T234115Z",
@@ -192,14 +213,21 @@
           "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/pori/20261201T140050Z.png",
           "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/pori/20261201T140050Z.thumb.jpg",
           "bytes": 2146500
+        },
+        {
+          "ts": "20270101T140137Z",
+          "iso": "2027-01-01T14:01:37Z",
+          "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/pori/20270101T140137Z.png",
+          "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/pori/20270101T140137Z.thumb.jpg",
+          "bytes": 1615922
         }
       ],
       "latest": {
-        "ts": "20261201T140050Z",
-        "iso": "2026-12-01T14:00:50Z",
-        "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/pori/20261201T140050Z.png",
-        "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/pori/20261201T140050Z.thumb.jpg",
-        "bytes": 2146500
+        "ts": "20270101T140137Z",
+        "iso": "2027-01-01T14:01:37Z",
+        "png_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/pori/20270101T140137Z.png",
+        "thumb_url": "https://pub-24ab8cd7de4a4b2fa258f19bdf31e115.r2.dev/screenshots/pori/20270101T140137Z.thumb.jpg",
+        "bytes": 1615922
       }
     }
   ]
