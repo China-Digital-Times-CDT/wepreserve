@@ -71,6 +71,8 @@ We ran it on the same Radio Free Asia recordings. It was about ten times faster 
 
 The other direction, text into speech, is harder: a voice can say every word and still sound wrong. On **31 December 2026** Leo released [Cantonese-TTS-Skill](https://github.com/AFewWordsFromLeo/Cantonese-TTS-Skill), a free tool that has an AI assistant narrate a script in Hong Kong Cantonese and write the subtitles. It carries rules for everyday Hong Kong pronunciation, such as the changed tone of 話 in 廣東話, and keeps the spoken wording apart from the written subtitles. It runs on the user's own computer. We have not tested it.
 
+We follow new tools and test results in [issue #64](https://github.com/China-Digital-Times-CDT/wepreserve/issues/64). Tell us there if we missed one.
+
 > This page is an early, growing hub. Still to be documented: the **Putonghua-medium-of-instruction** debate in schools, Cantonese in broadcasting and government, and the diaspora's preservation efforts. See the tracking issue [#33](https://github.com/China-Digital-Times-CDT/wepreserve/issues/33).
 
 ## Help preserve Cantonese
