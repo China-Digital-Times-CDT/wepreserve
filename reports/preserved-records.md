@@ -70,3 +70,12 @@ Used on [Films & Documentaries](https://savehkonline.org/notes/mcinhplp2561j8cd3
 |---|---|---|
 | 20 Dec 2026 | [PTS programme page](https://viewpoint.pts.org.tw/zh_tw/video/pts/%E6%B1%A1%E9%9B%B2%E5%AF%86%E5%9F%94Dark-Flame-98052693), HTML | `77299a1ada4c0754de653e4e840309d7bd312e817eb36398fe36125392a6ff6d` |
 | 20 Dec 2026 | The same page, screenshot | `6cda2a33f355ca34666d995c9d2f67f03649961b5aabd10914d57dab82a40d77` |
+
+## Cantonese software
+
+Used on [Cantonese Under Pressure](https://savehkonline.org/notes/9tcguk9tktrnjim78w9rhgu/).
+
+| Date | Document | SHA-256 |
+|---|---|---|
+| 31 Dec 2026 | Cantonese-TTS-Skill, full code and history (git bundle, last change `4a91c08`). Original offline by 2 Jan 2027 | `0f68e09a9511e07d81dee423d99a5b80d284ade6a5f21b27abc0cf96247f3f2c` |
+| 2 Jan 2027 | [siusiu-tts 0.2.0](https://github.com/chocochu/siusiu-tts), full code and history (git bundle, last change `fe644ea`) | `8036d9e9ba6bd845f9bc74dd5a44e6e9d7d9967a2728caad9073f4b04d987703` |

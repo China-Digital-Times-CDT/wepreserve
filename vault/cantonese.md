@@ -2,7 +2,7 @@
 id: 9tcguk9tktrnjim78w9rhgu
 title: "🗣️ Cantonese Under Pressure"
 desc: How Hong Kong's mother tongue — spoken by nearly everyone, yet official to no one — is squeezed in schools and officialdom, and the effort to keep it alive.
-updated: 1798842809119
+updated: 1798907701628
 created: 1794139892000
 ---
 
@@ -61,7 +61,7 @@ When software can't understand a language, that language drops out of subtitles,
 
 Each row uses different recordings, so the gaps are a guide, not an exact ranking. Everyday conversation is harder still: in a [2025 study](https://arxiv.org/abs/2509.03959), the same model had an error rate of about 45% on Cantonese dialogue. But the gap can be closed. When the researchers trained a smaller Whisper model on more Cantonese, its error rate on a Hong Kong test fell from 62.5% to 11%.
 
-Volunteers and small teams are working on it. In **November 2026** the **Koelony** project released a free [speech-to-text model](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK) tuned for Hong Kong Cantonese, including speech mixed with English. It writes Cantonese as it is spoken (係, 喺, 嘅, 咗) instead of turning it into standard written Chinese. In December, Leo, who runs the Cantonese YouTube channel Leo\#講兩句, built it into [Subpapaya](https://github.com/AFewWordsFromLeo/Subpapaya), a free Mac subtitling app that works without uploading recordings.
+Volunteers and small teams are working on it. In **November 2026** the **Koelony** project released a free [speech-to-text model](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK) tuned for Hong Kong Cantonese, including speech mixed with English. It writes Cantonese as it is spoken (係, 喺, 嘅, 咗) instead of turning it into standard written Chinese. In December, Leo, who runs the Cantonese YouTube channel Leo\#講兩句, built it into **Subpapaya**, a free Mac subtitling app that works without uploading recordings.
 
 The model is built on **Qwen**, from the Chinese company Alibaba, so we checked how it handles politically sensitive speech. In a small test in December 2026, on about five minutes of Radio Free Asia Cantonese reports, it did not censor what it heard: 六四, 反送中 and 「光復香港、時代革命」 all came out intact. But it **got names and dates wrong**. It turned 何俊仁, then chair of the group behind the June 4 vigil, into 何俊賢, and wrote "721", the night of the Yuen Long attack, as a meaningless phrase. Both came out right once we gave it a list of names and terms to expect. Any transcript it makes needs checking against the recording.
 
@@ -71,7 +71,11 @@ We ran it on the same Radio Free Asia recordings. It was about ten times faster 
 
 In January 2027 we ran Whisper on the same recordings. It censored nothing we could find, and it was the only one of the three to get "721" right without help. But it **rewrote most of the Cantonese as standard written Chinese**: speakers said 佢哋 and 喺, and it wrote 他們 and 在. It also left out long stretches without any warning, including a passage from a speech at the June 4 vigil. Where protesters sang "Sing Hallelujah to the Lord", it made up a line about Covid (新冠旺季慶祝). For keeping a record of how Hong Kong people speak, the tools made for Cantonese did better.
 
-The other direction, text into speech, is harder: a voice can say every word and still sound wrong. On **31 December 2026** Leo released [Cantonese-TTS-Skill](https://github.com/AFewWordsFromLeo/Cantonese-TTS-Skill), a free tool that has an AI assistant narrate a script in Hong Kong Cantonese and write the subtitles. It carries rules for everyday Hong Kong pronunciation, such as the changed tone of 話 in 廣東話, and keeps the spoken wording apart from the written subtitles. It runs on the user's own computer. We have not tested it.
+The other direction, text into speech, is harder: a voice can say every word and still sound wrong. In December 2026 Koelony released [Pica](https://github.com/koelony/koel-tts-pica), a free voice model for Hong Kong Cantonese. On **2 January 2027** a developer called Choco released [siusiu](https://siusiu.chocology.dev/), four small voices that learned from Pica. Each is under 3 MB, and anyone can try them in a web browser. They were trained on computer-made speech, not on recordings of real people.
+
+We gave siusiu four sentences, including ones about 六四 and 「光復香港、時代革命」. It read them all, and Koelony's speech-to-text model understood every word except "MTR". We saw no text leave the browser.
+
+On **31 December 2026** Leo released **Cantonese-TTS-Skill**, which has an AI assistant narrate a script and write the subtitles. It carries rules for everyday Hong Kong pronunciation, such as the changed tone of 話 in 廣東話. By 2 January 2027 Leo's GitHub account, with this tool and Subpapaya, was **no longer online**. We don't know why. We kept a copy of Cantonese-TTS-Skill <a class="shko-preserved" href="https://github.com/China-Digital-Times-CDT/wepreserve/blob/main/reports/preserved-records.md#cantonese-software" title="We keep a dated copy. Click for its fingerprint, which shows whether a file has changed.">📄 [preserved]</a>, but not of Subpapaya.
 
 We follow new tools and test results in [issue #64](https://github.com/China-Digital-Times-CDT/wepreserve/issues/64). Tell us there if we missed one.
 
@@ -89,9 +93,11 @@ Cantonese lives in use. If you have material worth keeping — oral histories, c
 - [OpenAI: Whisper large-v3 release notes, with error rates by language (6 Nov 2023)](https://github.com/openai/whisper/discussions/1762)
 - [Li et al.: WenetSpeech-Yue, a large Cantonese speech collection, with test results in Table 3 (Sept 2025)](https://arxiv.org/abs/2509.03959)
 - [Koelony: Qwen3-ASR-1.7B-Cantonese-HK, model page (first released 7 Nov 2026)](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK)
-- [Subpapaya: source code and documentation (first released 15 Dec 2026)](https://github.com/AFewWordsFromLeo/Subpapaya)
+- Subpapaya: source code and documentation (first released 15 Dec 2026; github.com/AFewWordsFromLeo/Subpapaya, offline by 2 Jan 2027)
 - [Telegram: TinyASR, model page (first released 17 Dec 2026)](https://huggingface.co/TelegramMessenger/TinyASR) · [source code and documentation](https://github.com/dkaraush/tinyasr)
-- [Cantonese-TTS-Skill: source code and documentation (first released 31 Dec 2026)](https://github.com/AFewWordsFromLeo/Cantonese-TTS-Skill)
+- [Koelony: Pica, source code and documentation (first released 21 Dec 2026)](https://github.com/koelony/koel-tts-pica)
+- [siusiu: source code and documentation (first released 2 Jan 2027)](https://github.com/chocochu/siusiu-tts) <a class="shko-preserved" href="https://github.com/China-Digital-Times-CDT/wepreserve/blob/main/reports/preserved-records.md#cantonese-software" title="We keep a dated copy. Click for its fingerprint, which shows whether a file has changed.">📄 [preserved]</a>
+- Cantonese-TTS-Skill: source code and documentation (first released 31 Dec 2026; github.com/AFewWordsFromLeo/Cantonese-TTS-Skill, offline by 2 Jan 2027) <a class="shko-preserved" href="https://github.com/China-Digital-Times-CDT/wepreserve/blob/main/reports/preserved-records.md#cantonese-software" title="We keep a dated copy. Click for its fingerprint, which shows whether a file has changed.">📄 [preserved]</a>
 - [HKFP: Prestigious Hong Kong school withdraws unapproved Cantonese ban following controversy (22 Sept 2026)](https://hongkongfp.com/2026/09/22/prestigious-hong-kong-school-withdraws-unapproved-cantonese-ban-following-controversy/)
 - [China Digital Times: Is Cantonese a Dialect or a Language? (18 Feb 2014)](https://chinadigitaltimes.net/2014/02/cantonese-dialect-language/)
 - [SCMP: Education Bureau rapped over Cantonese 'not an official language' gaffe (2014)](https://www.scmp.com/news/hong-kong/article/1419237/education-bureau-rapped-over-cantonese-not-official-language-gaffe)
